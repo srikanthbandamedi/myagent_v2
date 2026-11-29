@@ -1,6 +1,6 @@
 #!/bin/bash
 # ingest every saved historicals result, then delete it
-D=/root/.claude/projects/-home-claude-mytradingsite/b87c6a2b-fd4b-5b1f-8138-9c57a28dd6da/tool-results
+D=/root/.claude/projects/-home-claude-myagent_v2/b87c6a2b-fd4b-5b1f-8138-9c57a28dd6da/tool-results
 cd /mnt/project-files/T-V3-investing-com/backtest/sp100/
 F=$(ls $D/mcp-Robinhood-get_equity_historicals-*.txt 2>/dev/null)
 [ -z "$F" ] && { echo none; exit; }
