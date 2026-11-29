@@ -1,0 +1,230 @@
+utc,ct,call,gap_s,note
+2026-11-02T14:36:20.204,08:36:20,get_equity_positions,,positions
+2026-11-02T14:36:45.363,08:36:45,get_equity_historicals,25.2,10 symbols (file)
+2026-11-02T14:36:45.440,08:36:45,get_equity_historicals,0.1,QQQ (inline)
+2026-11-02T14:41:29.250,08:41:29,get_equity_positions,283.8,positions
+2026-11-02T14:41:29.358,08:41:29,get_equity_historicals,0.1,10 symbols (file)
+2026-11-02T14:41:29.411,08:41:29,get_equity_historicals,0.1,QQQ (inline)
+2026-11-02T14:46:19.780,08:46:19,get_equity_positions,290.4,positions
+2026-11-02T14:46:25.134,08:46:25,get_equity_historicals,5.4,10 symbols (file)
+2026-11-02T14:46:32.197,08:46:32,get_equity_historicals,7.1,QQQ (inline)
+2026-11-02T14:51:17.667,08:51:17,get_equity_positions,285.5,positions
+2026-11-02T14:51:23.164,08:51:23,get_equity_historicals,5.5,10 symbols (file)
+2026-11-02T14:51:31.810,08:51:31,get_equity_historicals,8.6,QQQ (inline)
+2026-11-02T14:51:56.265,08:51:56,place_equity_order,24.5,AMZN buy
+2026-11-02T14:52:02.837,08:52:02,place_equity_order,6.6,CEG buy
+2026-11-02T14:52:08.370,08:52:08,get_equity_orders,5.5,AMZN check
+2026-11-02T14:52:08.424,08:52:08,get_equity_orders,0.1,CEG check
+2026-11-02T14:52:28.153,08:52:28,place_equity_order,19.7,AMZN stop 247.88
+2026-11-02T14:52:28.338,08:52:28,place_equity_order,0.2,CEG stop 263.06
+2026-11-02T14:52:33.129,08:52:33,get_equity_orders,4.8,stops check (both confirmed)
+2026-11-02T14:56:17.120,08:56:17,get_equity_orders,224.0,stops (both resting)
+2026-11-02T14:56:22.970,08:56:22,get_equity_positions,5.9,positions
+2026-11-02T14:56:27.682,08:56:27,get_equity_historicals,4.7,10 symbols (file)
+2026-11-02T14:56:32.795,08:56:32,get_equity_historicals,5.1,QQQ (inline)
+2026-11-02T15:01:14.703,09:01:14,get_equity_orders,281.9,stops (both resting)
+2026-11-02T15:01:20.103,09:01:20,get_equity_positions,5.4,positions
+2026-11-02T15:01:25.399,09:01:25,get_equity_historicals,5.3,10 symbols (file)
+2026-11-02T15:01:30.675,09:01:30,get_equity_historicals,5.3,QQQ (inline)
+2026-11-02T15:06:14.772,09:06:14,get_equity_orders,284.1,stops resting
+2026-11-02T15:06:20.252,09:06:20,get_equity_positions,5.5,positions
+2026-11-02T15:06:24.970,09:06:24,get_equity_historicals,4.7,10 symbols
+2026-11-02T15:07:28.849,09:07:28,get_equity_historicals,63.9,QQQ
+2026-11-02T15:11:20.611,09:11:20,get_equity_orders,231.8,stops resting
+2026-11-02T15:11:20.677,09:11:20,get_equity_positions,0.1,positions
+2026-11-02T15:11:31.880,09:11:31,get_equity_historicals,11.2,10 symbols
+2026-11-02T15:11:31.946,09:11:31,get_equity_historicals,0.1,QQQ
+2026-11-02T15:16:17.782,09:16:17,get_equity_orders,285.8,stops resting
+2026-11-02T15:16:17.847,09:16:17,get_equity_positions,0.1,positions
+2026-11-02T15:16:28.560,09:16:28,get_equity_historicals,10.7,10 symbols
+2026-11-02T15:16:28.619,09:16:28,get_equity_historicals,0.1,QQQ
+2026-11-02T15:21:17.529,09:21:17,get_equity_orders,288.9,stops resting
+2026-11-02T15:21:17.580,09:21:17,get_equity_positions,0.1,positions
+2026-11-02T15:21:27.831,09:21:27,get_equity_historicals,10.3,10 symbols
+2026-11-02T15:21:27.884,09:21:27,get_equity_historicals,0.1,QQQ
+2026-11-02T15:26:16.675,09:26:16,get_equity_orders,288.8,stops resting
+2026-11-02T15:26:16.730,09:26:16,get_equity_positions,0.1,positions
+2026-11-02T15:26:27.094,09:26:27,get_equity_historicals,10.4,10 symbols
+2026-11-02T15:26:27.162,09:26:27,get_equity_historicals,0.1,QQQ
+2026-11-02T15:26:55.452,09:26:55,cancel_equity_order,28.3,CEG old stop
+2026-11-02T15:26:55.509,09:26:55,get_equity_orders,0.1,CEG cancel confirmed
+2026-11-02T15:26:55.560,09:26:55,place_equity_order,0.1,CEG new stop
+2026-11-02T15:26:55.621,09:26:55,get_equity_orders,0.1,CEG new stop check
+2026-11-02T15:31:18.679,09:31:18,get_equity_orders,263.1,stops resting
+2026-11-02T15:31:18.733,09:31:18,get_equity_positions,0.1,positions
+2026-11-02T15:31:31.988,09:31:31,get_equity_historicals,13.3,10 symbols
+2026-11-02T15:31:32.045,09:31:32,get_equity_historicals,0.1,QQQ
+2026-11-02T15:32:01.933,09:32:01,cancel_equity_order,29.9,AMZN old stop
+2026-11-02T15:32:01.984,09:32:01,get_equity_orders,0.1,AMZN cancel confirmed
+2026-11-02T15:32:02.034,09:32:02,place_equity_order,0.1,AMZN new stop
+2026-11-02T15:32:02.088,09:32:02,get_equity_orders,0.1,AMZN new stop check
+2026-11-02T15:36:19.251,09:36:19,get_equity_orders,257.2,stops resting
+2026-11-02T15:36:19.313,09:36:19,get_equity_positions,0.1,positions
+2026-11-02T15:36:30.035,09:36:30,get_equity_historicals,10.7,10 symbols
+2026-11-02T15:36:30.090,09:36:30,get_equity_historicals,0.1,QQQ
+2026-11-02T15:41:16.793,09:41:16,get_equity_orders,286.7,stops resting
+2026-11-02T15:41:16.849,09:41:16,get_equity_positions,0.1,positions
+2026-11-02T15:41:29.301,09:41:29,get_equity_historicals,12.5,10 symbols
+2026-11-02T15:41:29.353,09:41:29,get_equity_historicals,0.1,QQQ
+2026-11-02T15:46:17.892,09:46:17,get_equity_orders,288.5,stops resting
+2026-11-02T15:46:17.956,09:46:17,get_equity_positions,0.1,positions
+2026-11-02T15:46:29.795,09:46:29,get_equity_historicals,11.8,10 symbols
+2026-11-02T15:46:29.856,09:46:29,get_equity_historicals,0.1,QQQ
+2026-11-02T15:47:00.975,09:47:00,cancel_equity_order,31.1,AMZN old stop
+2026-11-02T15:47:01.025,09:47:01,get_equity_orders,0.1,AMZN cancel confirmed
+2026-11-02T15:47:01.080,09:47:01,place_equity_order,0.1,AMZN new stop
+2026-11-02T15:47:01.138,09:47:01,get_equity_orders,0.1,AMZN new stop check
+2026-11-02T15:51:21.192,09:51:21,get_equity_orders,260.1,"stops checked, CEG stop filled"
+2026-11-02T15:51:21.326,09:51:21,get_equity_positions,0.1,positions
+2026-11-02T15:51:31.652,09:51:31,get_equity_historicals,10.3,10 symbols
+2026-11-02T15:51:31.713,09:51:31,get_equity_historicals,0.1,QQQ
+2026-11-02T15:51:57.284,09:51:57,place_equity_order,25.6,GEHC buy
+2026-11-02T15:51:57.403,09:51:57,get_equity_orders,0.1,GEHC buy check
+2026-11-02T15:52:17.376,09:52:17,place_equity_order,20.0,GEHC stop
+2026-11-02T15:52:17.438,09:52:17,get_equity_orders,0.1,GEHC stop check
+2026-11-02T15:56:25.055,09:56:25,get_equity_orders,247.6,stops resting
+2026-11-02T15:56:25.106,09:56:25,get_equity_positions,0.1,positions
+2026-11-02T15:56:36.294,09:56:36,get_equity_historicals,11.2,10 symbols
+2026-11-02T15:56:36.352,09:56:36,get_equity_historicals,0.1,QQQ
+2026-11-02T16:01:18.752,10:01:18,get_equity_orders,282.4,stops resting
+2026-11-02T16:01:18.804,10:01:18,get_equity_positions,0.1,positions
+2026-11-02T16:01:30.108,10:01:30,get_equity_historicals,11.3,10 symbols
+2026-11-02T16:01:30.170,10:01:30,get_equity_historicals,0.1,QQQ
+2026-11-02T16:06:19.468,10:06:19,get_equity_orders,289.3,stops resting
+2026-11-02T16:06:19.528,10:06:19,get_equity_positions,0.1,positions
+2026-11-02T16:06:31.255,10:06:31,get_equity_historicals,11.7,10 symbols
+2026-11-02T16:06:31.311,10:06:31,get_equity_historicals,0.1,QQQ
+2026-11-02T16:11:17.512,10:11:17,get_equity_orders,286.2,stops resting
+2026-11-02T16:11:17.568,10:11:17,get_equity_positions,0.1,positions
+2026-11-02T16:11:29.496,10:11:29,get_equity_historicals,11.9,10 symbols
+2026-11-02T16:11:29.558,10:11:29,get_equity_historicals,0.1,QQQ
+2026-11-02T16:16:16.995,10:16:16,get_equity_orders,287.4,stops resting
+2026-11-02T16:16:17.049,10:16:17,get_equity_positions,0.1,positions
+2026-11-02T16:16:27.456,10:16:27,get_equity_historicals,10.4,10 symbols
+2026-11-02T16:16:27.512,10:16:27,get_equity_historicals,0.1,QQQ
+2026-11-02T16:21:18.117,10:21:18,get_equity_orders,290.6,stops resting
+2026-11-02T16:21:18.171,10:21:18,get_equity_positions,0.1,positions
+2026-11-02T16:21:29.752,10:21:29,get_equity_historicals,11.6,10 symbols
+2026-11-02T16:21:29.818,10:21:29,get_equity_historicals,0.1,QQQ
+2026-11-02T16:26:17.911,10:26:17,get_equity_orders,288.1,stops resting
+2026-11-02T16:26:17.969,10:26:17,get_equity_positions,0.1,positions
+2026-11-02T16:26:28.557,10:26:28,get_equity_historicals,10.6,10 symbols
+2026-11-02T16:26:28.610,10:26:28,get_equity_historicals,0.1,QQQ
+2026-11-02T16:32:42.935,10:32:42,get_equity_orders,374.3,stops resting
+2026-11-02T16:32:43.157,10:32:43,get_equity_positions,0.2,positions
+2026-11-02T16:32:58.843,10:32:58,get_equity_historicals,15.7,10 symbols
+2026-11-02T16:32:58.891,10:32:58,get_equity_historicals,0.0,QQQ
+2026-11-02T16:37:23.426,10:37:23,get_equity_orders,264.5,stops resting
+2026-11-02T16:37:23.481,10:37:23,get_equity_positions,0.1,positions
+2026-11-02T16:37:34.953,10:37:34,get_equity_historicals,11.5,10 symbols
+2026-11-02T16:37:35.003,10:37:35,get_equity_historicals,0.1,QQQ
+2026-11-02T16:42:24.331,10:42:24,get_equity_orders,289.3,"stops checked, AMZN stop filled"
+2026-11-02T16:42:24.441,10:42:24,get_equity_positions,0.1,positions
+2026-11-02T16:42:35.683,10:42:35,get_equity_historicals,11.2,10 symbols
+2026-11-02T16:42:35.734,10:42:35,get_equity_historicals,0.1,QQQ
+2026-11-02T16:47:22.257,10:47:22,get_equity_orders,286.5,stop resting
+2026-11-02T16:47:22.325,10:47:22,get_equity_positions,0.1,positions
+2026-11-02T16:47:33.474,10:47:33,get_equity_historicals,11.1,10 symbols
+2026-11-02T16:47:33.524,10:47:33,get_equity_historicals,0.1,QQQ
+2026-11-02T16:52:22.456,10:52:22,get_equity_orders,288.9,stop resting
+2026-11-02T16:52:22.504,10:52:22,get_equity_positions,0.0,positions
+2026-11-02T16:52:34.265,10:52:34,get_equity_historicals,11.8,10 symbols
+2026-11-02T16:52:34.337,10:52:34,get_equity_historicals,0.1,QQQ
+2026-11-02T16:57:22.372,10:57:22,get_equity_orders,288.0,stop resting
+2026-11-02T16:57:22.433,10:57:22,get_equity_positions,0.1,positions
+2026-11-02T16:57:33.175,10:57:33,get_equity_historicals,10.7,10 symbols
+2026-11-02T16:57:33.244,10:57:33,get_equity_historicals,0.1,QQQ
+2026-11-02T17:02:21.750,11:02:21,get_equity_orders,288.5,stop resting
+2026-11-02T17:02:21.798,11:02:21,get_equity_positions,0.0,positions
+2026-11-02T17:02:33.245,11:02:33,get_equity_historicals,11.4,10 symbols
+2026-11-02T17:02:33.302,11:02:33,get_equity_historicals,0.1,QQQ
+2026-11-02T17:07:23.467,11:07:23,get_equity_orders,290.2,stop resting
+2026-11-02T17:07:23.524,11:07:23,get_equity_positions,0.1,positions
+2026-11-02T17:07:34.490,11:07:34,get_equity_historicals,11.0,10 symbols
+2026-11-02T17:07:34.540,11:07:34,get_equity_historicals,0.1,QQQ
+2026-11-02T17:12:21.931,11:12:21,get_equity_orders,287.4,stop resting
+2026-11-02T17:12:21.985,11:12:21,get_equity_positions,0.1,positions
+2026-11-02T17:12:32.288,11:12:32,get_equity_historicals,10.3,10 symbols
+2026-11-02T17:12:32.343,11:12:32,get_equity_historicals,0.1,QQQ
+2026-11-02T17:17:22.768,11:17:22,get_equity_orders,290.4,stop resting
+2026-11-02T17:17:22.850,11:17:22,get_equity_positions,0.1,positions
+2026-11-02T17:17:38.688,11:17:38,get_equity_historicals,15.8,10 symbols
+2026-11-02T17:17:38.745,11:17:38,get_equity_historicals,0.1,QQQ
+2026-11-02T17:22:21.521,11:22:21,get_equity_orders,282.8,stop resting
+2026-11-02T17:22:21.586,11:22:21,get_equity_positions,0.1,positions
+2026-11-02T17:22:32.297,11:22:32,get_equity_historicals,10.7,10 symbols
+2026-11-02T17:22:32.352,11:22:32,get_equity_historicals,0.1,QQQ
+2026-11-02T17:27:23.111,11:27:23,get_equity_orders,290.8,stop resting
+2026-11-02T17:27:23.174,11:27:23,get_equity_positions,0.1,positions
+2026-11-02T17:27:36.030,11:27:36,get_equity_historicals,12.9,10 symbols
+2026-11-02T17:27:36.082,11:27:36,get_equity_historicals,0.1,QQQ
+2026-11-02T17:32:23.820,11:32:23,get_equity_orders,287.7,stop resting
+2026-11-02T17:32:23.877,11:32:23,get_equity_positions,0.1,positions
+2026-11-02T17:32:36.397,11:32:36,get_equity_historicals,12.5,10 symbols
+2026-11-02T17:32:36.464,11:32:36,get_equity_historicals,0.1,QQQ
+2026-11-02T17:37:26.053,11:37:26,get_equity_orders,289.6,stop resting
+2026-11-02T17:37:26.117,11:37:26,get_equity_positions,0.1,positions
+2026-11-02T17:37:37.831,11:37:37,get_equity_historicals,11.7,10 symbols
+2026-11-02T17:37:37.881,11:37:37,get_equity_historicals,0.1,QQQ
+2026-11-02T17:42:23.450,11:42:23,get_equity_orders,285.6,stop resting
+2026-11-02T17:42:23.511,11:42:23,get_equity_positions,0.1,positions
+2026-11-02T17:42:35.712,11:42:35,get_equity_historicals,12.2,10 symbols
+2026-11-02T17:42:35.772,11:42:35,get_equity_historicals,0.1,QQQ
+2026-11-02T17:47:24.500,11:47:24,get_equity_orders,288.7,stop resting
+2026-11-02T17:47:24.554,11:47:24,get_equity_positions,0.1,positions
+2026-11-02T17:47:35.861,11:47:35,get_equity_historicals,11.3,10 symbols
+2026-11-02T17:47:35.929,11:47:35,get_equity_historicals,0.1,QQQ
+2026-11-02T17:52:24.350,11:52:24,get_equity_orders,288.4,stop resting
+2026-11-02T17:52:24.407,11:52:24,get_equity_positions,0.1,positions
+2026-11-02T17:52:35.495,11:52:35,get_equity_historicals,11.1,10 symbols
+2026-11-02T17:52:35.543,11:52:35,get_equity_historicals,0.0,QQQ
+2026-11-02T17:53:02.285,11:53:02,cancel_equity_order,26.7,GEHC stop
+2026-11-02T17:53:02.337,11:53:02,get_equity_orders,0.1,GEHC cancel confirmed
+2026-11-02T17:53:02.394,11:53:02,place_equity_order,0.1,GEHC sell
+2026-11-02T17:53:02.504,11:53:02,get_equity_orders,0.1,GEHC sell check
+2026-11-02T17:57:20.297,11:57:20,get_equity_positions,257.8,positions
+2026-11-02T17:57:32.259,11:57:32,get_equity_historicals,12.0,10 symbols
+2026-11-02T17:57:32.318,11:57:32,get_equity_historicals,0.1,QQQ
+2026-11-02T18:02:23.856,12:02:23,get_equity_positions,291.5,positions
+2026-11-02T18:02:34.869,12:02:34,get_equity_historicals,11.0,10 symbols
+2026-11-02T18:02:34.923,12:02:34,get_equity_historicals,0.1,QQQ
+2026-11-02T18:08:52.484,12:08:52,get_equity_positions,377.6,positions
+2026-11-02T18:08:52.544,12:08:52,get_equity_orders,0.1,orders since 11:55
+2026-11-02T18:09:07.281,12:09:07,get_equity_historicals,14.7,10 symbols
+2026-11-02T18:09:07.339,12:09:07,get_equity_historicals,0.1,QQQ
+2026-11-02T18:12:03.837,12:12:03,get_equity_positions,176.5,positions
+2026-11-02T18:13:00.131,12:13:00,get_equity_historicals,56.3,10 symbols
+2026-11-02T18:13:00.195,12:13:00,get_equity_historicals,0.1,QQQ
+2026-11-02T18:17:08.911,12:17:08,get_equity_positions,248.7,none
+2026-11-02T18:17:19.654,12:17:19,get_equity_historicals,10.7,10 symbols
+2026-11-02T18:17:19.706,12:17:19,get_equity_historicals,0.1,QQQ
+2026-11-02T18:22:05.212,12:22:05,get_equity_positions,285.5,none
+2026-11-02T18:22:15.449,12:22:15,get_equity_historicals,10.2,10 symbols
+2026-11-02T18:22:15.512,12:22:15,get_equity_historicals,0.1,QQQ
+2026-11-02T18:27:04.575,12:27:04,get_equity_positions,289.1,none
+2026-11-02T18:27:14.683,12:27:14,get_equity_historicals,10.1,10 symbols
+2026-11-02T18:27:14.730,12:27:14,get_equity_historicals,0.0,QQQ
+2026-11-02T18:32:05.443,12:32:05,get_equity_positions,290.7,none
+2026-11-02T18:32:17.720,12:32:17,get_equity_historicals,12.3,10 symbols
+2026-11-02T18:32:17.773,12:32:17,get_equity_historicals,0.1,QQQ
+2026-11-02T18:37:06.006,12:37:06,get_equity_positions,288.2,none
+2026-11-02T18:37:15.989,12:37:15,get_equity_historicals,10.0,10 symbols
+2026-11-02T18:37:16.058,12:37:16,get_equity_historicals,0.1,QQQ
+2026-11-02T18:43:22.131,12:43:22,get_equity_positions,366.1,none
+2026-11-02T18:43:37.729,12:43:37,get_equity_historicals,15.6,10 symbols
+2026-11-02T18:43:37.818,12:43:37,get_equity_historicals,0.1,QQQ
+2026-11-02T18:48:16.881,12:48:16,get_equity_positions,279.1,none
+2026-11-02T18:48:28.213,12:48:28,get_equity_historicals,11.3,10 symbols
+2026-11-02T18:48:28.268,12:48:28,get_equity_historicals,0.1,QQQ
+2026-11-02T18:53:10.567,12:53:10,get_equity_positions,282.3,none
+2026-11-02T18:53:21.378,12:53:21,get_equity_historicals,10.8,10 symbols
+2026-11-02T18:53:21.451,12:53:21,get_equity_historicals,0.1,QQQ
+2026-11-02T18:58:11.578,12:58:11,get_equity_positions,290.1,none
+2026-11-02T18:58:21.621,12:58:21,get_equity_historicals,10.0,10 symbols
+2026-11-02T18:58:21.675,12:58:21,get_equity_historicals,0.1,QQQ
+2026-11-02T19:03:11.807,13:03:11,get_equity_positions,290.1,none
+2026-11-02T19:03:23.090,13:03:23,get_equity_historicals,11.3,10 symbols
+2026-11-02T19:03:23.162,13:03:23,get_equity_historicals,0.1,QQQ
+2026-11-02T19:08:10.634,13:08:10,get_equity_positions,287.5,none
+2026-11-02T19:08:21.164,13:08:21,get_equity_historicals,10.5,10 symbols
+2026-11-02T19:08:21.227,13:08:21,get_equity_historicals,0.1,QQQ

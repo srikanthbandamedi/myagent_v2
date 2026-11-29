@@ -1,0 +1,318 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S/R bounce, fixed Backtest</title><style>
+:root{--bg:#fbfaf8;--panel:#ffffff;--text:#1f1d1a;--muted:#6b665e;--line:#e6e2db;--pos:#1f7a4d;--neg:#b42318;--accent:#2f5bd3;--bar-pos:#3a9a6a;--bar-neg:#d0584a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161513;--panel:#1f1e1b;--text:#ece9e3;--muted:#a39d92;--line:#34322d;--pos:#5cc98f;--neg:#f07a6c;--accent:#8aa8ff;--bar-pos:#4fb07f;--bar-neg:#e06a5c}}
+:root[data-theme="dark"]{--bg:#161513;--panel:#1f1e1b;--text:#ece9e3;--muted:#a39d92;--line:#34322d;--pos:#5cc98f;--neg:#f07a6c;--accent:#8aa8ff;--bar-pos:#4fb07f;--bar-neg:#e06a5c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 48px}h1{font-size:24px;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:15px;margin:20px 0 6px;color:var(--muted);font-weight:600}p{margin:6px 0}.muted{color:var(--muted)}a{color:var(--accent)}
+.rule{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:12px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:10px 0}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px}.tile .k{font-size:12px;color:var(--muted)}.tile .v{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.tile .d{font-size:12px;color:var(--muted)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:13.5px}th,td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:600;font-size:12.5px}tr:last-child td{border-bottom:0}
+.pos{color:var(--pos)}.neg{color:var(--neg)}tr.hl td{font-weight:600}
+svg text{fill:var(--muted);font-size:10px}
+nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0 0;font-size:13.5px}
+</style></head><body><main><p class="muted"><a href="index.html">All rules</a></p><h1>S/R bounce, fixed</h1>
+<p class="muted">T-V3 price-level backtest, July to October 2026, each month reported separately.</p>
+<div class="rule"><b>Rule.</b> Support and resistance with the bug fixed: the recent low must be within 0.3% of a support on either side (the first version also accepted lows that had already broken well below it). Also sells when the close breaks 0.1% below that support.</div>
+<nav><a href="#2026-07">July 2026</a><a href="#2026-08">August 2026</a><a href="#2026-09">September 2026</a><a href="#2026-10">October 2026 (Oct 1-16)</a></nav>
+<h2 id="2026-07">July 2026</h2>
+<p class="muted">22 trading days, 33 stocks, $2,000 per buy.</p>
+<div class="tiles">
+<div class="tile"><div class="k">Profit / loss ($2,000 per buy)</div><div class="v"><span class="neg">-$598.19</span></div><div class="d">baseline <span class="neg">-$1206.36</span></div></div>
+<div class="tile"><div class="k">Total return, all trades</div><div class="v"><span class="neg">-29.91%</span></div><div class="d">baseline <span class="neg">-60.32%</span></div></div>
+<div class="tile"><div class="k">Average per trade</div><div class="v"><span class="neg">-0.034%</span></div><div class="d">baseline <span class="neg">-0.051%</span></div></div>
+<div class="tile"><div class="k">Trades</div><div class="v">869</div><div class="d">baseline 1182</div></div>
+<div class="tile"><div class="k">Win rate</div><div class="v">38.3%</div><div class="d">baseline 40.8%</div></div>
+<div class="tile"><div class="k">Days up</div><div class="v">8 of 22</div><div class="d">baseline 10</div></div>
+</div>
+<p>Average win <span class="pos">+0.718%</span>, average loss <span class="neg">-0.503%</span>. Best day <span class="pos">+$429.93</span>, worst day <span class="neg">-$219.90</span>. Days that hit the $100 daily loss limit: 7.</p>
+<h3>Profit / loss by day</h3><svg viewBox="0 0 920 178" width="100%" role="img" aria-label="Daily profit and loss in dollars"><line x1="24" x2="896" y1="80.0" y2="80.0" stroke="var(--line)"/><rect x="26.0" y="43.2" width="35.6" height="36.8" rx="2" fill="var(--bar-pos)"><title>2026-07-01: $219.81</title></rect><text x="43.8" y="172" text-anchor="middle">01</text><rect x="65.6" y="69.8" width="35.6" height="10.2" rx="2" fill="var(--bar-pos)"><title>2026-07-02: $60.77</title></rect><text x="83.5" y="172" text-anchor="middle">02</text><rect x="105.3" y="66.6" width="35.6" height="13.4" rx="2" fill="var(--bar-pos)"><title>2026-07-06: $79.72</title></rect><text x="123.1" y="172" text-anchor="middle">06</text><rect x="144.9" y="78.8" width="35.6" height="1.2" rx="2" fill="var(--bar-pos)"><title>2026-07-07: $7.34</title></rect><text x="162.7" y="172" text-anchor="middle">07</text><rect x="184.5" y="80.0" width="35.6" height="2.1" rx="2" fill="var(--bar-neg)"><title>2026-07-08: $-12.35</title></rect><text x="202.4" y="172" text-anchor="middle">08</text><rect x="224.2" y="69.6" width="35.6" height="10.4" rx="2" fill="var(--bar-pos)"><title>2026-07-09: $61.92</title></rect><text x="242.0" y="172" text-anchor="middle">09</text><rect x="263.8" y="80.0" width="35.6" height="19.3" rx="2" fill="var(--bar-neg)"><title>2026-07-10: $-115.07</title></rect><text x="281.6" y="172" text-anchor="middle">10</text><rect x="303.5" y="80.0" width="35.6" height="13.1" rx="2" fill="var(--bar-neg)"><title>2026-07-13: $-77.95</title></rect><text x="321.3" y="172" text-anchor="middle">13</text><rect x="343.1" y="80.0" width="35.6" height="24.5" rx="2" fill="var(--bar-neg)"><title>2026-07-14: $-146.22</title></rect><text x="360.9" y="172" text-anchor="middle">14</text><rect x="382.7" y="80.0" width="35.6" height="2.4" rx="2" fill="var(--bar-neg)"><title>2026-07-15: $-14.23</title></rect><text x="400.5" y="172" text-anchor="middle">15</text><rect x="422.4" y="80.0" width="35.6" height="7.1" rx="2" fill="var(--bar-neg)"><title>2026-07-16: $-42.53</title></rect><text x="440.2" y="172" text-anchor="middle">16</text><rect x="462.0" y="80.0" width="35.6" height="33.0" rx="2" fill="var(--bar-neg)"><title>2026-07-17: $-196.80</title></rect><text x="479.8" y="172" text-anchor="middle">17</text><rect x="501.6" y="80.0" width="35.6" height="28.5" rx="2" fill="var(--bar-neg)"><title>2026-07-20: $-170.25</title></rect><text x="519.5" y="172" text-anchor="middle">20</text><rect x="541.3" y="8.0" width="35.6" height="72.0" rx="2" fill="var(--bar-pos)"><title>2026-07-21: $429.93</title></rect><text x="559.1" y="172" text-anchor="middle">21</text><rect x="580.9" y="79.1" width="35.6" height="0.9" rx="2" fill="var(--bar-pos)"><title>2026-07-22: $5.10</title></rect><text x="598.7" y="172" text-anchor="middle">22</text><rect x="620.5" y="80.0" width="35.6" height="32.2" rx="2" fill="var(--bar-neg)"><title>2026-07-23: $-192.40</title></rect><text x="638.4" y="172" text-anchor="middle">23</text><rect x="660.2" y="80.0" width="35.6" height="12.6" rx="2" fill="var(--bar-neg)"><title>2026-07-24: $-75.19</title></rect><text x="678.0" y="172" text-anchor="middle">24</text><rect x="699.8" y="80.0" width="35.6" height="36.8" rx="2" fill="var(--bar-neg)"><title>2026-07-27: $-219.90</title></rect><text x="717.6" y="172" text-anchor="middle">27</text><rect x="739.5" y="80.0" width="35.6" height="4.0" rx="2" fill="var(--bar-neg)"><title>2026-07-28: $-23.83</title></rect><text x="757.3" y="172" text-anchor="middle">28</text><rect x="779.1" y="80.0" width="35.6" height="9.8" rx="2" fill="var(--bar-neg)"><title>2026-07-29: $-58.54</title></rect><text x="796.9" y="172" text-anchor="middle">29</text><rect x="818.7" y="71.3" width="35.6" height="8.7" rx="2" fill="var(--bar-pos)"><title>2026-07-30: $51.83</title></rect><text x="836.5" y="172" text-anchor="middle">30</text><rect x="858.4" y="80.0" width="35.6" height="28.4" rx="2" fill="var(--bar-neg)"><title>2026-07-31: $-169.37</title></rect><text x="876.2" y="172" text-anchor="middle">31</text><text x="24" y="12">+$430</text><text x="24" y="158">-$430</text></svg>
+<h3>Each day</h3><div class="tbl"><table><tr><th>Day</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Profit / loss</th><th>Baseline P/L</th></tr>
+<tr><td>2026-07-01</td><td>34</td><td>50%</td><td><span class="pos">+0.323%</span></td><td><span class="pos">+$219.81</span></td><td><span class="pos">+$297.68</span></td></tr>
+<tr><td>2026-07-02</td><td>31</td><td>48%</td><td><span class="pos">+0.098%</span></td><td><span class="pos">+$60.77</span></td><td><span class="pos">+$30.92</span></td></tr>
+<tr><td>2026-07-06</td><td>45</td><td>40%</td><td><span class="pos">+0.089%</span></td><td><span class="pos">+$79.72</span></td><td><span class="neg">-$115.75</span></td></tr>
+<tr><td>2026-07-07</td><td>37</td><td>49%</td><td><span class="pos">+0.010%</span></td><td><span class="pos">+$7.34</span></td><td><span class="pos">+$19.34</span></td></tr>
+<tr><td>2026-07-08</td><td>53</td><td>43%</td><td><span class="neg">-0.012%</span></td><td><span class="neg">-$12.35</span></td><td><span class="pos">+$200.75</span></td></tr>
+<tr><td>2026-07-09</td><td>38</td><td>53%</td><td><span class="pos">+0.081%</span></td><td><span class="pos">+$61.92</span></td><td><span class="pos">+$100.30</span></td></tr>
+<tr><td>2026-07-10</td><td>39</td><td>41%</td><td><span class="neg">-0.148%</span></td><td><span class="neg">-$115.07</span></td><td><span class="neg">-$194.69</span></td></tr>
+<tr><td>2026-07-13</td><td>33</td><td>33%</td><td><span class="neg">-0.118%</span></td><td><span class="neg">-$77.95</span></td><td><span class="neg">-$82.67</span></td></tr>
+<tr><td>2026-07-14</td><td>36</td><td>25%</td><td><span class="neg">-0.203%</span></td><td><span class="neg">-$146.22</span></td><td><span class="neg">-$216.59</span></td></tr>
+<tr><td>2026-07-15</td><td>47</td><td>45%</td><td><span class="neg">-0.015%</span></td><td><span class="neg">-$14.23</span></td><td><span class="pos">+$69.87</span></td></tr>
+<tr><td>2026-07-16</td><td>40</td><td>42%</td><td><span class="neg">-0.053%</span></td><td><span class="neg">-$42.53</span></td><td><span class="neg">-$165.47</span></td></tr>
+<tr><td>2026-07-17</td><td>34</td><td>29%</td><td><span class="neg">-0.289%</span></td><td><span class="neg">-$196.80</span></td><td><span class="neg">-$263.60</span></td></tr>
+<tr><td>2026-07-20</td><td>41</td><td>22%</td><td><span class="neg">-0.208%</span></td><td><span class="neg">-$170.25</span></td><td><span class="neg">-$253.30</span></td></tr>
+<tr><td>2026-07-21</td><td>48</td><td>54%</td><td><span class="pos">+0.448%</span></td><td><span class="pos">+$429.93</span></td><td><span class="pos">+$661.93</span></td></tr>
+<tr><td>2026-07-22</td><td>27</td><td>37%</td><td><span class="pos">+0.009%</span></td><td><span class="pos">+$5.10</span></td><td><span class="neg">-$9.61</span></td></tr>
+<tr><td>2026-07-23</td><td>27</td><td>11%</td><td><span class="neg">-0.356%</span></td><td><span class="neg">-$192.40</span></td><td><span class="neg">-$304.07</span></td></tr>
+<tr><td>2026-07-24</td><td>32</td><td>38%</td><td><span class="neg">-0.117%</span></td><td><span class="neg">-$75.19</span></td><td><span class="pos">+$12.11</span></td></tr>
+<tr><td>2026-07-27</td><td>51</td><td>37%</td><td><span class="neg">-0.216%</span></td><td><span class="neg">-$219.90</span></td><td><span class="neg">-$503.26</span></td></tr>
+<tr><td>2026-07-28</td><td>36</td><td>31%</td><td><span class="neg">-0.033%</span></td><td><span class="neg">-$23.83</span></td><td><span class="pos">+$24.58</span></td></tr>
+<tr><td>2026-07-29</td><td>63</td><td>33%</td><td><span class="neg">-0.046%</span></td><td><span class="neg">-$58.54</span></td><td><span class="neg">-$515.17</span></td></tr>
+<tr><td>2026-07-30</td><td>39</td><td>36%</td><td><span class="pos">+0.066%</span></td><td><span class="pos">+$51.83</span></td><td><span class="pos">+$46.08</span></td></tr>
+<tr><td>2026-07-31</td><td>38</td><td>34%</td><td><span class="neg">-0.223%</span></td><td><span class="neg">-$169.37</span></td><td><span class="neg">-$45.75</span></td></tr>
+</table></div>
+<h3>Each stock (best to worst)</h3><div class="tbl"><table><tr><th>Stock</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Total return</th><th>Profit / loss</th></tr>
+<tr><td>GOOGL</td><td>36</td><td>61%</td><td><span class="pos">+0.262%</span></td><td><span class="pos">+9.44%</span></td><td><span class="pos">+$188.75</span></td></tr>
+<tr><td>MSFT</td><td>34</td><td>59%</td><td><span class="pos">+0.245%</span></td><td><span class="pos">+8.34%</span></td><td><span class="pos">+$166.83</span></td></tr>
+<tr><td>AAPL</td><td>35</td><td>54%</td><td><span class="pos">+0.169%</span></td><td><span class="pos">+5.91%</span></td><td><span class="pos">+$118.12</span></td></tr>
+<tr><td>NVDA</td><td>31</td><td>42%</td><td><span class="pos">+0.177%</span></td><td><span class="pos">+5.50%</span></td><td><span class="pos">+$109.93</span></td></tr>
+<tr><td>AMD</td><td>13</td><td>69%</td><td><span class="pos">+0.373%</span></td><td><span class="pos">+4.85%</span></td><td><span class="pos">+$97.05</span></td></tr>
+<tr><td>MU</td><td>13</td><td>38%</td><td><span class="pos">+0.252%</span></td><td><span class="pos">+3.28%</span></td><td><span class="pos">+$65.51</span></td></tr>
+<tr><td>NFLX</td><td>27</td><td>48%</td><td><span class="pos">+0.118%</span></td><td><span class="pos">+3.19%</span></td><td><span class="pos">+$63.72</span></td></tr>
+<tr><td>ARM</td><td>21</td><td>43%</td><td><span class="pos">+0.145%</span></td><td><span class="pos">+3.05%</span></td><td><span class="pos">+$61.08</span></td></tr>
+<tr><td>LIN</td><td>32</td><td>38%</td><td><span class="pos">+0.076%</span></td><td><span class="pos">+2.43%</span></td><td><span class="pos">+$48.70</span></td></tr>
+<tr><td>SHOP</td><td>34</td><td>32%</td><td><span class="pos">+0.052%</span></td><td><span class="pos">+1.77%</span></td><td><span class="pos">+$35.33</span></td></tr>
+<tr><td>TSLA</td><td>33</td><td>33%</td><td><span class="pos">+0.050%</span></td><td><span class="pos">+1.64%</span></td><td><span class="pos">+$32.72</span></td></tr>
+<tr><td>AZN</td><td>27</td><td>30%</td><td><span class="pos">+0.028%</span></td><td><span class="pos">+0.75%</span></td><td><span class="pos">+$15.07</span></td></tr>
+<tr><td>MRVL</td><td>20</td><td>40%</td><td><span class="pos">+0.036%</span></td><td><span class="pos">+0.73%</span></td><td><span class="pos">+$14.52</span></td></tr>
+<tr><td>SNDK</td><td>16</td><td>44%</td><td><span class="pos">+0.033%</span></td><td><span class="pos">+0.52%</span></td><td><span class="pos">+$10.46</span></td></tr>
+<tr><td>TXN</td><td>27</td><td>33%</td><td><span class="pos">+0.010%</span></td><td><span class="pos">+0.27%</span></td><td><span class="pos">+$5.35</span></td></tr>
+<tr><td>AMGN</td><td>35</td><td>40%</td><td><span class="neg">-0.000%</span></td><td><span class="neg">-0.01%</span></td><td><span class="neg">-$0.20</span></td></tr>
+<tr><td>COST</td><td>30</td><td>40%</td><td><span class="neg">-0.011%</span></td><td><span class="neg">-0.34%</span></td><td><span class="neg">-$6.72</span></td></tr>
+<tr><td>PLTR</td><td>37</td><td>32%</td><td><span class="neg">-0.024%</span></td><td><span class="neg">-0.88%</span></td><td><span class="neg">-$17.66</span></td></tr>
+<tr><td>AMZN</td><td>36</td><td>39%</td><td><span class="neg">-0.032%</span></td><td><span class="neg">-1.16%</span></td><td><span class="neg">-$23.18</span></td></tr>
+<tr><td>ASML</td><td>28</td><td>39%</td><td><span class="neg">-0.057%</span></td><td><span class="neg">-1.60%</span></td><td><span class="neg">-$31.96</span></td></tr>
+<tr><td>CSCO</td><td>39</td><td>31%</td><td><span class="neg">-0.045%</span></td><td><span class="neg">-1.74%</span></td><td><span class="neg">-$34.85</span></td></tr>
+<tr><td>META</td><td>31</td><td>26%</td><td><span class="neg">-0.065%</span></td><td><span class="neg">-2.02%</span></td><td><span class="neg">-$40.45</span></td></tr>
+<tr><td>PANW</td><td>27</td><td>22%</td><td><span class="neg">-0.083%</span></td><td><span class="neg">-2.23%</span></td><td><span class="neg">-$44.59</span></td></tr>
+<tr><td>CRWD</td><td>26</td><td>42%</td><td><span class="neg">-0.111%</span></td><td><span class="neg">-2.90%</span></td><td><span class="neg">-$57.92</span></td></tr>
+<tr><td>INTC</td><td>17</td><td>41%</td><td><span class="neg">-0.184%</span></td><td><span class="neg">-3.12%</span></td><td><span class="neg">-$62.42</span></td></tr>
+<tr><td>ADI</td><td>21</td><td>43%</td><td><span class="neg">-0.161%</span></td><td><span class="neg">-3.39%</span></td><td><span class="neg">-$67.82</span></td></tr>
+<tr><td>AVGO</td><td>25</td><td>32%</td><td><span class="neg">-0.169%</span></td><td><span class="neg">-4.23%</span></td><td><span class="neg">-$84.64</span></td></tr>
+<tr><td>KLAC</td><td>18</td><td>33%</td><td><span class="neg">-0.292%</span></td><td><span class="neg">-5.26%</span></td><td><span class="neg">-$105.13</span></td></tr>
+<tr><td>LRCX</td><td>22</td><td>36%</td><td><span class="neg">-0.279%</span></td><td><span class="neg">-6.14%</span></td><td><span class="neg">-$122.90</span></td></tr>
+<tr><td>AMAT</td><td>19</td><td>26%</td><td><span class="neg">-0.457%</span></td><td><span class="neg">-8.68%</span></td><td><span class="neg">-$173.54</span></td></tr>
+<tr><td>IREN</td><td>20</td><td>25%</td><td><span class="neg">-0.452%</span></td><td><span class="neg">-9.04%</span></td><td><span class="neg">-$180.80</span></td></tr>
+<tr><td>SMCI</td><td>22</td><td>23%</td><td><span class="neg">-0.631%</span></td><td><span class="neg">-13.89%</span></td><td><span class="neg">-$277.80</span></td></tr>
+<tr><td>NBIS</td><td>17</td><td>24%</td><td><span class="neg">-0.879%</span></td><td><span class="neg">-14.94%</span></td><td><span class="neg">-$298.76</span></td></tr>
+</table></div>
+<h3>Why trades were sold</h3><div class="tbl"><table><tr><th>Reason</th><th>Trades</th><th>Avg return</th><th>Profit / loss</th></tr>
+<tr><td>trend fade</td><td>634</td><td><span class="neg">-0.211%</span></td><td><span class="neg">-$2674.77</span></td></tr>
+<tr><td>close-out</td><td>104</td><td><span class="pos">+0.307%</span></td><td><span class="pos">+$638.34</span></td></tr>
+<tr><td>profit protect</td><td>77</td><td><span class="pos">+1.784%</span></td><td><span class="pos">+$2747.20</span></td></tr>
+<tr><td>broke support</td><td>54</td><td><span class="neg">-1.212%</span></td><td><span class="neg">-$1308.97</span></td></tr>
+</table></div>
+<h2 id="2026-08">August 2026</h2>
+<p class="muted">21 trading days, 33 stocks, $2,000 per buy.</p>
+<div class="tiles">
+<div class="tile"><div class="k">Profit / loss ($2,000 per buy)</div><div class="v"><span class="neg">-$263.77</span></div><div class="d">baseline <span class="neg">-$1392.93</span></div></div>
+<div class="tile"><div class="k">Total return, all trades</div><div class="v"><span class="neg">-13.19%</span></div><div class="d">baseline <span class="neg">-69.65%</span></div></div>
+<div class="tile"><div class="k">Average per trade</div><div class="v"><span class="neg">-0.014%</span></div><div class="d">baseline <span class="neg">-0.059%</span></div></div>
+<div class="tile"><div class="k">Trades</div><div class="v">931</div><div class="d">baseline 1174</div></div>
+<div class="tile"><div class="k">Win rate</div><div class="v">37.5%</div><div class="d">baseline 35.6%</div></div>
+<div class="tile"><div class="k">Days up</div><div class="v">7 of 21</div><div class="d">baseline 4</div></div>
+</div>
+<p>Average win <span class="pos">+0.655%</span>, average loss <span class="neg">-0.419%</span>. Best day <span class="pos">+$659.54</span>, worst day <span class="neg">-$326.25</span>. Days that hit the $100 daily loss limit: 8.</p>
+<h3>Profit / loss by day</h3><svg viewBox="0 0 920 178" width="100%" role="img" aria-label="Daily profit and loss in dollars"><line x1="24" x2="896" y1="80.0" y2="80.0" stroke="var(--line)"/><rect x="26.0" y="70.7" width="37.5" height="9.3" rx="2" fill="var(--bar-pos)"><title>2026-08-03: $85.38</title></rect><text x="44.8" y="172" text-anchor="middle">03</text><rect x="67.5" y="8.0" width="37.5" height="72.0" rx="2" fill="var(--bar-pos)"><title>2026-08-04: $659.54</title></rect><text x="86.3" y="172" text-anchor="middle">04</text><rect x="109.0" y="80.0" width="37.5" height="22.4" rx="2" fill="var(--bar-neg)"><title>2026-08-05: $-205.22</title></rect><text x="127.8" y="172" text-anchor="middle">05</text><rect x="150.6" y="80.0" width="37.5" height="18.3" rx="2" fill="var(--bar-neg)"><title>2026-08-06: $-167.65</title></rect><text x="169.3" y="172" text-anchor="middle">06</text><rect x="192.1" y="80.0" width="37.5" height="16.4" rx="2" fill="var(--bar-neg)"><title>2026-08-07: $-150.41</title></rect><text x="210.9" y="172" text-anchor="middle">07</text><rect x="233.6" y="80.0" width="37.5" height="14.0" rx="2" fill="var(--bar-neg)"><title>2026-08-10: $-128.38</title></rect><text x="252.4" y="172" text-anchor="middle">10</text><rect x="275.1" y="80.0" width="37.5" height="8.5" rx="2" fill="var(--bar-neg)"><title>2026-08-11: $-78.08</title></rect><text x="293.9" y="172" text-anchor="middle">11</text><rect x="316.7" y="80.0" width="37.5" height="9.7" rx="2" fill="var(--bar-neg)"><title>2026-08-12: $-89.29</title></rect><text x="335.4" y="172" text-anchor="middle">12</text><rect x="358.2" y="17.5" width="37.5" height="62.5" rx="2" fill="var(--bar-pos)"><title>2026-08-13: $572.56</title></rect><text x="377.0" y="172" text-anchor="middle">13</text><rect x="399.7" y="80.0" width="37.5" height="11.9" rx="2" fill="var(--bar-neg)"><title>2026-08-14: $-108.76</title></rect><text x="418.5" y="172" text-anchor="middle">14</text><rect x="441.2" y="76.0" width="37.5" height="4.0" rx="2" fill="var(--bar-pos)"><title>2026-08-17: $36.80</title></rect><text x="460.0" y="172" text-anchor="middle">17</text><rect x="482.8" y="80.0" width="37.5" height="4.8" rx="2" fill="var(--bar-neg)"><title>2026-08-18: $-43.73</title></rect><text x="501.5" y="172" text-anchor="middle">18</text><rect x="524.3" y="80.0" width="37.5" height="5.7" rx="2" fill="var(--bar-neg)"><title>2026-08-19: $-52.61</title></rect><text x="543.0" y="172" text-anchor="middle">19</text><rect x="565.8" y="77.7" width="37.5" height="2.3" rx="2" fill="var(--bar-pos)"><title>2026-08-20: $21.30</title></rect><text x="584.6" y="172" text-anchor="middle">20</text><rect x="607.3" y="80.0" width="37.5" height="18.5" rx="2" fill="var(--bar-neg)"><title>2026-08-21: $-169.64</title></rect><text x="626.1" y="172" text-anchor="middle">21</text><rect x="648.9" y="80.0" width="37.5" height="2.9" rx="2" fill="var(--bar-neg)"><title>2026-08-24: $-26.92</title></rect><text x="667.6" y="172" text-anchor="middle">24</text><rect x="690.4" y="80.0" width="37.5" height="35.6" rx="2" fill="var(--bar-neg)"><title>2026-08-25: $-326.25</title></rect><text x="709.1" y="172" text-anchor="middle">25</text><rect x="731.9" y="80.0" width="37.5" height="4.6" rx="2" fill="var(--bar-neg)"><title>2026-08-26: $-42.49</title></rect><text x="750.7" y="172" text-anchor="middle">26</text><rect x="773.4" y="75.3" width="37.5" height="4.7" rx="2" fill="var(--bar-pos)"><title>2026-08-27: $42.66</title></rect><text x="792.2" y="172" text-anchor="middle">27</text><rect x="815.0" y="75.0" width="37.5" height="5.0" rx="2" fill="var(--bar-pos)"><title>2026-08-28: $45.70</title></rect><text x="833.7" y="172" text-anchor="middle">28</text><rect x="856.5" y="80.0" width="37.5" height="15.1" rx="2" fill="var(--bar-neg)"><title>2026-08-31: $-138.28</title></rect><text x="875.2" y="172" text-anchor="middle">31</text><text x="24" y="12">+$660</text><text x="24" y="158">-$660</text></svg>
+<h3>Each day</h3><div class="tbl"><table><tr><th>Day</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Profit / loss</th><th>Baseline P/L</th></tr>
+<tr><td>2026-08-03</td><td>39</td><td>41%</td><td><span class="pos">+0.109%</span></td><td><span class="pos">+$85.38</span></td><td><span class="pos">+$349.01</span></td></tr>
+<tr><td>2026-08-04</td><td>53</td><td>57%</td><td><span class="pos">+0.622%</span></td><td><span class="pos">+$659.54</span></td><td><span class="pos">+$782.98</span></td></tr>
+<tr><td>2026-08-05</td><td>39</td><td>28%</td><td><span class="neg">-0.263%</span></td><td><span class="neg">-$205.22</span></td><td><span class="neg">-$317.27</span></td></tr>
+<tr><td>2026-08-06</td><td>35</td><td>23%</td><td><span class="neg">-0.240%</span></td><td><span class="neg">-$167.65</span></td><td><span class="neg">-$221.87</span></td></tr>
+<tr><td>2026-08-07</td><td>49</td><td>29%</td><td><span class="neg">-0.153%</span></td><td><span class="neg">-$150.41</span></td><td><span class="neg">-$315.17</span></td></tr>
+<tr><td>2026-08-10</td><td>40</td><td>30%</td><td><span class="neg">-0.160%</span></td><td><span class="neg">-$128.38</span></td><td><span class="neg">-$262.35</span></td></tr>
+<tr><td>2026-08-11</td><td>34</td><td>29%</td><td><span class="neg">-0.115%</span></td><td><span class="neg">-$78.08</span></td><td><span class="neg">-$154.12</span></td></tr>
+<tr><td>2026-08-12</td><td>51</td><td>31%</td><td><span class="neg">-0.088%</span></td><td><span class="neg">-$89.29</span></td><td><span class="neg">-$86.63</span></td></tr>
+<tr><td>2026-08-13</td><td>47</td><td>57%</td><td><span class="pos">+0.609%</span></td><td><span class="pos">+$572.56</span></td><td><span class="pos">+$261.75</span></td></tr>
+<tr><td>2026-08-14</td><td>48</td><td>29%</td><td><span class="neg">-0.113%</span></td><td><span class="neg">-$108.76</span></td><td><span class="pos">+$20.39</span></td></tr>
+<tr><td>2026-08-17</td><td>47</td><td>47%</td><td><span class="pos">+0.039%</span></td><td><span class="pos">+$36.80</span></td><td><span class="neg">-$39.57</span></td></tr>
+<tr><td>2026-08-18</td><td>38</td><td>37%</td><td><span class="neg">-0.058%</span></td><td><span class="neg">-$43.73</span></td><td><span class="neg">-$65.34</span></td></tr>
+<tr><td>2026-08-19</td><td>43</td><td>33%</td><td><span class="neg">-0.061%</span></td><td><span class="neg">-$52.61</span></td><td><span class="neg">-$96.65</span></td></tr>
+<tr><td>2026-08-20</td><td>51</td><td>39%</td><td><span class="pos">+0.021%</span></td><td><span class="pos">+$21.30</span></td><td><span class="neg">-$94.10</span></td></tr>
+<tr><td>2026-08-21</td><td>55</td><td>36%</td><td><span class="neg">-0.154%</span></td><td><span class="neg">-$169.64</span></td><td><span class="neg">-$435.50</span></td></tr>
+<tr><td>2026-08-24</td><td>47</td><td>40%</td><td><span class="neg">-0.029%</span></td><td><span class="neg">-$26.92</span></td><td><span class="neg">-$29.83</span></td></tr>
+<tr><td>2026-08-25</td><td>50</td><td>30%</td><td><span class="neg">-0.326%</span></td><td><span class="neg">-$326.25</span></td><td><span class="neg">-$410.20</span></td></tr>
+<tr><td>2026-08-26</td><td>54</td><td>39%</td><td><span class="neg">-0.039%</span></td><td><span class="neg">-$42.49</span></td><td><span class="neg">-$79.25</span></td></tr>
+<tr><td>2026-08-27</td><td>26</td><td>62%</td><td><span class="pos">+0.082%</span></td><td><span class="pos">+$42.66</span></td><td><span class="neg">-$41.64</span></td></tr>
+<tr><td>2026-08-28</td><td>29</td><td>41%</td><td><span class="pos">+0.079%</span></td><td><span class="pos">+$45.70</span></td><td><span class="neg">-$0.69</span></td></tr>
+<tr><td>2026-08-31</td><td>56</td><td>32%</td><td><span class="neg">-0.123%</span></td><td><span class="neg">-$138.28</span></td><td><span class="neg">-$156.87</span></td></tr>
+</table></div>
+<h3>Each stock (best to worst)</h3><div class="tbl"><table><tr><th>Stock</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Total return</th><th>Profit / loss</th></tr>
+<tr><td>SMCI</td><td>24</td><td>50%</td><td><span class="pos">+0.484%</span></td><td><span class="pos">+11.62%</span></td><td><span class="pos">+$232.48</span></td></tr>
+<tr><td>PLTR</td><td>34</td><td>35%</td><td><span class="pos">+0.301%</span></td><td><span class="pos">+10.22%</span></td><td><span class="pos">+$204.47</span></td></tr>
+<tr><td>SNDK</td><td>19</td><td>58%</td><td><span class="pos">+0.373%</span></td><td><span class="pos">+7.09%</span></td><td><span class="pos">+$141.89</span></td></tr>
+<tr><td>TSLA</td><td>31</td><td>55%</td><td><span class="pos">+0.213%</span></td><td><span class="pos">+6.61%</span></td><td><span class="pos">+$132.16</span></td></tr>
+<tr><td>MU</td><td>20</td><td>35%</td><td><span class="pos">+0.282%</span></td><td><span class="pos">+5.65%</span></td><td><span class="pos">+$112.99</span></td></tr>
+<tr><td>ARM</td><td>17</td><td>53%</td><td><span class="pos">+0.264%</span></td><td><span class="pos">+4.49%</span></td><td><span class="pos">+$89.88</span></td></tr>
+<tr><td>PANW</td><td>25</td><td>48%</td><td><span class="pos">+0.139%</span></td><td><span class="pos">+3.47%</span></td><td><span class="pos">+$69.39</span></td></tr>
+<tr><td>AZN</td><td>30</td><td>43%</td><td><span class="pos">+0.089%</span></td><td><span class="pos">+2.68%</span></td><td><span class="pos">+$53.63</span></td></tr>
+<tr><td>AMZN</td><td>30</td><td>50%</td><td><span class="pos">+0.080%</span></td><td><span class="pos">+2.40%</span></td><td><span class="pos">+$47.91</span></td></tr>
+<tr><td>AAPL</td><td>43</td><td>44%</td><td><span class="pos">+0.036%</span></td><td><span class="pos">+1.57%</span></td><td><span class="pos">+$31.31</span></td></tr>
+<tr><td>META</td><td>36</td><td>42%</td><td><span class="pos">+0.040%</span></td><td><span class="pos">+1.45%</span></td><td><span class="pos">+$28.94</span></td></tr>
+<tr><td>NVDA</td><td>33</td><td>39%</td><td><span class="pos">+0.039%</span></td><td><span class="pos">+1.30%</span></td><td><span class="pos">+$25.97</span></td></tr>
+<tr><td>COST</td><td>31</td><td>52%</td><td><span class="pos">+0.037%</span></td><td><span class="pos">+1.15%</span></td><td><span class="pos">+$22.95</span></td></tr>
+<tr><td>GOOGL</td><td>26</td><td>42%</td><td><span class="pos">+0.021%</span></td><td><span class="pos">+0.56%</span></td><td><span class="pos">+$11.17</span></td></tr>
+<tr><td>IREN</td><td>19</td><td>37%</td><td><span class="neg">-0.013%</span></td><td><span class="neg">-0.25%</span></td><td><span class="neg">-$4.91</span></td></tr>
+<tr><td>NBIS</td><td>16</td><td>25%</td><td><span class="neg">-0.019%</span></td><td><span class="neg">-0.30%</span></td><td><span class="neg">-$5.93</span></td></tr>
+<tr><td>AMD</td><td>27</td><td>37%</td><td><span class="neg">-0.016%</span></td><td><span class="neg">-0.44%</span></td><td><span class="neg">-$8.80</span></td></tr>
+<tr><td>AMGN</td><td>29</td><td>41%</td><td><span class="neg">-0.018%</span></td><td><span class="neg">-0.53%</span></td><td><span class="neg">-$10.51</span></td></tr>
+<tr><td>NFLX</td><td>34</td><td>35%</td><td><span class="neg">-0.017%</span></td><td><span class="neg">-0.58%</span></td><td><span class="neg">-$11.51</span></td></tr>
+<tr><td>AVGO</td><td>30</td><td>30%</td><td><span class="neg">-0.041%</span></td><td><span class="neg">-1.22%</span></td><td><span class="neg">-$24.47</span></td></tr>
+<tr><td>MSFT</td><td>33</td><td>33%</td><td><span class="neg">-0.061%</span></td><td><span class="neg">-2.02%</span></td><td><span class="neg">-$40.40</span></td></tr>
+<tr><td>LRCX</td><td>23</td><td>43%</td><td><span class="neg">-0.138%</span></td><td><span class="neg">-3.17%</span></td><td><span class="neg">-$63.46</span></td></tr>
+<tr><td>SHOP</td><td>34</td><td>29%</td><td><span class="neg">-0.097%</span></td><td><span class="neg">-3.29%</span></td><td><span class="neg">-$65.75</span></td></tr>
+<tr><td>ADI</td><td>26</td><td>38%</td><td><span class="neg">-0.135%</span></td><td><span class="neg">-3.50%</span></td><td><span class="neg">-$70.04</span></td></tr>
+<tr><td>LIN</td><td>32</td><td>28%</td><td><span class="neg">-0.110%</span></td><td><span class="neg">-3.53%</span></td><td><span class="neg">-$70.63</span></td></tr>
+<tr><td>MRVL</td><td>24</td><td>38%</td><td><span class="neg">-0.154%</span></td><td><span class="neg">-3.69%</span></td><td><span class="neg">-$73.83</span></td></tr>
+<tr><td>CSCO</td><td>38</td><td>29%</td><td><span class="neg">-0.128%</span></td><td><span class="neg">-4.86%</span></td><td><span class="neg">-$97.30</span></td></tr>
+<tr><td>TXN</td><td>26</td><td>31%</td><td><span class="neg">-0.233%</span></td><td><span class="neg">-6.07%</span></td><td><span class="neg">-$121.31</span></td></tr>
+<tr><td>ASML</td><td>32</td><td>19%</td><td><span class="neg">-0.197%</span></td><td><span class="neg">-6.30%</span></td><td><span class="neg">-$125.94</span></td></tr>
+<tr><td>CRWD</td><td>23</td><td>26%</td><td><span class="neg">-0.275%</span></td><td><span class="neg">-6.33%</span></td><td><span class="neg">-$126.66</span></td></tr>
+<tr><td>KLAC</td><td>23</td><td>30%</td><td><span class="neg">-0.276%</span></td><td><span class="neg">-6.35%</span></td><td><span class="neg">-$126.95</span></td></tr>
+<tr><td>AMAT</td><td>37</td><td>24%</td><td><span class="neg">-0.265%</span></td><td><span class="neg">-9.80%</span></td><td><span class="neg">-$196.02</span></td></tr>
+<tr><td>INTC</td><td>26</td><td>27%</td><td><span class="neg">-0.432%</span></td><td><span class="neg">-11.22%</span></td><td><span class="neg">-$224.49</span></td></tr>
+</table></div>
+<h3>Why trades were sold</h3><div class="tbl"><table><tr><th>Reason</th><th>Trades</th><th>Avg return</th><th>Profit / loss</th></tr>
+<tr><td>trend fade</td><td>678</td><td><span class="neg">-0.200%</span></td><td><span class="neg">-$2709.79</span></td></tr>
+<tr><td>close-out</td><td>150</td><td><span class="pos">+0.291%</span></td><td><span class="pos">+$873.67</span></td></tr>
+<tr><td>profit protect</td><td>58</td><td><span class="pos">+2.123%</span></td><td><span class="pos">+$2462.34</span></td></tr>
+<tr><td>broke support</td><td>45</td><td><span class="neg">-0.989%</span></td><td><span class="neg">-$889.99</span></td></tr>
+</table></div>
+<h2 id="2026-09">September 2026</h2>
+<p class="muted">21 trading days, 33 stocks, $2,000 per buy.</p>
+<div class="tiles">
+<div class="tile"><div class="k">Profit / loss ($2,000 per buy)</div><div class="v"><span class="neg">-$295.03</span></div><div class="d">baseline <span class="pos">+$746.94</span></div></div>
+<div class="tile"><div class="k">Total return, all trades</div><div class="v"><span class="neg">-14.75%</span></div><div class="d">baseline <span class="pos">+37.35%</span></div></div>
+<div class="tile"><div class="k">Average per trade</div><div class="v"><span class="neg">-0.015%</span></div><div class="d">baseline <span class="pos">+0.032%</span></div></div>
+<div class="tile"><div class="k">Trades</div><div class="v">965</div><div class="d">baseline 1164</div></div>
+<div class="tile"><div class="k">Win rate</div><div class="v">37.4%</div><div class="d">baseline 39.3%</div></div>
+<div class="tile"><div class="k">Days up</div><div class="v">7 of 21</div><div class="d">baseline 11</div></div>
+</div>
+<p>Average win <span class="pos">+0.559%</span>, average loss <span class="neg">-0.360%</span>. Best day <span class="pos">+$417.91</span>, worst day <span class="neg">-$295.84</span>. Days that hit the $100 daily loss limit: 6.</p>
+<h3>Profit / loss by day</h3><svg viewBox="0 0 920 178" width="100%" role="img" aria-label="Daily profit and loss in dollars"><line x1="24" x2="896" y1="80.0" y2="80.0" stroke="var(--line)"/><rect x="26.0" y="75.5" width="37.5" height="4.5" rx="2" fill="var(--bar-pos)"><title>2026-09-01: $26.12</title></rect><text x="44.8" y="172" text-anchor="middle">01</text><rect x="67.5" y="80.0" width="37.5" height="6.0" rx="2" fill="var(--bar-neg)"><title>2026-09-02: $-34.71</title></rect><text x="86.3" y="172" text-anchor="middle">02</text><rect x="109.0" y="72.9" width="37.5" height="7.1" rx="2" fill="var(--bar-pos)"><title>2026-09-03: $41.37</title></rect><text x="127.8" y="172" text-anchor="middle">03</text><rect x="150.6" y="59.5" width="37.5" height="20.5" rx="2" fill="var(--bar-pos)"><title>2026-09-04: $118.92</title></rect><text x="169.3" y="172" text-anchor="middle">04</text><rect x="192.1" y="80.0" width="37.5" height="20.7" rx="2" fill="var(--bar-neg)"><title>2026-09-08: $-120.30</title></rect><text x="210.9" y="172" text-anchor="middle">08</text><rect x="233.6" y="80.0" width="37.5" height="31.3" rx="2" fill="var(--bar-neg)"><title>2026-09-09: $-181.56</title></rect><text x="252.4" y="172" text-anchor="middle">09</text><rect x="275.1" y="80.0" width="37.5" height="10.4" rx="2" fill="var(--bar-neg)"><title>2026-09-10: $-60.16</title></rect><text x="293.9" y="172" text-anchor="middle">10</text><rect x="316.7" y="80.0" width="37.5" height="9.9" rx="2" fill="var(--bar-neg)"><title>2026-09-11: $-57.36</title></rect><text x="335.4" y="172" text-anchor="middle">11</text><rect x="358.2" y="36.7" width="37.5" height="43.3" rx="2" fill="var(--bar-pos)"><title>2026-09-14: $251.09</title></rect><text x="377.0" y="172" text-anchor="middle">14</text><rect x="399.7" y="80.0" width="37.5" height="29.3" rx="2" fill="var(--bar-neg)"><title>2026-09-15: $-170.09</title></rect><text x="418.5" y="172" text-anchor="middle">15</text><rect x="441.2" y="80.0" width="37.5" height="51.0" rx="2" fill="var(--bar-neg)"><title>2026-09-16: $-295.84</title></rect><text x="460.0" y="172" text-anchor="middle">16</text><rect x="482.8" y="80.0" width="37.5" height="20.2" rx="2" fill="var(--bar-neg)"><title>2026-09-17: $-117.22</title></rect><text x="501.5" y="172" text-anchor="middle">17</text><rect x="524.3" y="40.1" width="37.5" height="39.9" rx="2" fill="var(--bar-pos)"><title>2026-09-18: $231.69</title></rect><text x="543.0" y="172" text-anchor="middle">18</text><rect x="565.8" y="8.0" width="37.5" height="72.0" rx="2" fill="var(--bar-pos)"><title>2026-09-21: $417.91</title></rect><text x="584.6" y="172" text-anchor="middle">21</text><rect x="607.3" y="80.0" width="37.5" height="1.4" rx="2" fill="var(--bar-neg)"><title>2026-09-22: $-8.11</title></rect><text x="626.1" y="172" text-anchor="middle">22</text><rect x="648.9" y="80.0" width="37.5" height="12.6" rx="2" fill="var(--bar-neg)"><title>2026-09-23: $-73.02</title></rect><text x="667.6" y="172" text-anchor="middle">23</text><rect x="690.4" y="75.5" width="37.5" height="4.5" rx="2" fill="var(--bar-pos)"><title>2026-09-24: $26.22</title></rect><text x="709.1" y="172" text-anchor="middle">24</text><rect x="731.9" y="80.0" width="37.5" height="19.1" rx="2" fill="var(--bar-neg)"><title>2026-09-25: $-110.70</title></rect><text x="750.7" y="172" text-anchor="middle">25</text><rect x="773.4" y="80.0" width="37.5" height="11.1" rx="2" fill="var(--bar-neg)"><title>2026-09-28: $-64.60</title></rect><text x="792.2" y="172" text-anchor="middle">28</text><rect x="815.0" y="80.0" width="37.5" height="10.7" rx="2" fill="var(--bar-neg)"><title>2026-09-29: $-62.31</title></rect><text x="833.7" y="172" text-anchor="middle">29</text><rect x="856.5" y="80.0" width="37.5" height="9.0" rx="2" fill="var(--bar-neg)"><title>2026-09-30: $-52.38</title></rect><text x="875.2" y="172" text-anchor="middle">30</text><text x="24" y="12">+$418</text><text x="24" y="158">-$418</text></svg>
+<h3>Each day</h3><div class="tbl"><table><tr><th>Day</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Profit / loss</th><th>Baseline P/L</th></tr>
+<tr><td>2026-09-01</td><td>44</td><td>30%</td><td><span class="pos">+0.030%</span></td><td><span class="pos">+$26.12</span></td><td><span class="pos">+$55.53</span></td></tr>
+<tr><td>2026-09-02</td><td>43</td><td>44%</td><td><span class="neg">-0.040%</span></td><td><span class="neg">-$34.71</span></td><td><span class="neg">-$27.97</span></td></tr>
+<tr><td>2026-09-03</td><td>45</td><td>47%</td><td><span class="pos">+0.046%</span></td><td><span class="pos">+$41.37</span></td><td><span class="pos">+$154.08</span></td></tr>
+<tr><td>2026-09-04</td><td>40</td><td>45%</td><td><span class="pos">+0.149%</span></td><td><span class="pos">+$118.92</span></td><td><span class="pos">+$230.97</span></td></tr>
+<tr><td>2026-09-08</td><td>49</td><td>22%</td><td><span class="neg">-0.123%</span></td><td><span class="neg">-$120.30</span></td><td><span class="pos">+$260.60</span></td></tr>
+<tr><td>2026-09-09</td><td>33</td><td>24%</td><td><span class="neg">-0.275%</span></td><td><span class="neg">-$181.56</span></td><td><span class="neg">-$149.02</span></td></tr>
+<tr><td>2026-09-10</td><td>37</td><td>35%</td><td><span class="neg">-0.081%</span></td><td><span class="neg">-$60.16</span></td><td><span class="neg">-$52.83</span></td></tr>
+<tr><td>2026-09-11</td><td>43</td><td>37%</td><td><span class="neg">-0.067%</span></td><td><span class="neg">-$57.36</span></td><td><span class="neg">-$131.15</span></td></tr>
+<tr><td>2026-09-14</td><td>42</td><td>38%</td><td><span class="pos">+0.299%</span></td><td><span class="pos">+$251.09</span></td><td><span class="pos">+$239.56</span></td></tr>
+<tr><td>2026-09-15</td><td>54</td><td>28%</td><td><span class="neg">-0.157%</span></td><td><span class="neg">-$170.09</span></td><td><span class="neg">-$211.13</span></td></tr>
+<tr><td>2026-09-16</td><td>49</td><td>18%</td><td><span class="neg">-0.302%</span></td><td><span class="neg">-$295.84</span></td><td><span class="neg">-$346.30</span></td></tr>
+<tr><td>2026-09-17</td><td>47</td><td>28%</td><td><span class="neg">-0.125%</span></td><td><span class="neg">-$117.22</span></td><td><span class="pos">+$8.29</span></td></tr>
+<tr><td>2026-09-18</td><td>49</td><td>57%</td><td><span class="pos">+0.236%</span></td><td><span class="pos">+$231.69</span></td><td><span class="pos">+$219.44</span></td></tr>
+<tr><td>2026-09-21</td><td>50</td><td>54%</td><td><span class="pos">+0.418%</span></td><td><span class="pos">+$417.91</span></td><td><span class="pos">+$866.94</span></td></tr>
+<tr><td>2026-09-22</td><td>55</td><td>45%</td><td><span class="neg">-0.007%</span></td><td><span class="neg">-$8.11</span></td><td><span class="neg">-$13.46</span></td></tr>
+<tr><td>2026-09-23</td><td>42</td><td>40%</td><td><span class="neg">-0.087%</span></td><td><span class="neg">-$73.02</span></td><td><span class="neg">-$136.50</span></td></tr>
+<tr><td>2026-09-24</td><td>50</td><td>44%</td><td><span class="pos">+0.026%</span></td><td><span class="pos">+$26.22</span></td><td><span class="pos">+$8.60</span></td></tr>
+<tr><td>2026-09-25</td><td>43</td><td>37%</td><td><span class="neg">-0.129%</span></td><td><span class="neg">-$110.70</span></td><td><span class="neg">-$218.59</span></td></tr>
+<tr><td>2026-09-28</td><td>48</td><td>25%</td><td><span class="neg">-0.067%</span></td><td><span class="neg">-$64.60</span></td><td><span class="pos">+$18.75</span></td></tr>
+<tr><td>2026-09-29</td><td>57</td><td>40%</td><td><span class="neg">-0.055%</span></td><td><span class="neg">-$62.31</span></td><td><span class="neg">-$68.35</span></td></tr>
+<tr><td>2026-09-30</td><td>45</td><td>42%</td><td><span class="neg">-0.058%</span></td><td><span class="neg">-$52.38</span></td><td><span class="pos">+$39.49</span></td></tr>
+</table></div>
+<h3>Each stock (best to worst)</h3><div class="tbl"><table><tr><th>Stock</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Total return</th><th>Profit / loss</th></tr>
+<tr><td>CRWD</td><td>19</td><td>53%</td><td><span class="pos">+0.662%</span></td><td><span class="pos">+12.58%</span></td><td><span class="pos">+$251.64</span></td></tr>
+<tr><td>PANW</td><td>19</td><td>53%</td><td><span class="pos">+0.496%</span></td><td><span class="pos">+9.42%</span></td><td><span class="pos">+$188.44</span></td></tr>
+<tr><td>SHOP</td><td>25</td><td>52%</td><td><span class="pos">+0.275%</span></td><td><span class="pos">+6.88%</span></td><td><span class="pos">+$137.59</span></td></tr>
+<tr><td>AAPL</td><td>31</td><td>48%</td><td><span class="pos">+0.127%</span></td><td><span class="pos">+3.94%</span></td><td><span class="pos">+$78.79</span></td></tr>
+<tr><td>INTC</td><td>27</td><td>41%</td><td><span class="pos">+0.111%</span></td><td><span class="pos">+2.99%</span></td><td><span class="pos">+$59.77</span></td></tr>
+<tr><td>SMCI</td><td>25</td><td>32%</td><td><span class="pos">+0.060%</span></td><td><span class="pos">+1.49%</span></td><td><span class="pos">+$29.81</span></td></tr>
+<tr><td>TSLA</td><td>20</td><td>35%</td><td><span class="pos">+0.071%</span></td><td><span class="pos">+1.41%</span></td><td><span class="pos">+$28.29</span></td></tr>
+<tr><td>AMGN</td><td>35</td><td>40%</td><td><span class="pos">+0.040%</span></td><td><span class="pos">+1.40%</span></td><td><span class="pos">+$27.99</span></td></tr>
+<tr><td>NBIS</td><td>18</td><td>56%</td><td><span class="pos">+0.078%</span></td><td><span class="pos">+1.40%</span></td><td><span class="pos">+$27.98</span></td></tr>
+<tr><td>LIN</td><td>33</td><td>52%</td><td><span class="pos">+0.027%</span></td><td><span class="pos">+0.88%</span></td><td><span class="pos">+$17.60</span></td></tr>
+<tr><td>ADI</td><td>31</td><td>42%</td><td><span class="pos">+0.023%</span></td><td><span class="pos">+0.71%</span></td><td><span class="pos">+$14.28</span></td></tr>
+<tr><td>TXN</td><td>34</td><td>41%</td><td><span class="pos">+0.020%</span></td><td><span class="pos">+0.68%</span></td><td><span class="pos">+$13.55</span></td></tr>
+<tr><td>AMZN</td><td>34</td><td>47%</td><td><span class="pos">+0.014%</span></td><td><span class="pos">+0.47%</span></td><td><span class="pos">+$9.45</span></td></tr>
+<tr><td>SNDK</td><td>27</td><td>44%</td><td><span class="pos">+0.016%</span></td><td><span class="pos">+0.42%</span></td><td><span class="pos">+$8.47</span></td></tr>
+<tr><td>NFLX</td><td>26</td><td>35%</td><td><span class="neg">-0.004%</span></td><td><span class="neg">-0.12%</span></td><td><span class="neg">-$2.30</span></td></tr>
+<tr><td>CSCO</td><td>40</td><td>40%</td><td><span class="neg">-0.006%</span></td><td><span class="neg">-0.25%</span></td><td><span class="neg">-$4.96</span></td></tr>
+<tr><td>MSFT</td><td>34</td><td>32%</td><td><span class="neg">-0.008%</span></td><td><span class="neg">-0.26%</span></td><td><span class="neg">-$5.23</span></td></tr>
+<tr><td>IREN</td><td>14</td><td>36%</td><td><span class="neg">-0.040%</span></td><td><span class="neg">-0.56%</span></td><td><span class="neg">-$11.26</span></td></tr>
+<tr><td>AZN</td><td>33</td><td>42%</td><td><span class="neg">-0.018%</span></td><td><span class="neg">-0.59%</span></td><td><span class="neg">-$11.70</span></td></tr>
+<tr><td>NVDA</td><td>25</td><td>28%</td><td><span class="neg">-0.036%</span></td><td><span class="neg">-0.90%</span></td><td><span class="neg">-$18.06</span></td></tr>
+<tr><td>COST</td><td>35</td><td>37%</td><td><span class="neg">-0.028%</span></td><td><span class="neg">-1.00%</span></td><td><span class="neg">-$19.91</span></td></tr>
+<tr><td>AMD</td><td>22</td><td>27%</td><td><span class="neg">-0.066%</span></td><td><span class="neg">-1.44%</span></td><td><span class="neg">-$28.86</span></td></tr>
+<tr><td>KLAC</td><td>35</td><td>37%</td><td><span class="neg">-0.053%</span></td><td><span class="neg">-1.87%</span></td><td><span class="neg">-$37.31</span></td></tr>
+<tr><td>PLTR</td><td>32</td><td>25%</td><td><span class="neg">-0.061%</span></td><td><span class="neg">-1.96%</span></td><td><span class="neg">-$39.18</span></td></tr>
+<tr><td>AVGO</td><td>33</td><td>33%</td><td><span class="neg">-0.079%</span></td><td><span class="neg">-2.62%</span></td><td><span class="neg">-$52.44</span></td></tr>
+<tr><td>AMAT</td><td>35</td><td>29%</td><td><span class="neg">-0.089%</span></td><td><span class="neg">-3.13%</span></td><td><span class="neg">-$62.60</span></td></tr>
+<tr><td>GOOGL</td><td>35</td><td>37%</td><td><span class="neg">-0.105%</span></td><td><span class="neg">-3.68%</span></td><td><span class="neg">-$73.59</span></td></tr>
+<tr><td>MRVL</td><td>25</td><td>32%</td><td><span class="neg">-0.161%</span></td><td><span class="neg">-4.04%</span></td><td><span class="neg">-$80.72</span></td></tr>
+<tr><td>ASML</td><td>37</td><td>27%</td><td><span class="neg">-0.118%</span></td><td><span class="neg">-4.35%</span></td><td><span class="neg">-$87.04</span></td></tr>
+<tr><td>META</td><td>32</td><td>34%</td><td><span class="neg">-0.139%</span></td><td><span class="neg">-4.44%</span></td><td><span class="neg">-$88.71</span></td></tr>
+<tr><td>LRCX</td><td>33</td><td>30%</td><td><span class="neg">-0.150%</span></td><td><span class="neg">-4.95%</span></td><td><span class="neg">-$99.01</span></td></tr>
+<tr><td>MU</td><td>31</td><td>19%</td><td><span class="neg">-0.315%</span></td><td><span class="neg">-9.77%</span></td><td><span class="neg">-$195.44</span></td></tr>
+<tr><td>ARM</td><td>30</td><td>33%</td><td><span class="neg">-0.451%</span></td><td><span class="neg">-13.52%</span></td><td><span class="neg">-$270.33</span></td></tr>
+</table></div>
+<h3>Why trades were sold</h3><div class="tbl"><table><tr><th>Reason</th><th>Trades</th><th>Avg return</th><th>Profit / loss</th></tr>
+<tr><td>trend fade</td><td>705</td><td><span class="neg">-0.172%</span></td><td><span class="neg">-$2425.99</span></td></tr>
+<tr><td>close-out</td><td>161</td><td><span class="pos">+0.222%</span></td><td><span class="pos">+$715.72</span></td></tr>
+<tr><td>profit protect</td><td>54</td><td><span class="pos">+1.949%</span></td><td><span class="pos">+$2104.85</span></td></tr>
+<tr><td>broke support</td><td>45</td><td><span class="neg">-0.766%</span></td><td><span class="neg">-$689.61</span></td></tr>
+</table></div>
+<h2 id="2026-10">October 2026 (Oct 1-16)</h2>
+<p class="muted">12 trading days, 33 stocks, $2,000 per buy.</p>
+<div class="tiles">
+<div class="tile"><div class="k">Profit / loss ($2,000 per buy)</div><div class="v"><span class="neg">-$480.47</span></div><div class="d">baseline <span class="neg">-$664.20</span></div></div>
+<div class="tile"><div class="k">Total return, all trades</div><div class="v"><span class="neg">-24.02%</span></div><div class="d">baseline <span class="neg">-33.21%</span></div></div>
+<div class="tile"><div class="k">Average per trade</div><div class="v"><span class="neg">-0.050%</span></div><div class="d">baseline <span class="neg">-0.057%</span></div></div>
+<div class="tile"><div class="k">Trades</div><div class="v">478</div><div class="d">baseline 585</div></div>
+<div class="tile"><div class="k">Win rate</div><div class="v">33.9%</div><div class="d">baseline 34.0%</div></div>
+<div class="tile"><div class="k">Days up</div><div class="v">5 of 12</div><div class="d">baseline 3</div></div>
+</div>
+<p>Average win <span class="pos">+0.530%</span>, average loss <span class="neg">-0.350%</span>. Best day <span class="pos">+$175.53</span>, worst day <span class="neg">-$256.38</span>. Days that hit the $100 daily loss limit: 4.</p>
+<h3>Profit / loss by day</h3><svg viewBox="0 0 920 178" width="100%" role="img" aria-label="Daily profit and loss in dollars"><line x1="24" x2="896" y1="80.0" y2="80.0" stroke="var(--line)"/><rect x="26.0" y="80.0" width="68.7" height="59.9" rx="2" fill="var(--bar-neg)"><title>2026-10-01: $-213.44</title></rect><text x="60.3" y="172" text-anchor="middle">01</text><rect x="98.7" y="80.0" width="68.7" height="41.3" rx="2" fill="var(--bar-neg)"><title>2026-10-02: $-146.96</title></rect><text x="133.0" y="172" text-anchor="middle">02</text><rect x="171.3" y="80.0" width="68.7" height="20.3" rx="2" fill="var(--bar-neg)"><title>2026-10-05: $-72.28</title></rect><text x="205.7" y="172" text-anchor="middle">05</text><rect x="244.0" y="65.6" width="68.7" height="14.4" rx="2" fill="var(--bar-pos)"><title>2026-10-06: $51.20</title></rect><text x="278.3" y="172" text-anchor="middle">06</text><rect x="316.7" y="34.3" width="68.7" height="45.7" rx="2" fill="var(--bar-pos)"><title>2026-10-07: $162.90</title></rect><text x="351.0" y="172" text-anchor="middle">07</text><rect x="389.3" y="80.0" width="68.7" height="72.0" rx="2" fill="var(--bar-neg)"><title>2026-10-08: $-256.38</title></rect><text x="423.7" y="172" text-anchor="middle">08</text><rect x="462.0" y="30.7" width="68.7" height="49.3" rx="2" fill="var(--bar-pos)"><title>2026-10-09: $175.53</title></rect><text x="496.3" y="172" text-anchor="middle">09</text><rect x="534.7" y="71.8" width="68.7" height="8.2" rx="2" fill="var(--bar-pos)"><title>2026-10-12: $29.08</title></rect><text x="569.0" y="172" text-anchor="middle">12</text><rect x="607.3" y="80.0" width="68.7" height="33.7" rx="2" fill="var(--bar-neg)"><title>2026-10-13: $-119.83</title></rect><text x="641.7" y="172" text-anchor="middle">13</text><rect x="680.0" y="80.0" width="68.7" height="5.7" rx="2" fill="var(--bar-neg)"><title>2026-10-14: $-20.27</title></rect><text x="714.3" y="172" text-anchor="middle">14</text><rect x="752.7" y="72.3" width="68.7" height="7.7" rx="2" fill="var(--bar-pos)"><title>2026-10-15: $27.48</title></rect><text x="787.0" y="172" text-anchor="middle">15</text><rect x="825.3" y="80.0" width="68.7" height="27.4" rx="2" fill="var(--bar-neg)"><title>2026-10-16: $-97.50</title></rect><text x="859.7" y="172" text-anchor="middle">16</text><text x="24" y="12">+$256</text><text x="24" y="158">-$256</text></svg>
+<h3>Each day</h3><div class="tbl"><table><tr><th>Day</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Profit / loss</th><th>Baseline P/L</th></tr>
+<tr><td>2026-10-01</td><td>48</td><td>25%</td><td><span class="neg">-0.222%</span></td><td><span class="neg">-$213.44</span></td><td><span class="neg">-$166.29</span></td></tr>
+<tr><td>2026-10-02</td><td>40</td><td>22%</td><td><span class="neg">-0.184%</span></td><td><span class="neg">-$146.96</span></td><td><span class="neg">-$212.76</span></td></tr>
+<tr><td>2026-10-05</td><td>57</td><td>37%</td><td><span class="neg">-0.063%</span></td><td><span class="neg">-$72.28</span></td><td><span class="neg">-$77.50</span></td></tr>
+<tr><td>2026-10-06</td><td>43</td><td>33%</td><td><span class="pos">+0.060%</span></td><td><span class="pos">+$51.20</span></td><td><span class="neg">-$5.70</span></td></tr>
+<tr><td>2026-10-07</td><td>39</td><td>54%</td><td><span class="pos">+0.209%</span></td><td><span class="pos">+$162.90</span></td><td><span class="pos">+$221.94</span></td></tr>
+<tr><td>2026-10-08</td><td>46</td><td>20%</td><td><span class="neg">-0.279%</span></td><td><span class="neg">-$256.38</span></td><td><span class="neg">-$269.86</span></td></tr>
+<tr><td>2026-10-09</td><td>37</td><td>43%</td><td><span class="pos">+0.237%</span></td><td><span class="pos">+$175.53</span></td><td><span class="pos">+$177.81</span></td></tr>
+<tr><td>2026-10-12</td><td>41</td><td>41%</td><td><span class="pos">+0.035%</span></td><td><span class="pos">+$29.08</span></td><td><span class="neg">-$1.27</span></td></tr>
+<tr><td>2026-10-13</td><td>46</td><td>30%</td><td><span class="neg">-0.130%</span></td><td><span class="neg">-$119.83</span></td><td><span class="neg">-$150.00</span></td></tr>
+<tr><td>2026-10-14</td><td>29</td><td>38%</td><td><span class="neg">-0.035%</span></td><td><span class="neg">-$20.27</span></td><td><span class="neg">-$52.19</span></td></tr>
+<tr><td>2026-10-15</td><td>29</td><td>45%</td><td><span class="pos">+0.047%</span></td><td><span class="pos">+$27.48</span></td><td><span class="pos">+$203.58</span></td></tr>
+<tr><td>2026-10-16</td><td>23</td><td>22%</td><td><span class="neg">-0.212%</span></td><td><span class="neg">-$97.50</span></td><td><span class="neg">-$331.96</span></td></tr>
+</table></div>
+<h3>Each stock (best to worst)</h3><div class="tbl"><table><tr><th>Stock</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Total return</th><th>Profit / loss</th></tr>
+<tr><td>CSCO</td><td>18</td><td>44%</td><td><span class="pos">+0.268%</span></td><td><span class="pos">+4.82%</span></td><td><span class="pos">+$96.48</span></td></tr>
+<tr><td>SHOP</td><td>16</td><td>50%</td><td><span class="pos">+0.184%</span></td><td><span class="pos">+2.94%</span></td><td><span class="pos">+$58.77</span></td></tr>
+<tr><td>AVGO</td><td>17</td><td>29%</td><td><span class="pos">+0.140%</span></td><td><span class="pos">+2.38%</span></td><td><span class="pos">+$47.52</span></td></tr>
+<tr><td>AMGN</td><td>13</td><td>54%</td><td><span class="pos">+0.159%</span></td><td><span class="pos">+2.07%</span></td><td><span class="pos">+$41.42</span></td></tr>
+<tr><td>AZN</td><td>12</td><td>50%</td><td><span class="pos">+0.171%</span></td><td><span class="pos">+2.05%</span></td><td><span class="pos">+$40.97</span></td></tr>
+<tr><td>NFLX</td><td>19</td><td>47%</td><td><span class="pos">+0.079%</span></td><td><span class="pos">+1.50%</span></td><td><span class="pos">+$29.94</span></td></tr>
+<tr><td>MU</td><td>11</td><td>45%</td><td><span class="pos">+0.121%</span></td><td><span class="pos">+1.34%</span></td><td><span class="pos">+$26.71</span></td></tr>
+<tr><td>AMZN</td><td>20</td><td>30%</td><td><span class="pos">+0.052%</span></td><td><span class="pos">+1.04%</span></td><td><span class="pos">+$20.82</span></td></tr>
+<tr><td>LIN</td><td>15</td><td>47%</td><td><span class="pos">+0.063%</span></td><td><span class="pos">+0.94%</span></td><td><span class="pos">+$18.85</span></td></tr>
+<tr><td>TSLA</td><td>17</td><td>41%</td><td><span class="pos">+0.039%</span></td><td><span class="pos">+0.67%</span></td><td><span class="pos">+$13.36</span></td></tr>
+<tr><td>PLTR</td><td>18</td><td>28%</td><td><span class="pos">+0.032%</span></td><td><span class="pos">+0.58%</span></td><td><span class="pos">+$11.53</span></td></tr>
+<tr><td>MRVL</td><td>11</td><td>27%</td><td><span class="pos">+0.004%</span></td><td><span class="pos">+0.04%</span></td><td><span class="pos">+$0.87</span></td></tr>
+<tr><td>AMD</td><td>9</td><td>22%</td><td><span class="neg">-0.014%</span></td><td><span class="neg">-0.13%</span></td><td><span class="neg">-$2.58</span></td></tr>
+<tr><td>NBIS</td><td>15</td><td>27%</td><td><span class="neg">-0.013%</span></td><td><span class="neg">-0.19%</span></td><td><span class="neg">-$3.83</span></td></tr>
+<tr><td>META</td><td>13</td><td>38%</td><td><span class="neg">-0.023%</span></td><td><span class="neg">-0.29%</span></td><td><span class="neg">-$5.86</span></td></tr>
+<tr><td>TXN</td><td>20</td><td>35%</td><td><span class="neg">-0.024%</span></td><td><span class="neg">-0.49%</span></td><td><span class="neg">-$9.74</span></td></tr>
+<tr><td>NVDA</td><td>16</td><td>38%</td><td><span class="neg">-0.033%</span></td><td><span class="neg">-0.52%</span></td><td><span class="neg">-$10.45</span></td></tr>
+<tr><td>COST</td><td>23</td><td>35%</td><td><span class="neg">-0.024%</span></td><td><span class="neg">-0.54%</span></td><td><span class="neg">-$10.83</span></td></tr>
+<tr><td>ADI</td><td>17</td><td>53%</td><td><span class="neg">-0.042%</span></td><td><span class="neg">-0.72%</span></td><td><span class="neg">-$14.37</span></td></tr>
+<tr><td>MSFT</td><td>16</td><td>25%</td><td><span class="neg">-0.055%</span></td><td><span class="neg">-0.88%</span></td><td><span class="neg">-$17.54</span></td></tr>
+<tr><td>ARM</td><td>8</td><td>25%</td><td><span class="neg">-0.161%</span></td><td><span class="neg">-1.29%</span></td><td><span class="neg">-$25.71</span></td></tr>
+<tr><td>PANW</td><td>10</td><td>30%</td><td><span class="neg">-0.139%</span></td><td><span class="neg">-1.39%</span></td><td><span class="neg">-$27.73</span></td></tr>
+<tr><td>GOOGL</td><td>20</td><td>40%</td><td><span class="neg">-0.080%</span></td><td><span class="neg">-1.60%</span></td><td><span class="neg">-$32.08</span></td></tr>
+<tr><td>SMCI</td><td>11</td><td>18%</td><td><span class="neg">-0.151%</span></td><td><span class="neg">-1.67%</span></td><td><span class="neg">-$33.31</span></td></tr>
+<tr><td>AAPL</td><td>23</td><td>22%</td><td><span class="neg">-0.106%</span></td><td><span class="neg">-2.43%</span></td><td><span class="neg">-$48.57</span></td></tr>
+<tr><td>SNDK</td><td>9</td><td>33%</td><td><span class="neg">-0.306%</span></td><td><span class="neg">-2.76%</span></td><td><span class="neg">-$55.12</span></td></tr>
+<tr><td>KLAC</td><td>11</td><td>27%</td><td><span class="neg">-0.276%</span></td><td><span class="neg">-3.03%</span></td><td><span class="neg">-$60.62</span></td></tr>
+<tr><td>CRWD</td><td>12</td><td>33%</td><td><span class="neg">-0.255%</span></td><td><span class="neg">-3.06%</span></td><td><span class="neg">-$61.27</span></td></tr>
+<tr><td>LRCX</td><td>10</td><td>10%</td><td><span class="neg">-0.400%</span></td><td><span class="neg">-4.00%</span></td><td><span class="neg">-$80.07</span></td></tr>
+<tr><td>INTC</td><td>12</td><td>17%</td><td><span class="neg">-0.374%</span></td><td><span class="neg">-4.49%</span></td><td><span class="neg">-$89.78</span></td></tr>
+<tr><td>AMAT</td><td>16</td><td>38%</td><td><span class="neg">-0.282%</span></td><td><span class="neg">-4.51%</span></td><td><span class="neg">-$90.18</span></td></tr>
+<tr><td>ASML</td><td>11</td><td>9%</td><td><span class="neg">-0.412%</span></td><td><span class="neg">-4.53%</span></td><td><span class="neg">-$90.62</span></td></tr>
+<tr><td>IREN</td><td>9</td><td>11%</td><td><span class="neg">-0.653%</span></td><td><span class="neg">-5.87%</span></td><td><span class="neg">-$117.46</span></td></tr>
+</table></div>
+<h3>Why trades were sold</h3><div class="tbl"><table><tr><th>Reason</th><th>Trades</th><th>Avg return</th><th>Profit / loss</th></tr>
+<tr><td>trend fade</td><td>354</td><td><span class="neg">-0.164%</span></td><td><span class="neg">-$1164.36</span></td></tr>
+<tr><td>close-out</td><td>84</td><td><span class="pos">+0.222%</span></td><td><span class="pos">+$372.98</span></td></tr>
+<tr><td>profit protect</td><td>22</td><td><span class="pos">+1.557%</span></td><td><span class="pos">+$684.88</span></td></tr>
+<tr><td>broke support</td><td>18</td><td><span class="neg">-1.039%</span></td><td><span class="neg">-$373.97</span></td></tr>
+</table></div>
+<h2>How this was tested</h2><p>5-minute regular-hours bars from Robinhood for the 33 stocks in config.json, Jul 1 to Oct 16, 2026 (Jun 30 used only to warm up the indicators). Every rule was decided at bar closes and filled at the bar close, $2,000 per buy (fractional shares, so every stock is the same dollar size), no costs or slippage, no $12,000 money cap and no $100 daily loss limit (days that would have hit it are counted above). All settings were fixed before the run and are the same for every stock and day. A backtest shows how a rule would have done on these days only; it does not predict future results.</p></main></body></html>

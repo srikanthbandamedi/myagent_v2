@@ -1,0 +1,240 @@
+2026-11-03T19:29:18,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 890f787a9b73ec636f451f2181c48d28fea2a7b2.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-03.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 890f787a9b73ec636f451f2181c48d28fea2a7b2
+output; run
+$ git reset --hard
+to recover.
+2026-11-05T18:24:04,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit c05542fc0e10d689073ef82070121f6be7eac552.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-05.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff c05542fc0e10d689073ef82070121f6be7eac552
+output; run
+$ git reset --hard
+to recover.
+2026-11-05T18:34:00,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 4a5dcb6a73f2a097f1da98d6972ad92685b956d1.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-05.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 4a5dcb6a73f2a097f1da98d6972ad92685b956d1
+output; run
+$ git reset --hard
+to recover.
+2026-11-05T19:18:59,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 2b9a20bdbd374daf6a0352fd282d687949349481.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-05.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 2b9a20bdbd374daf6a0352fd282d687949349481
+output; run
+$ git reset --hard
+to recover.
+2026-11-05T19:43:59,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit a2533f137b58b48e18604d93c233c9f2199f1978.
+hint: You have divergent branches and need to specify how to reconcile them.
+hint: You can do so by running one of the following commands sometime before
+hint: your next pull:
+hint: 
+hint:   git config pull.rebase false  # merge
+hint:   git config pull.rebase true   # rebase
+hint:   git config pull.ff only       # fast-forward only
+hint: 
+hint: You can replace "git config" with "git config --global" to set a default
+hint: preference for all repositories. You can also pass --rebase; --no-rebase;
+hint: or --ff-only on the command line to override the configured default per
+hint: invocation.
+fatal: Need to specify how to reconcile divergent branches.
+2026-11-05T20:13:40,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 914deab8304db4291652b99f8e06d7c5c538a67a.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-05.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 914deab8304db4291652b99f8e06d7c5c538a67a
+output; run
+$ git reset --hard
+to recover.
+2026-11-05T20:58:37,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit ede8a4b34eb447eeb53ee19cb93ea49b86af2912.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-05.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff ede8a4b34eb447eeb53ee19cb93ea49b86af2912
+output; run
+$ git reset --hard
+to recover.
+2026-11-05T21:03:38,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit a6be618152a39d36ab911aeaaca2510b54dd2bd2.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-05.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff a6be618152a39d36ab911aeaaca2510b54dd2bd2
+output; run
+$ git reset --hard
+to recover.
+2026-11-06T15:24:03,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 3bf6ef382928e5169c7e72035d47455b381cbce8.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-06.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 3bf6ef382928e5169c7e72035d47455b381cbce8
+output; run
+$ git reset --hard
+to recover.
+2026-11-06T15:29:27,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 4269eb65b50c16853c4516d2d97646c71736fe2d.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-06.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 4269eb65b50c16853c4516d2d97646c71736fe2d
+output; run
+$ git reset --hard
+to recover.
+2026-11-06T15:58:03,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 6cfd47e775a5c9dac598f3d27f4c7aea55fefe70.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-06.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 6cfd47e775a5c9dac598f3d27f4c7aea55fefe70
+output; run
+$ git reset --hard
+to recover.
+2026-11-06T17:32:59,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 42657d7306effb3e6593586c76edd45a912df2dd.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-06.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 42657d7306effb3e6593586c76edd45a912df2dd
+output; run
+$ git reset --hard
+to recover.
+2026-11-06T18:12:58,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 4c450ec5420faea5513a02d57a4dbbeac90e466d.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-06.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 4c450ec5420faea5513a02d57a4dbbeac90e466d
+output; run
+$ git reset --hard
+to recover.
+2026-11-06T18:22:57,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit e44255e4579609ed709892966831ad90813700f9.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-06.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff e44255e4579609ed709892966831ad90813700f9
+output; run
+$ git reset --hard
+to recover.
+2026-11-06T19:59:21,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 49d1228d1942815a0f43319fc81b51590c3c1c06.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-06.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 49d1228d1942815a0f43319fc81b51590c3c1c06
+output; run
+$ git reset --hard
+to recover.
+2026-11-06T20:24:02,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit f0d33f1f47a7be3afb2b07c8f01627da6e2fb6b6.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-06.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff f0d33f1f47a7be3afb2b07c8f01627da6e2fb6b6
+output; run
+$ git reset --hard
+to recover.
+2026-11-06T20:44:05,website: pull: warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 4e17b6f554aaafdc1e86ac3df3bec07a44305857.
+error: Your local changes to the following files would be overwritten by merge:
+	logs/2026-11-06.txt
+	logs/index.json
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff 4e17b6f554aaafdc1e86ac3df3bec07a44305857
+output; run
+$ git reset --hard
+to recover.

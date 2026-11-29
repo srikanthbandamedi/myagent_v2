@@ -1,0 +1,32 @@
+{
+ "symbols": [
+  "APP",
+  "PEP",
+  "AMGN",
+  "META",
+  "ISRG",
+  "TSLA",
+  "QCOM",
+  "MSFT",
+  "AVGO",
+  "CSCO"
+ ],
+ "mode": "dry_run",
+ "buy_usd": 2000,
+ "daily_loss_limit": 100,
+ "money_cap": 4050,
+ "buy_cushion_pct": 0.05,
+ "sell_cushion_pct": 0.1,
+ "min_cushion": 0.02,
+ "account": "Agentic (5185)",
+ "account_number": "<ACCOUNT_NUMBER>",
+ "last_buy_ct": "14:55",
+ "market_filter": true,
+ "market_filter_symbol": "QQQ",
+ "trail_start_pct": 1.0,
+ "profile": "Nasdaq 100",
+ "universe": "ndx100",
+ "symbols_source": "ADX then momentum, ndx100 universe, for 2026-11-27 (data through 2026-11-25)",
+ "paused": false,
+ "paused_reason": "Nasdaq list is live in the main bot since 2026-11-03"
+}

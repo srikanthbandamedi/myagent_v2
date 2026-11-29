@@ -1,0 +1,568 @@
+logged_at,mode,symbol,bar,close,macd,signal,adx,pdi,mdi,rsi,score,entry,holding,action,reason,qty,price,order_type,limit_price,pnl_day
+2026-10-29T14:01:45Z,dry-run,SNDK,8:55,1358.45,-8.322,-3.2967,31.47,14.46,26.96,35.99,20,False,False,sell,stop order filled at 1381.52 in the 8:30 bar,1,1381.52,stop_market,,-36.26
+2026-10-29T14:01:45Z,dry-run,MU,8:55,949.664,-6.3423,-2.1793,36.74,10.74,37.86,31.32,20,False,False,sell,stop order filled at 967.99 in the 8:30 bar,2,967.99,stop_market,,-36.26
+2026-10-29T14:01:45Z,dry-run,ARM,8:55,226.645,-1.8001,-0.822,27.05,13.6,33.97,34.76,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:01:45Z,dry-run,AMD,8:55,566.065,-1.4438,0.0963,41.18,12.02,33.73,39.15,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:01:45Z,dry-run,PANW,8:55,387.3,-3.4927,-2.6883,29.04,24.32,35.37,45.99,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:01:45Z,dry-run,TSLA,8:55,402.92,0.0932,0.1944,28.27,20.93,13.65,49.53,60,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:01:45Z,dry-run,CSCO,8:55,109.8,-0.1503,-0.0558,41.21,22.46,10.35,46.36,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:01:45Z,dry-run,MRVL,8:55,219.57,-7.955,-4.5,42.51,7.69,52.27,19.01,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:01:45Z,dry-run,NBIS,8:55,172.155,-1.1373,0.1608,42.23,17.17,33.21,38.45,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:07:14Z,dry-run,SNDK,9:00,1368.81,-7.8207,-4.2015,29.92,20.34,24.71,43.96,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:07:14Z,dry-run,ARM,9:00,227.825,-1.8005,-1.0177,26.94,18.65,31.49,39.39,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:07:14Z,dry-run,AMD,9:00,568.745,-1.4688,-0.2167,40.62,15.85,31.78,44.68,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:07:14Z,dry-run,PANW,9:00,389.0,-3.0259,-2.7558,28.29,22.94,33.37,48.52,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:07:14Z,dry-run,TSLA,9:00,403.675,0.1332,0.1821,28.3,22.82,12.66,53.39,60,False,False,none,no trend entry (score 60),,,,,-36.26
+2026-10-29T14:07:14Z,dry-run,CSCO,9:00,109.96,-0.1256,-0.0698,41.42,25.27,9.78,50.3,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:07:14Z,dry-run,MRVL,9:00,220.99,-8.1855,-5.2371,44.01,11.12,49.86,22.43,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:07:14Z,dry-run,MU,9:00,952.8401,-6.5719,-3.0579,36.92,15.39,35.32,35.46,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:07:14Z,dry-run,NBIS,9:00,173.3,-1.1591,-0.1032,40.73,20.08,30.91,42.66,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:12:16Z,dry-run,SNDK,9:05,1367.7351,-7.4246,-4.8462,28.47,19.95,24.24,43.35,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:12:16Z,dry-run,ARM,9:05,227.575,-1.8002,-1.1742,26.85,17.98,30.36,38.76,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:12:16Z,dry-run,AMD,9:05,567.6601,-1.5581,-0.485,39.99,15.5,29.93,42.98,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:12:16Z,dry-run,PANW,9:05,386.235,-2.8463,-2.7739,27.65,21.57,31.93,44.84,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:12:16Z,dry-run,TSLA,9:05,402.73,0.0877,0.1633,28.32,21.75,12.06,48.4,60,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:12:16Z,dry-run,CSCO,9:05,109.97,-0.104,-0.0766,41.83,26.01,9.34,50.54,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:12:16Z,dry-run,MRVL,9:05,218.81,-8.4467,-5.879,45.48,10.59,49.08,20.97,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:12:16Z,dry-run,MU,9:05,949.8951,-6.9119,-3.8287,37.09,14.62,33.55,33.45,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:12:16Z,dry-run,NBIS,9:05,172.455,-1.2304,-0.3286,39.34,19.34,29.76,40.46,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:19:02Z,dry-run,SNDK,9:10,1369.392,-6.8975,-5.2564,27.8,18.53,27.28,44.61,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:19:02Z,dry-run,ARM,9:10,227.12,-1.8158,-1.3025,27.35,16.89,34.26,37.59,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:19:02Z,dry-run,AMD,9:10,567.3,-1.6391,-0.7158,39.73,14.54,31.11,42.4,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:19:02Z,dry-run,PANW,9:10,386.1,-2.6839,-2.7559,27.34,20.01,32.13,44.66,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:19:02Z,dry-run,TSLA,9:10,403.08,0.079,0.1464,27.11,19.99,15.94,50.25,60,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:19:02Z,dry-run,CSCO,9:10,109.679,-0.1091,-0.0831,40.54,24.16,14.91,43.79,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:19:02Z,dry-run,MRVL,9:10,218.63,-8.5695,-6.4171,46.95,10.25,50.27,20.85,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:19:02Z,dry-run,MU,9:10,949.24,-7.1517,-4.4933,37.66,13.81,36.47,33.0,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:19:02Z,dry-run,NBIS,9:10,172.638,-1.2576,-0.5144,38.51,18.22,32.15,41.17,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:23:07Z,dry-run,SNDK,9:15,1377.44,-5.7639,-5.3579,25.9,24.31,24.91,50.39,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:23:07Z,dry-run,ARM,9:15,229.03,-1.6549,-1.373,26.6,22.22,31.2,45.1,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:23:07Z,dry-run,AMD,9:15,569.115,-1.5391,-0.8805,38.58,17.75,28.72,46.32,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:23:07Z,dry-run,PANW,9:15,381.95,-2.8571,-2.7762,27.46,18.18,33.08,39.46,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:23:07Z,dry-run,TSLA,9:15,404.0673,0.15,0.1471,26.93,24.31,14.72,55.15,90,True,False,none,trend up but close not above opening-range high,,,,,-36.26
+2026-10-29T14:23:07Z,dry-run,CSCO,9:15,109.89,-0.095,-0.0855,39.29,22.43,14.03,49.1,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:23:07Z,dry-run,MRVL,9:15,220.21,-8.4419,-6.8221,47.64,13.23,47.68,24.94,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:23:07Z,dry-run,MU,9:15,955.045,-6.795,-4.9536,36.86,19.42,33.35,40.6,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:23:07Z,dry-run,NBIS,9:15,174.9643,-1.079,-0.6273,36.21,25.55,29.02,49.38,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:28:06Z,dry-run,SNDK,9:20,1374.98,-5.0063,-5.2876,24.14,23.37,23.95,48.72,40,False,False,none,no trend entry (score 40),,,,,-36.26
+2026-10-29T14:28:06Z,dry-run,ARM,9:20,229.0,-1.5124,-1.4009,25.82,21.8,29.86,45.01,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:28:06Z,dry-run,AMD,9:20,569.68,-1.3982,-0.984,37.39,17.68,27.62,47.52,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:28:06Z,dry-run,PANW,9:20,380.73,-3.0576,-2.8324,27.85,17.27,34.25,38.06,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:28:06Z,dry-run,TSLA,9:20,405.4776,0.3165,0.181,27.26,26.41,13.71,61.05,90,True,False,none,trend up but close not above opening-range high,,,,,-36.26
+2026-10-29T14:28:06Z,dry-run,CSCO,9:20,109.75,-0.094,-0.0872,38.16,21.25,13.17,45.99,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:28:06Z,dry-run,MRVL,9:20,221.02,-8.1812,-7.0939,47.99,14.18,45.65,27.02,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:28:06Z,dry-run,MU,9:20,954.6,-6.4736,-5.2576,36.11,18.77,32.25,40.23,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:28:06Z,dry-run,NBIS,9:20,174.53,-0.9614,-0.6942,33.84,25.69,27.33,48.03,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:33:06Z,dry-run,SNDK,9:25,1372.225,-4.5755,-5.1452,23.05,22.12,26.4,46.84,40,False,False,none,no trend entry (score 40),,,,,-36.26
+2026-10-29T14:33:06Z,dry-run,ARM,9:25,227.805,-1.4789,-1.4165,25.91,19.6,34.24,41.4,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:33:06Z,dry-run,AMD,9:25,567.99,-1.4066,-1.0685,36.69,16.68,29.45,44.33,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:33:06Z,dry-run,PANW,9:25,380.11,-3.2293,-2.9118,28.4,16.35,34.33,37.33,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:33:06Z,dry-run,TSLA,9:25,405.71,0.4618,0.2372,27.75,26.46,13.0,61.94,90,True,False,none,trend up but close not above opening-range high,,,,,-36.26
+2026-10-29T14:33:06Z,dry-run,CSCO,9:25,109.415,-0.1189,-0.0935,35.44,19.34,19.29,39.55,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:33:06Z,dry-run,MRVL,9:25,219.91,-7.9722,-7.2696,48.36,13.45,43.96,25.95,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:33:06Z,dry-run,MU,9:25,951.415,-6.4021,-5.4865,35.9,17.52,34.93,37.54,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:33:06Z,dry-run,NBIS,9:25,174.0,-0.9006,-0.7355,32.09,24.33,29.3,46.37,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:38:05Z,dry-run,SNDK,9:30,1370.65,-4.3115,-4.9784,22.13,21.19,26.01,45.76,40,False,False,none,no trend entry (score 40),,,,,-36.26
+2026-10-29T14:38:05Z,dry-run,ARM,9:30,228.365,-1.3911,-1.4114,26.01,19.06,33.3,43.68,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:38:05Z,dry-run,AMD,9:30,570.2,-1.2209,-1.099,35.79,17.21,28.09,49.13,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:38:05Z,dry-run,PANW,9:30,377.68,-3.5209,-3.0336,29.3,15.38,36.74,34.55,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:38:05Z,dry-run,TSLA,9:30,406.475,0.6314,0.316,28.64,29.14,12.44,64.79,90,True,True,buy,trend entry (score 90); ranked #1,4,406.475,limit,406.68,-36.26
+2026-10-29T14:38:05Z,dry-run,CSCO,9:30,109.475,-0.1323,-0.1013,32.92,18.49,18.43,41.14,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:38:05Z,dry-run,MRVL,9:30,220.73,-7.6522,-7.3461,48.7,13.04,42.54,28.2,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:38:05Z,dry-run,MU,9:30,954.25,-6.047,-5.5986,35.71,16.73,33.36,41.3,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:38:05Z,dry-run,NBIS,9:30,175.36,-0.7343,-0.7352,30.07,25.76,27.8,51.06,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:43:05Z,dry-run,TSLA,9:35,406.7299,0.7775,0.4083,29.52,28.69,12.0,65.71,90,True,True,none,holding,,,,,-36.26
+2026-10-29T14:43:05Z,dry-run,SNDK,9:35,1368.12,-4.2573,-4.8342,21.52,20.08,26.38,44.0,40,False,False,none,no trend entry (score 40),,,,,-36.26
+2026-10-29T14:43:05Z,dry-run,ARM,9:35,227.57,-1.3698,-1.4031,26.45,18.09,35.34,41.23,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:43:05Z,dry-run,AMD,9:35,569.4,-1.1253,-1.1042,35.23,16.24,28.84,47.53,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:43:05Z,dry-run,PANW,9:35,379.0,-3.6039,-3.1477,30.05,15.11,35.17,37.28,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:43:05Z,dry-run,CSCO,9:35,109.45,-0.1433,-0.1097,31.01,17.44,19.74,40.66,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:43:05Z,dry-run,MRVL,9:35,219.645,-7.4009,-7.3571,49.19,12.5,43.83,27.03,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:43:05Z,dry-run,MU,9:35,953.0277,-5.7973,-5.6384,35.54,15.99,32.01,40.18,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:43:05Z,dry-run,NBIS,9:35,174.71,-0.6474,-0.7177,28.3,24.55,27.32,48.86,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:48:06Z,dry-run,TSLA,9:40,406.45,0.8607,0.4988,29.8,26.86,13.41,63.74,90,True,True,none,holding,,,,,-36.26
+2026-10-29T14:48:06Z,dry-run,SNDK,9:40,1367.48,-4.2174,-4.7108,21.27,18.91,27.2,43.54,40,False,False,none,no buy: trend fade,,,,,-36.26
+2026-10-29T14:48:06Z,dry-run,ARM,9:40,227.95,-1.3073,-1.3839,27.02,17.17,35.1,42.88,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:48:06Z,dry-run,AMD,9:40,567.495,-1.1895,-1.1213,35.0,15.21,29.57,43.87,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:48:06Z,dry-run,PANW,9:40,379.274,-3.606,-3.2393,30.64,15.07,33.73,37.86,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:48:06Z,dry-run,CSCO,9:40,109.295,-0.1626,-0.1203,30.13,15.72,22.91,37.72,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:48:06Z,dry-run,MRVL,9:40,219.665,-7.118,-7.3093,49.73,12.13,43.86,27.09,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:48:06Z,dry-run,MU,9:40,951.91,-5.6248,-5.6356,35.52,15.16,31.62,39.13,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:48:06Z,dry-run,NBIS,9:40,173.9,-0.6366,-0.7014,27.44,22.65,31.43,46.19,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:53:06Z,dry-run,TSLA,9:45,404.67,0.7741,0.5539,28.93,24.32,17.04,52.88,90,True,True,none,holding,,,,,-36.26
+2026-10-29T14:53:06Z,dry-run,SNDK,9:45,1359.23,-4.7961,-4.7279,21.27,17.51,26.97,38.06,10,False,False,none,no buy: trend fade,,,,,-36.26
+2026-10-29T14:53:06Z,dry-run,ARM,9:45,226.655,-1.3467,-1.3765,27.59,16.15,33.64,38.87,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:53:06Z,dry-run,AMD,9:45,564.125,-1.4951,-1.1961,35.31,13.84,31.79,38.26,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:53:06Z,dry-run,PANW,9:45,374.0,-3.9873,-3.3889,31.83,13.34,37.35,31.77,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:53:06Z,dry-run,CSCO,9:45,108.67,-0.2257,-0.1414,30.15,13.88,26.03,28.7,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:53:06Z,dry-run,MRVL,9:45,218.57,-6.9026,-7.2279,49.92,12.92,41.47,25.84,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:53:06Z,dry-run,MU,9:45,946.59,-5.85,-5.6785,35.9,13.94,33.26,34.52,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:53:06Z,dry-run,NBIS,9:45,172.62,-0.7229,-0.7057,26.73,21.1,30.02,42.26,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T14:58:05Z,dry-run,TSLA,9:50,405.2153,0.7409,0.5913,28.12,23.25,16.29,55.38,90,True,True,none,holding,,,,,-36.26
+2026-10-29T14:58:05Z,dry-run,SNDK,9:50,1367.345,-4.4891,-4.6219,21.93,16.41,26.75,45.34,40,False,False,none,no trend entry (score 40),,,,,-36.26
+2026-10-29T14:58:05Z,dry-run,ARM,9:50,227.52,-1.2932,-1.3598,28.13,15.56,32.4,42.72,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T14:58:05Z,dry-run,AMD,9:50,566.71,-1.5113,-1.2591,35.6,13.05,29.97,44.16,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:58:05Z,dry-run,PANW,9:50,373.465,-4.2832,-3.5678,33.18,12.75,38.92,31.22,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:58:05Z,dry-run,CSCO,9:50,108.87,-0.2567,-0.1644,30.18,13.25,24.93,34.13,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:58:05Z,dry-run,MRVL,9:50,219.305,-6.5966,-7.1017,50.11,12.6,40.43,28.24,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:58:05Z,dry-run,MU,9:50,950.2,-5.6717,-5.6772,36.26,13.26,31.62,39.71,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T14:58:05Z,dry-run,NBIS,9:50,173.79,-0.689,-0.7024,26.06,19.98,28.43,46.72,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:03:05Z,dry-run,TSLA,9:55,405.21,0.7061,0.6142,27.48,22.95,15.56,55.35,90,True,True,none,holding,,,,,-36.26
+2026-10-29T15:03:05Z,dry-run,SNDK,9:55,1368.74,-4.1898,-4.5914,20.75,18.23,24.16,46.51,40,False,False,none,no trend entry (score 40),,,,,-36.26
+2026-10-29T15:03:05Z,dry-run,ARM,9:55,227.2,-1.2621,-1.3403,28.42,15.91,30.99,41.67,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:03:05Z,dry-run,AMD,9:55,567.94,-1.4087,-1.289,35.16,15.64,28.69,46.77,20,False,False,none,no trend entry (score 20),,,,,-36.26
+2026-10-29T15:03:05Z,dry-run,PANW,9:55,374.67,-4.3702,-3.7283,33.87,14.83,37.07,33.99,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:03:05Z,dry-run,CSCO,9:55,108.9,-0.2756,-0.1867,30.14,13.13,24.16,34.93,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:03:05Z,dry-run,MRVL,9:55,219.97,-6.2286,-6.9271,49.88,14.19,39.23,30.43,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:03:05Z,dry-run,MU,9:55,952.38,-5.2935,-5.6004,35.86,16.08,30.29,42.67,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:03:05Z,dry-run,NBIS,9:55,174.06,-0.6331,-0.6885,25.13,21.11,27.44,47.73,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:08:06Z,dry-run,TSLA,10:00,405.69,0.709,0.6332,27.08,23.25,14.9,57.65,90,True,True,none,holding,,,,,-36.26
+2026-10-29T15:08:06Z,dry-run,SNDK,10:00,1369.69,-3.7859,-4.4303,20.07,18.65,23.38,47.34,40,False,False,none,no trend entry (score 40),,,,,-36.26
+2026-10-29T15:08:06Z,dry-run,ARM,10:00,227.6,-1.1914,-1.3105,28.58,15.93,30.01,43.53,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:08:06Z,dry-run,AMD,10:00,569.89,-1.1566,-1.2625,34.03,18.38,27.22,50.7,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:08:06Z,dry-run,PANW,10:00,374.9599,-4.3653,-3.8557,33.95,16.94,35.22,34.67,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:08:06Z,dry-run,CSCO,10:00,109.11,-0.2705,-0.2034,28.98,17.34,22.96,40.38,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:08:06Z,dry-run,MRVL,10:00,221.555,-5.7429,-6.6902,48.71,18.47,37.15,35.49,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:08:06Z,dry-run,MU,10:00,953.495,-4.848,-5.4499,35.05,17.73,29.27,44.17,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:08:06Z,dry-run,NBIS,10:00,175.24,-0.4879,-0.6484,23.58,23.99,25.69,51.98,40,False,False,none,no trend entry (score 40),,,,,-36.26
+2026-10-29T15:13:06Z,dry-run,TSLA,10:05,405.66,0.7009,0.6467,26.71,22.43,14.37,57.45,90,True,True,none,holding,,,,,-36.26
+2026-10-29T15:13:06Z,dry-run,SNDK,10:05,1370.63,-3.3513,-4.2145,19.6,17.98,23.62,48.19,30,False,False,none,no trend entry (score 30),,,,,-36.26
+2026-10-29T15:13:06Z,dry-run,ARM,10:05,228.56,-1.0459,-1.2576,28.0,18.31,27.72,47.83,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:13:06Z,dry-run,AMD,10:05,572.11,-0.7689,-1.1638,32.05,22.0,24.96,54.79,50,False,True,buy,double bottom breakout above 570.55; ranked #1,3,572.11,limit,572.4,-36.26
+2026-10-29T15:13:06Z,dry-run,PANW,10:05,373.935,-4.3936,-3.9633,34.25,16.22,36.15,33.36,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:13:06Z,dry-run,CSCO,10:05,109.0455,-0.2686,-0.2165,27.7,17.26,21.54,39.29,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:13:06Z,dry-run,MRVL,10:05,221.545,-5.2976,-6.4117,47.57,18.1,35.71,35.47,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:13:06Z,dry-run,MU,10:05,954.67,-4.3499,-5.2299,34.1,17.9,27.79,45.79,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:13:06Z,dry-run,NBIS,10:05,176.0475,-0.3042,-0.5796,22.22,26.61,24.33,54.7,70,True,False,none,"trend entry (score 70), but money cap $4050 reached ($3342.23 in use); ranked #2",,,,,-36.26
+2026-10-29T15:18:05Z,dry-run,AMD,10:10,573.305,-0.361,-1.0032,29.78,23.88,23.98,56.87,50,False,True,none,holding,,,,,-36.26
+2026-10-29T15:18:05Z,dry-run,TSLA,10:10,405.4888,0.6728,0.6519,26.31,21.71,14.14,56.26,90,True,True,none,holding,,,,,-36.26
+2026-10-29T15:18:05Z,dry-run,SNDK,10:10,1369.01,-3.1009,-3.9544,19.88,19.62,23.79,46.75,30,False,False,none,no trend entry (score 30),,,,,-36.26
+2026-10-29T15:18:05Z,dry-run,ARM,10:10,228.58,-0.9183,-1.1897,27.08,19.74,26.82,47.92,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:18:05Z,dry-run,PANW,10:10,373.35,-4.4123,-4.0531,34.59,15.75,35.98,32.6,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:18:05Z,dry-run,CSCO,10:10,109.02,-0.2661,-0.2264,26.54,16.35,20.6,38.85,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:18:05Z,dry-run,MRVL,10:10,221.56,-4.8873,-6.1068,46.51,17.65,34.81,35.52,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:18:05Z,dry-run,MU,10:10,955.35,-3.8558,-4.9551,33.11,17.99,27.17,46.75,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:18:05Z,dry-run,NBIS,10:10,175.66,-0.1877,-0.5012,20.95,25.73,23.52,53.15,70,True,False,none,"trend entry (score 70), but money cap $4050 reached ($3342.23 in use); ranked #1",,,,,-36.26
+2026-10-29T15:23:05Z,dry-run,AMD,10:15,572.7701,-0.08,-0.8186,27.89,22.87,24.47,55.64,50,False,True,none,holding,,,,,-36.26
+2026-10-29T15:23:05Z,dry-run,TSLA,10:15,405.775,0.666,0.6548,26.22,23.08,13.86,57.84,90,True,True,none,holding,,,,,-36.26
+2026-10-29T15:23:05Z,dry-run,SNDK,10:15,1364.58,-3.2245,-3.8385,18.44,18.77,25.42,43.09,30,False,False,none,no trend entry (score 30),,,,,-36.26
+2026-10-29T15:23:05Z,dry-run,ARM,10:15,228.4695,-0.8168,-1.1151,26.49,19.11,27.93,47.44,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:23:05Z,dry-run,PANW,10:15,373.86,-4.336,-4.1097,34.49,17.64,35.14,34.01,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:23:05Z,dry-run,CSCO,10:15,108.95,-0.2667,-0.2345,25.47,16.1,20.29,37.59,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:23:05Z,dry-run,MRVL,10:15,221.12,-4.5451,-5.7945,45.52,17.33,34.16,34.65,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:23:05Z,dry-run,MU,10:15,952.88,-3.6219,-4.6885,32.49,17.25,28.41,43.72,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:23:05Z,dry-run,NBIS,10:15,175.58,-0.1007,-0.4211,19.66,25.04,23.65,52.81,60,False,False,none,no trend entry (score 60),,,,,-36.26
+2026-10-29T15:28:05Z,dry-run,AMD,10:20,572.755,0.1399,-0.6269,26.14,22.28,23.84,55.6,60,False,True,none,holding,,,,,-36.26
+2026-10-29T15:28:05Z,dry-run,TSLA,10:20,405.99,0.6702,0.6578,26.49,24.98,13.42,59.03,90,True,True,none,holding,,,,,-36.26
+2026-10-29T15:28:05Z,dry-run,SNDK,10:20,1368.48,-2.9727,-3.6653,17.57,21.46,24.39,47.05,30,False,False,none,no trend entry (score 30),,,,,-36.26
+2026-10-29T15:28:05Z,dry-run,ARM,10:20,228.85,-0.6975,-1.0316,25.75,19.58,27.13,49.33,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:28:05Z,dry-run,PANW,10:20,373.33,-4.2691,-4.1415,34.58,17.1,36.07,33.23,20,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:28:05Z,dry-run,CSCO,10:20,109.14,-0.2489,-0.2373,23.67,19.42,19.3,43.0,40,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:28:05Z,dry-run,MRVL,10:20,222.48,-4.1168,-5.4589,43.68,21.56,32.15,39.59,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:28:05Z,dry-run,MU,10:20,952.845,-3.4001,-4.4308,32.07,16.8,28.91,43.68,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:28:05Z,dry-run,NBIS,10:20,176.2,0.0181,-0.3332,18.86,27.06,22.84,55.16,70,False,False,none,no trend entry (score 70),,,,,-36.26
+2026-10-29T15:33:05Z,dry-run,AMD,10:25,572.1199,0.2599,-0.4495,25.06,21.17,26.37,53.99,60,False,True,none,holding,,,,,-36.26
+2026-10-29T15:33:05Z,dry-run,TSLA,10:25,405.7601,0.6493,0.6545,26.4,23.8,14.24,57.21,60,False,True,none,holding,,,,,-36.26
+2026-10-29T15:33:05Z,dry-run,SNDK,10:25,1367.04,-2.8552,-3.459,19.97,17.59,26.55,45.67,30,False,False,none,no trend entry (score 30),,,,,-36.26
+2026-10-29T15:33:05Z,dry-run,ARM,10:25,229.0974,-0.575,-0.9416,24.61,20.34,26.13,50.61,40,False,False,none,no trend entry (score 40),,,,,-36.26
+2026-10-29T15:33:05Z,dry-run,PANW,10:25,373.645,-4.1218,-4.1264,34.94,13.69,32.67,34.28,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:33:05Z,dry-run,CSCO,10:25,109.045,-0.2404,-0.2374,24.77,18.79,20.53,41.35,10,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:33:05Z,dry-run,MRVL,10:25,223.055,-3.6868,-5.106,41.06,21.91,30.03,41.52,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:33:05Z,dry-run,MU,10:25,951.405,-3.2887,-4.2152,33.07,16.25,32.9,41.67,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:33:05Z,dry-run,NBIS,10:25,176.35,0.1278,-0.2455,18.31,27.28,21.85,56.15,70,False,False,none,no trend entry (score 70),,,,,-36.26
+2026-10-29T15:38:06Z,dry-run,AMD,10:30,574.315,0.526,-0.2544,23.41,25.36,24.34,58.46,80,True,True,none,holding,,,,,-36.26
+2026-10-29T15:38:06Z,dry-run,TSLA,10:30,406.6899,0.6966,0.664,26.96,26.95,13.17,62.35,90,True,True,none,holding,,,,,-36.26
+2026-10-29T15:38:06Z,dry-run,SNDK,10:30,1369.64,-2.5254,-3.3079,15.64,22.24,22.43,48.48,30,False,False,none,no trend entry (score 30),,,,,-36.26
+2026-10-29T15:38:06Z,dry-run,ARM,10:30,230.275,-0.381,-0.8287,23.65,27.68,23.45,56.09,70,True,False,none,"trend entry (score 70), but money cap $4050 reached ($3342.23 in use); ranked #1",,,,,-36.26
+2026-10-29T15:38:06Z,dry-run,PANW,10:30,374.45,-3.9326,-4.1,34.43,18.28,34.5,36.7,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:38:06Z,dry-run,CSCO,10:30,109.14,-0.2223,-0.2347,20.79,19.45,17.69,43.78,70,True,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:38:06Z,dry-run,MRVL,10:30,224.22,-3.2179,-4.7274,39.16,26.18,28.99,45.55,50,False,False,none,no trend entry (score 50),,,,,-36.26
+2026-10-29T15:38:06Z,dry-run,MU,10:30,950.905,-3.2282,-4.0097,31.88,16.22,29.47,41.19,50,False,False,none,no buy: below VWAP,,,,,-36.26
+2026-10-29T15:38:06Z,dry-run,NBIS,10:30,177.74,0.3146,-0.1307,18.63,33.12,19.97,60.75,70,False,False,none,no trend entry (score 70),,,,,-36.26
+2026-10-29T15:45:06Z,dry-run,AMD,10:40,573.305,0.771,0.1023,20.35,23.52,23.33,55.67,80,True,False,sell,trend fade,3,573.305,limit,572.73,-32.67
+2026-10-29T15:45:06Z,dry-run,TSLA,10:40,406.5651,0.7232,0.6839,27.98,25.4,12.41,61.2,90,True,True,none,holding,,,,,-32.67
+2026-10-29T15:45:06Z,dry-run,SNDK,10:40,1366.63,-2.3018,-2.9511,14.12,20.34,24.09,45.53,30,False,False,none,no buy: trend fade,,,,,-32.67
+2026-10-29T15:45:06Z,dry-run,ARM,10:40,230.41,-0.098,-0.588,21.64,26.44,21.7,56.56,70,True,True,buy,trend entry (score 70); ranked #1,8,230.41,limit,230.53,-32.67
+2026-10-29T15:45:06Z,dry-run,PANW,10:40,373.8318,-3.6045,-3.9486,33.91,18.09,32.93,35.6,50,False,False,none,no buy: below VWAP,,,,,-32.67
+2026-10-29T15:45:06Z,dry-run,CSCO,10:40,108.965,-0.216,-0.2287,18.67,17.59,19.96,40.19,30,False,False,none,no buy: below VWAP,,,,,-32.67
+2026-10-29T15:45:06Z,dry-run,MRVL,10:40,221.93,-2.7219,-4.0358,35.22,23.26,29.69,39.67,50,False,False,none,no trend entry (score 50),,,,,-32.67
+2026-10-29T15:45:06Z,dry-run,MU,10:40,948.68,-3.2914,-3.7446,32.2,14.77,31.76,38.28,50,False,False,none,no buy: below VWAP,,,,,-32.67
+2026-10-29T15:45:06Z,dry-run,NBIS,10:40,177.3,0.5128,0.088,19.06,30.49,20.73,58.47,70,False,False,none,no trend entry (score 70),,,,,-32.67
+2026-10-29T15:52:33Z,dry-run,ARM,10:45,230.095,-0.0124,-0.4729,20.61,25.51,22.07,54.62,70,True,True,none,holding,,,,,-32.67
+2026-10-29T15:52:33Z,dry-run,TSLA,10:45,406.05,0.6851,0.6851,27.41,23.9,15.92,56.41,60,False,True,none,holding,,,,,-32.67
+2026-10-29T15:52:33Z,dry-run,SNDK,10:45,1365.0,-2.3794,-2.8368,13.77,19.48,23.47,43.92,30,False,False,none,no buy: trend fade,,,,,-32.67
+2026-10-29T15:52:33Z,dry-run,AMD,10:45,572.52,0.7606,0.2339,19.19,22.47,24.38,53.46,40,False,False,none,no buy: trend fade,,,,,-32.67
+2026-10-29T15:52:33Z,dry-run,PANW,10:45,374.07,-3.4122,-3.8413,33.73,17.2,32.94,36.47,50,False,False,none,no buy: below VWAP,,,,,-32.67
+2026-10-29T15:52:33Z,dry-run,CSCO,10:45,108.96,-0.2105,-0.2251,17.59,19.67,18.3,40.08,60,False,False,none,no buy: below VWAP,,,,,-32.67
+2026-10-29T15:52:33Z,dry-run,MRVL,10:45,222.1,-2.5325,-3.7359,33.87,22.02,30.35,40.39,50,False,False,none,no trend entry (score 50),,,,,-32.67
+2026-10-29T15:52:33Z,dry-run,MU,10:45,947.89,-3.3558,-3.6683,32.41,14.41,29.98,37.24,50,False,False,none,no buy: below VWAP,,,,,-32.67
+2026-10-29T15:52:33Z,dry-run,NBIS,10:45,177.08,0.553,0.181,19.11,29.57,19.83,57.23,70,False,False,none,no buy: trend fade,,,,,-32.67
+2026-10-29T16:35:26Z,dry-run,ARM,11:30,229.94,0.2313,0.1619,14.51,22.02,23.88,50.78,40,False,False,sell,trend fade,8,229.94,limit,229.71,-36.43
+2026-10-29T16:35:26Z,dry-run,TSLA,11:30,405.08,0.2232,0.4073,19.11,19.68,20.93,46.24,10,False,True,none,holding,,,,,-36.43
+2026-10-29T16:35:26Z,dry-run,SNDK,11:30,1353.45,-3.5465,-2.5996,14.94,14.99,32.01,33.72,0,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:35:26Z,dry-run,AMD,11:30,569.27,-0.0393,0.3272,16.83,16.16,27.77,43.75,0,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:35:26Z,dry-run,PANW,11:30,375.5604,-1.6147,-2.3262,25.08,20.11,22.46,44.82,50,False,False,none,no buy: below VWAP,,,,,-36.43
+2026-10-29T16:35:26Z,dry-run,CSCO,11:30,108.88,-0.1245,-0.1409,12.33,15.56,20.38,39.23,30,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:35:26Z,dry-run,MRVL,11:30,221.735,-1.3748,-1.8724,23.55,19.73,27.81,41.87,40,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:35:26Z,dry-run,MU,11:30,941.075,-3.7604,-3.4342,33.74,11.53,34.48,30.2,20,False,False,none,no buy: below VWAP,,,,,-36.43
+2026-10-29T16:35:26Z,dry-run,NBIS,11:30,176.55,0.4172,0.4603,14.35,22.78,21.42,52.13,40,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:41:42Z,dry-run,TSLA,11:35,405.535,0.1952,0.3649,17.96,18.66,19.84,51.01,10,False,True,none,holding,,,,,-36.43
+2026-10-29T16:41:42Z,dry-run,SNDK,11:35,1354.64,-3.9239,-2.8645,16.46,14.35,30.63,35.64,0,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:41:42Z,dry-run,ARM,11:35,230.71,0.2677,0.1831,13.51,22.35,22.55,54.97,40,False,False,none,no trend entry (score 40),,,,,-36.43
+2026-10-29T16:41:42Z,dry-run,AMD,11:35,569.06,-0.2125,0.2192,17.52,15.41,26.47,43.19,0,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:41:42Z,dry-run,PANW,11:35,375.995,-1.4191,-2.1448,23.56,19.71,21.3,46.72,40,False,False,none,no buy: below VWAP,,,,,-36.43
+2026-10-29T16:41:42Z,dry-run,CSCO,11:35,108.935,-0.1243,-0.1376,12.4,14.92,19.54,41.52,30,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:41:42Z,dry-run,MRVL,11:35,221.975,-1.2786,-1.7536,22.5,22.3,26.65,43.07,40,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:41:42Z,dry-run,MU,11:35,941.705,-3.8342,-3.5142,34.7,11.69,32.66,32.07,20,False,False,none,no buy: below VWAP,,,,,-36.43
+2026-10-29T16:41:42Z,dry-run,NBIS,11:35,176.13,0.3402,0.4363,13.35,21.86,21.74,49.03,40,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:54:37Z,dry-run,TSLA,11:45,405.06,0.1165,0.2851,16.98,16.24,23.58,46.12,10,False,True,none,holding,,,,,-36.43
+2026-10-29T16:54:37Z,dry-run,SNDK,11:45,1352.8501,-4.4062,-3.37,19.23,13.26,28.54,34.61,0,False,False,none,no buy: below VWAP,,,,,-36.43
+2026-10-29T16:54:37Z,dry-run,ARM,11:45,228.99,0.1387,0.1848,12.87,19.13,26.09,45.23,10,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:54:37Z,dry-run,AMD,11:45,569.235,-0.4062,0.0091,18.8,14.69,25.48,43.97,0,False,False,none,no trend entry (score 0),,,,,-36.43
+2026-10-29T16:54:37Z,dry-run,PANW,11:45,376.67,-0.9666,-1.7489,21.24,21.49,18.8,49.47,70,True,False,none,no buy: below VWAP,,,,,-36.43
+2026-10-29T16:54:37Z,dry-run,CSCO,11:45,108.925,-0.1193,-0.1312,12.49,14.72,20.23,41.45,30,False,False,none,no buy: below VWAP,,,,,-36.43
+2026-10-29T16:54:37Z,dry-run,MRVL,11:45,220.98,-1.1936,-1.5532,21.54,20.21,29.16,39.23,40,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:54:37Z,dry-run,MU,11:45,942.12,-3.6721,-3.5764,35.71,12.15,29.74,35.02,20,False,False,none,no buy: below VWAP,,,,,-36.43
+2026-10-29T16:54:37Z,dry-run,NBIS,11:45,176.12,0.239,0.3748,11.93,20.32,22.47,48.88,10,False,False,none,no buy: trend fade,,,,,-36.43
+2026-10-29T16:57:00Z,dry-run,TSLA,11:50,404.91,0.0562,0.2393,17.08,15.54,22.57,44.69,10,False,False,sell,trend fade,4,404.91,limit,404.5,-42.69
+2026-10-29T16:57:00Z,dry-run,SNDK,11:50,1353.32,-4.5611,-3.6082,20.17,13.99,27.45,35.45,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T16:57:00Z,dry-run,ARM,11:50,229.145,0.0628,0.1604,13.05,18.49,25.22,46.18,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T16:57:00Z,dry-run,AMD,11:50,570.16,-0.4017,-0.073,18.21,19.35,23.91,47.49,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T16:57:00Z,dry-run,PANW,11:50,377.51,-0.7503,-1.5492,20.64,22.98,17.73,52.81,70,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T16:57:00Z,dry-run,CSCO,11:50,108.985,-0.1121,-0.1274,12.32,15.87,19.42,44.19,30,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T16:57:00Z,dry-run,MRVL,11:50,221.265,-1.1514,-1.4728,21.3,19.23,27.72,40.87,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T16:57:00Z,dry-run,MU,11:50,942.9,-3.5419,-3.5695,35.3,15.14,28.14,37.28,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T16:57:00Z,dry-run,NBIS,11:50,176.0,0.1802,0.3359,11.33,20.23,21.68,47.95,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:02:01Z,dry-run,SNDK,11:55,1355.985,-4.434,-3.7891,21.2,17.02,26.17,40.15,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:02:01Z,dry-run,ARM,11:55,229.55,0.0349,0.1353,12.86,19.44,23.99,48.68,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:02:01Z,dry-run,AMD,11:55,571.775,-0.2647,-0.1114,16.97,22.46,22.07,53.04,30,False,False,none,no trend entry (score 30),,,,,-42.69
+2026-10-29T17:02:01Z,dry-run,PANW,11:55,378.94,-0.4582,-1.331,20.92,27.0,16.39,57.9,70,True,False,none,trend up but close not above opening-range high,,,,,-42.69
+2026-10-29T17:02:01Z,dry-run,TSLA,11:55,404.83,0.0019,0.1918,17.18,15.02,21.8,43.9,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:02:01Z,dry-run,CSCO,11:55,109.01,-0.1031,-0.1226,11.83,16.69,18.65,45.33,30,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:02:01Z,dry-run,MRVL,11:55,220.7,-1.1503,-1.4083,21.47,18.12,29.36,38.64,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:02:01Z,dry-run,MU,11:55,944.1,-3.3038,-3.5163,34.37,16.94,26.66,40.7,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:02:01Z,dry-run,NBIS,11:55,176.15,0.1441,0.2975,10.69,19.77,20.77,49.26,10,False,False,none,no trend entry (score 10),,,,,-42.69
+2026-10-29T17:07:00Z,dry-run,SNDK,12:00,1351.78,-4.5907,-3.9342,20.55,15.88,26.57,35.73,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:07:00Z,dry-run,ARM,12:00,229.64,0.0199,0.1122,12.03,21.37,21.87,49.24,10,False,False,none,no trend entry (score 10),,,,,-42.69
+2026-10-29T17:07:00Z,dry-run,AMD,12:00,569.525,-0.3338,-0.1559,16.16,20.47,22.87,45.78,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:07:00Z,dry-run,PANW,12:00,378.22,-0.2815,-1.1211,21.17,25.64,15.56,54.7,70,True,False,none,trend up but close not above opening-range high,,,,,-42.69
+2026-10-29T17:07:00Z,dry-run,TSLA,12:00,404.53,-0.0646,0.1405,17.53,14.02,22.02,41.0,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:07:00Z,dry-run,CSCO,12:00,108.83,-0.1093,-0.1199,12.45,15.43,23.36,39.11,30,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:07:00Z,dry-run,MRVL,12:00,219.465,-1.2348,-1.3736,22.42,16.62,34.39,34.24,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:07:00Z,dry-run,MU,12:00,941.9301,-3.2527,-3.4636,33.84,15.94,27.72,36.79,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:07:00Z,dry-run,NBIS,12:00,174.97,0.02,0.242,11.32,17.6,26.08,40.62,10,False,False,none,no trend entry (score 10),,,,,-42.69
+2026-10-29T17:12:01Z,dry-run,SNDK,12:05,1351.645,-4.6846,-4.0843,21.05,15.26,26.86,35.59,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:12:01Z,dry-run,ARM,12:05,229.66,0.0095,0.0917,11.25,20.04,20.51,49.37,10,False,False,none,no trend entry (score 10),,,,,-42.69
+2026-10-29T17:12:01Z,dry-run,AMD,12:05,568.2896,-0.4828,-0.2212,16.07,19.22,26.0,42.35,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:12:01Z,dry-run,PANW,12:05,376.685,-0.2623,-0.9493,20.06,23.68,21.15,48.54,70,True,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:12:01Z,dry-run,TSLA,12:05,403.89,-0.1671,0.079,18.68,12.95,26.02,35.6,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:12:01Z,dry-run,CSCO,12:05,108.715,-0.1221,-0.1203,13.58,14.55,26.06,35.73,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:12:01Z,dry-run,MRVL,12:05,219.295,-1.3006,-1.359,23.43,15.82,34.1,33.67,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:12:01Z,dry-run,MU,12:05,940.725,-3.2717,-3.4252,33.81,15.03,30.1,34.8,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:12:01Z,dry-run,NBIS,12:05,174.0213,-0.1532,0.163,12.68,16.13,30.25,35.27,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:17:04Z,dry-run,SNDK,12:10,1346.596,-5.1076,-4.289,22.26,13.93,31.02,30.9,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:17:04Z,dry-run,ARM,12:10,229.25,-0.0315,0.067,10.65,18.94,20.02,46.67,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:17:04Z,dry-run,AMD,12:10,566.55,-0.7327,-0.3235,16.73,17.57,29.41,38.04,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:17:04Z,dry-run,PANW,12:10,375.37,-0.3492,-0.8293,19.23,21.78,25.79,43.97,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:17:04Z,dry-run,TSLA,12:10,403.74,-0.2574,0.0117,19.97,12.41,26.83,34.45,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:17:04Z,dry-run,CSCO,12:10,108.4022,-0.1557,-0.1274,15.76,12.77,32.88,28.52,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:17:04Z,dry-run,MRVL,12:10,218.735,-1.3819,-1.3636,24.54,15.19,34.52,31.79,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:17:04Z,dry-run,MU,12:10,936.79,-3.5632,-3.4528,34.58,13.52,35.26,29.22,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:17:04Z,dry-run,NBIS,12:10,173.651,-0.3166,0.067,14.25,14.89,30.7,33.42,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:22:01Z,dry-run,SNDK,12:15,1346.665,-5.3752,-4.5062,23.66,13.22,32.31,31.03,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:22:01Z,dry-run,ARM,12:15,229.57,-0.0377,0.0461,10.08,18.38,19.43,49.02,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:22:01Z,dry-run,AMD,12:15,566.815,-0.8991,-0.4386,17.63,16.8,30.75,39.05,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:22:01Z,dry-run,PANW,12:15,375.59,-0.3958,-0.7426,18.46,21.09,24.98,44.9,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:22:01Z,dry-run,TSLA,12:15,404.41,-0.2717,-0.045,20.21,15.33,24.64,43.24,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:22:01Z,dry-run,CSCO,12:15,108.43,-0.178,-0.1375,18.03,12.13,34.09,29.87,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:22:01Z,dry-run,MRVL,12:15,219.0195,-1.4072,-1.3723,25.61,14.63,33.75,33.81,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:22:01Z,dry-run,MU,12:15,937.93,-3.6601,-3.4943,35.45,12.78,35.22,32.59,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:22:01Z,dry-run,NBIS,12:15,173.69,-0.4379,-0.0339,16.18,13.83,33.18,33.82,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:27:01Z,dry-run,SNDK,12:20,1348.95,-5.3414,-4.6733,24.28,15.83,30.89,35.49,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:27:01Z,dry-run,ARM,12:20,229.36,-0.0589,0.0251,9.4,18.72,18.91,47.54,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:27:01Z,dry-run,AMD,12:20,566.58,-1.0379,-0.5585,18.42,16.53,29.84,38.45,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:27:01Z,dry-run,PANW,12:20,376.26,-0.3743,-0.6689,17.19,23.45,23.78,47.76,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:27:01Z,dry-run,TSLA,12:20,404.8836,-0.2421,-0.0844,19.52,18.84,23.31,48.5,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:27:01Z,dry-run,CSCO,12:20,108.58,-0.1814,-0.1463,19.11,15.88,31.67,36.83,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:27:01Z,dry-run,MRVL,12:20,219.3825,-1.382,-1.3743,26.28,15.73,32.71,36.39,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:27:01Z,dry-run,MU,12:20,939.35,-3.581,-3.5116,35.56,15.34,33.37,36.64,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:27:01Z,dry-run,NBIS,12:20,173.81,-0.5184,-0.1308,17.96,13.34,32.03,35.09,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:32:00Z,dry-run,SNDK,12:25,1349.615,-5.2119,-4.793,25.17,17.83,30.06,36.8,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:32:00Z,dry-run,ARM,12:25,230.14,-0.0126,0.0175,9.41,21.44,17.71,53.18,30,False,False,none,no trend entry (score 30),,,,,-42.69
+2026-10-29T17:32:00Z,dry-run,AMD,12:25,567.01,-1.1005,-0.6669,18.58,18.73,28.53,40.27,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:32:00Z,dry-run,PANW,12:25,376.0201,-0.3723,-0.6096,16.16,24.23,22.94,46.82,60,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:32:00Z,dry-run,TSLA,12:25,404.82,-0.2212,-0.1118,18.69,19.23,22.5,47.86,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:32:00Z,dry-run,CSCO,12:25,108.615,-0.1793,-0.1529,19.75,17.39,30.96,38.37,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:32:00Z,dry-run,MRVL,12:25,220.22,-1.2798,-1.3554,25.43,22.33,29.81,42.01,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:32:00Z,dry-run,MU,12:25,938.7978,-3.5222,-3.5137,35.46,15.87,32.3,35.74,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:32:00Z,dry-run,NBIS,12:25,174.39,-0.5293,-0.2105,18.49,17.87,30.0,40.99,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:36:59Z,dry-run,SNDK,12:30,1348.73,-5.1023,-4.8435,24.62,16.89,30.25,35.75,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:36:59Z,dry-run,ARM,12:30,230.1,0.0206,0.0182,10.24,25.35,16.55,52.87,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T17:36:59Z,dry-run,AMD,12:30,567.742,-1.0787,-0.7492,18.21,20.16,26.39,43.34,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:36:59Z,dry-run,PANW,12:30,375.775,-0.3861,-0.5649,15.17,23.39,24.53,45.83,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:36:59Z,dry-run,TSLA,12:30,404.615,-0.2187,-0.1331,18.28,18.02,23.39,45.76,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:36:59Z,dry-run,CSCO,12:30,108.61,-0.176,-0.1575,20.58,16.54,31.64,38.22,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:36:59Z,dry-run,MRVL,12:30,220.46,-1.1659,-1.3175,24.33,22.8,27.84,43.55,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:36:59Z,dry-run,MU,12:30,939.14,-3.4088,-3.4927,35.59,14.86,32.55,36.77,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:36:59Z,dry-run,NBIS,12:30,173.95,-0.5669,-0.2818,18.64,18.51,28.14,38.16,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:42:00Z,dry-run,SNDK,12:35,1344.475,-5.3063,-4.9361,25.44,15.65,33.41,31.27,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:42:00Z,dry-run,ARM,12:35,229.755,0.0189,0.0183,10.34,24.35,19.29,50.12,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T17:42:00Z,dry-run,AMD,12:35,567.25,-1.0885,-0.8171,17.87,19.4,25.41,41.79,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:42:00Z,dry-run,PANW,12:35,376.06,-0.3698,-0.5259,14.16,23.16,23.61,47.23,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:42:00Z,dry-run,TSLA,12:35,404.82,-0.1979,-0.1461,18.06,17.03,23.12,48.21,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:42:00Z,dry-run,CSCO,12:35,108.665,-0.167,-0.1594,21.23,16.42,30.27,40.84,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:42:00Z,dry-run,MRVL,12:35,220.765,-1.0391,-1.2618,23.3,22.22,27.13,45.53,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:42:00Z,dry-run,MU,12:35,939.07,-3.2866,-3.4515,35.72,14.29,31.31,36.64,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:42:00Z,dry-run,NBIS,12:35,173.36,-0.637,-0.3528,19.33,17.62,31.44,34.69,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:46:59Z,dry-run,SNDK,12:40,1343.445,-5.4878,-5.0464,26.52,14.74,34.83,30.28,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:46:59Z,dry-run,ARM,12:40,229.97,0.0345,0.0215,9.98,22.85,20.55,51.8,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T17:46:59Z,dry-run,AMD,12:40,567.315,-1.0786,-0.8694,17.33,19.85,24.43,42.08,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:46:59Z,dry-run,PANW,12:40,375.965,-0.3603,-0.4928,13.32,23.35,22.25,46.8,60,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:46:59Z,dry-run,TSLA,12:40,404.645,-0.1932,-0.1555,17.67,16.88,21.79,46.29,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T17:46:59Z,dry-run,CSCO,12:40,108.64,-0.16,-0.1595,21.49,17.27,28.72,40.01,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:46:59Z,dry-run,MRVL,12:40,221.485,-0.8704,-1.1835,21.67,25.63,25.4,49.99,70,True,False,none,trend up but close not above opening-range high,,,,,-42.69
+2026-10-29T17:46:59Z,dry-run,MU,12:40,938.165,-3.2257,-3.4063,35.95,13.62,31.01,34.93,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:46:59Z,dry-run,NBIS,12:40,173.255,-0.693,-0.4209,20.36,16.82,33.96,34.1,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:52:00Z,dry-run,SNDK,12:45,1340.0,-5.8422,-5.2056,28.04,13.38,37.86,27.18,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:52:00Z,dry-run,ARM,12:45,229.67,0.0223,0.0217,9.51,20.83,22.3,49.3,40,False,False,none,no trend entry (score 40),,,,,-42.69
+2026-10-29T17:52:00Z,dry-run,AMD,12:45,566.18,-1.1491,-0.9253,17.46,18.33,26.99,38.41,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:52:00Z,dry-run,PANW,12:45,376.25,-0.3261,-0.4594,12.64,21.53,23.23,48.33,30,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:52:00Z,dry-run,TSLA,12:45,404.3713,-0.2093,-0.1663,17.71,15.75,22.77,43.38,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:52:00Z,dry-run,CSCO,12:45,108.625,-0.154,-0.1584,21.95,16.19,28.74,39.49,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:52:00Z,dry-run,MRVL,12:45,220.6399,-0.7958,-1.106,20.19,23.83,24.29,45.3,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:52:00Z,dry-run,MU,12:45,936.56,-3.2692,-3.3789,36.55,12.65,32.85,32.05,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:52:00Z,dry-run,NBIS,12:45,172.7,-0.7732,-0.4914,21.73,15.29,35.31,31.07,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:57:00Z,dry-run,SNDK,12:50,1337.1,-6.2847,-5.4214,29.81,12.08,39.17,24.88,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:57:00Z,dry-run,ARM,12:50,229.03,-0.0385,0.0097,9.1,19.43,20.99,44.38,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:57:00Z,dry-run,AMD,12:50,565.13,-1.275,-0.9953,18.08,17.0,29.05,35.34,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:57:00Z,dry-run,PANW,12:50,375.582,-0.3488,-0.4373,12.0,20.08,21.6,45.06,30,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:57:00Z,dry-run,TSLA,12:50,403.99,-0.2498,-0.183,18.11,14.75,23.72,39.64,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:57:00Z,dry-run,CSCO,12:50,108.52,-0.1558,-0.1579,22.57,14.92,28.1,35.98,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:57:00Z,dry-run,MRVL,12:50,220.32,-0.7538,-1.0355,19.13,22.8,25.4,43.64,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T17:57:00Z,dry-run,MU,12:50,935.0,-3.3904,-3.3812,37.45,11.81,34.56,29.51,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T17:57:00Z,dry-run,NBIS,12:50,172.34,-0.856,-0.5643,23.33,14.26,36.8,29.26,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:02:00Z,dry-run,SNDK,12:55,1335.945,-6.6519,-5.6675,31.46,11.54,37.45,24.0,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:02:00Z,dry-run,ARM,12:55,228.91,-0.0952,-0.0113,8.73,18.71,20.22,43.51,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:02:00Z,dry-run,AMD,12:55,565.235,-1.3507,-1.0664,18.66,16.55,28.28,35.89,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:02:00Z,dry-run,PANW,12:55,376.015,-0.3281,-0.4155,11.45,18.91,20.66,47.53,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:02:00Z,dry-run,TSLA,12:55,404.47,-0.2405,-0.1945,18.49,13.95,22.43,45.95,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:02:00Z,dry-run,CSCO,12:55,108.63,-0.1467,-0.1557,23.15,14.18,26.71,41.81,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:02:00Z,dry-run,MRVL,12:55,220.445,-0.7023,-0.9689,18.2,21.74,24.58,44.5,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:02:00Z,dry-run,MU,12:55,935.105,-3.4384,-3.3927,38.27,11.41,33.38,29.92,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:02:00Z,dry-run,NBIS,12:55,172.1628,-0.9253,-0.6365,24.83,13.52,35.08,28.38,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:07:00Z,dry-run,SNDK,13:00,1333.49,-7.0663,-5.9551,33.99,10.55,40.39,22.27,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:07:00Z,dry-run,ARM,13:00,228.74,-0.1522,-0.0395,8.93,17.7,22.32,42.24,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:07:00Z,dry-run,AMD,13:00,564.585,-1.4465,-1.1424,19.53,15.53,29.42,33.96,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:07:00Z,dry-run,PANW,13:00,376.17,-0.2958,-0.3916,10.67,19.49,19.7,48.43,30,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:07:00Z,dry-run,TSLA,13:00,404.39,-0.2368,-0.2029,18.83,13.2,21.24,45.11,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:07:00Z,dry-run,CSCO,13:00,108.52,-0.1467,-0.1539,23.3,14.84,24.83,38.08,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:07:00Z,dry-run,MRVL,13:00,219.85,-0.7014,-0.9154,17.79,20.31,26.07,41.27,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:07:00Z,dry-run,MU,13:00,932.74,-3.6255,-3.4392,39.65,10.24,37.96,26.28,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:07:00Z,dry-run,NBIS,13:00,171.995,-0.9824,-0.7057,26.32,12.68,34.03,27.54,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:12:00Z,dry-run,SNDK,13:05,1333.8701,-7.2683,-6.2104,35.17,10.01,38.14,23.17,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:12:00Z,dry-run,ARM,13:05,228.67,-0.2007,-0.0717,9.12,17.25,21.75,41.7,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:12:00Z,dry-run,AMD,13:05,564.64,-1.5007,-1.2141,20.38,14.98,28.65,34.28,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:12:00Z,dry-run,PANW,13:05,376.56,-0.236,-0.3604,9.99,19.3,18.91,50.71,60,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:12:00Z,dry-run,TSLA,13:05,405.1,-0.1746,-0.1973,17.49,19.35,19.32,53.33,60,False,False,none,no trend entry (score 60),,,,,-42.69
+2026-10-29T18:12:00Z,dry-run,CSCO,13:05,108.5,-0.1466,-0.1524,23.58,14.36,25.11,37.42,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:12:00Z,dry-run,MRVL,13:05,219.7,-0.7047,-0.8732,17.7,19.38,27.09,40.47,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:12:00Z,dry-run,MU,13:05,932.8925,-3.7186,-3.4951,40.92,9.88,36.62,26.89,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:12:00Z,dry-run,NBIS,13:05,172.2201,-0.9979,-0.7641,27.71,12.17,32.66,30.52,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:16:59Z,dry-run,SNDK,13:10,1336.0,-7.1848,-6.4121,37.59,9.24,38.85,28.5,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:16:59Z,dry-run,ARM,13:10,229.16,-0.1973,-0.0968,8.71,18.76,20.11,46.83,0,False,False,none,no trend entry (score 0),,,,,-42.69
+2026-10-29T18:16:59Z,dry-run,AMD,13:10,564.615,-1.5281,-1.2769,21.52,14.09,30.23,34.2,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:16:59Z,dry-run,PANW,13:10,375.915,-0.2379,-0.3359,9.7,19.89,17.65,47.01,60,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:16:59Z,dry-run,TSLA,13:10,405.685,-0.0772,-0.1733,17.25,23.91,18.0,58.81,60,False,False,none,no trend entry (score 60),,,,,-42.69
+2026-10-29T18:16:59Z,dry-run,CSCO,13:10,108.61,-0.1361,-0.1492,23.06,16.82,23.37,43.21,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:16:59Z,dry-run,MRVL,13:10,219.71,-0.6984,-0.8383,17.8,18.54,27.29,40.55,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:16:59Z,dry-run,MU,13:10,932.725,-3.7626,-3.5486,42.52,9.04,40.19,26.63,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:16:59Z,dry-run,NBIS,13:10,172.26,-0.9956,-0.8104,29.22,11.41,33.24,31.06,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:22:00Z,dry-run,SNDK,13:15,1335.42,-7.0789,-6.5455,38.67,11.35,36.7,27.94,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:22:00Z,dry-run,ARM,13:15,229.33,-0.1788,-0.1132,8.39,20.96,19.27,48.52,30,False,False,none,no trend entry (score 30),,,,,-42.69
+2026-10-29T18:22:00Z,dry-run,AMD,13:15,564.52,-1.5396,-1.3294,22.49,13.87,28.89,33.87,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:22:00Z,dry-run,PANW,13:15,376.6,-0.1821,-0.3052,9.17,18.45,17.62,51.1,60,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:22:00Z,dry-run,TSLA,13:15,405.748,0.005,-0.1376,17.21,23.6,16.87,59.36,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T18:22:00Z,dry-run,CSCO,13:15,108.62,-0.1255,-0.1444,22.58,16.29,22.64,43.72,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:22:00Z,dry-run,MRVL,13:15,219.0,-0.7422,-0.8191,18.34,16.99,28.54,36.67,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:22:00Z,dry-run,MU,13:15,932.1801,-3.7976,-3.5984,43.88,9.07,38.04,25.75,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:22:00Z,dry-run,NBIS,13:15,172.0,-1.0031,-0.849,30.34,12.04,31.61,29.45,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:26:59Z,dry-run,SNDK,13:20,1334.435,-6.9889,-6.6282,39.23,10.87,35.56,26.92,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:26:59Z,dry-run,ARM,13:20,229.08,-0.1822,-0.127,7.87,19.89,19.44,46.19,30,False,False,none,no trend entry (score 30),,,,,-42.69
+2026-10-29T18:26:59Z,dry-run,AMD,13:20,565.3,-1.4689,-1.3573,22.93,15.1,27.23,39.08,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:26:59Z,dry-run,PANW,13:20,378.02,-0.023,-0.2487,9.93,23.95,16.02,58.28,60,False,False,none,no trend entry (score 60),,,,,-42.69
+2026-10-29T18:26:59Z,dry-run,TSLA,13:20,405.9,0.0815,-0.0938,17.67,25.9,16.0,60.73,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T18:26:59Z,dry-run,CSCO,13:20,108.66,-0.1126,-0.1381,21.83,17.24,22.0,45.81,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:26:59Z,dry-run,MRVL,13:20,218.72,-0.7904,-0.8133,19.05,16.31,29.18,35.24,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:26:59Z,dry-run,MU,13:20,932.4499,-3.7602,-3.6308,45.14,8.81,37.01,27.04,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:26:59Z,dry-run,NBIS,13:20,171.61,-1.0287,-0.8849,31.85,11.15,34.84,27.17,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:32:00Z,dry-run,SNDK,13:25,1333.405,-6.9251,-6.6876,40.51,10.29,37.71,25.9,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:32:00Z,dry-run,ARM,13:25,227.59,-0.3017,-0.162,9.26,16.96,29.71,35.31,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:32:00Z,dry-run,AMD,13:25,564.39,-1.4694,-1.3797,23.43,14.11,26.16,35.56,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:32:00Z,dry-run,PANW,13:25,378.025,0.1024,-0.1785,10.98,24.98,15.1,58.3,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T18:32:00Z,dry-run,TSLA,13:25,405.13,0.0791,-0.0592,16.79,23.38,20.97,51.3,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T18:32:00Z,dry-run,CSCO,13:25,108.675,-0.1,-0.1305,20.94,17.5,21.09,46.61,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:32:00Z,dry-run,MRVL,13:25,217.845,-0.8889,-0.8285,20.37,15.01,33.03,31.14,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:32:00Z,dry-run,MU,13:25,931.58,-3.7574,-3.6561,46.44,8.3,36.96,25.5,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:32:00Z,dry-run,NBIS,13:25,170.84,-1.0985,-0.9276,33.7,10.12,37.82,23.34,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:37:01Z,dry-run,SNDK,13:30,1330.505,-7.0275,-6.7555,41.92,9.59,38.7,23.24,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:37:01Z,dry-run,ARM,13:30,226.38,-0.4884,-0.2273,11.44,15.17,35.21,29.28,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:37:01Z,dry-run,AMD,13:30,562.805,-1.5795,-1.4197,24.75,12.79,31.29,30.42,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:37:01Z,dry-run,PANW,13:30,377.15,0.1296,-0.1169,10.82,22.92,19.28,52.77,70,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:37:01Z,dry-run,TSLA,13:30,404.855,0.0543,-0.0365,16.0,21.97,24.64,48.4,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:37:01Z,dry-run,CSCO,13:30,108.55,-0.099,-0.1242,21.01,15.8,24.72,41.15,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:37:01Z,dry-run,MRVL,13:30,216.84,-1.0362,-0.87,22.24,13.75,37.76,27.23,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:37:01Z,dry-run,MU,13:30,930.0,-3.8385,-3.6926,47.83,7.83,38.15,22.94,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:37:01Z,dry-run,NBIS,13:30,170.08,-1.2013,-0.9824,35.86,9.11,41.27,20.29,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:42:00Z,dry-run,SNDK,13:35,1326.74,-7.332,-6.8757,43.91,8.96,40.92,20.35,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:42:00Z,dry-run,ARM,13:35,227.085,-0.5729,-0.2964,13.67,13.46,33.47,36.13,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:42:00Z,dry-run,AMD,13:35,561.43,-1.7574,-1.4872,26.42,11.93,34.03,26.81,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:42:00Z,dry-run,PANW,13:35,375.94,0.0529,-0.0829,10.11,20.68,21.1,46.23,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:42:00Z,dry-run,TSLA,13:35,404.8,0.03,-0.0232,14.91,22.25,22.56,47.82,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:42:00Z,dry-run,CSCO,13:35,108.455,-0.1046,-0.1202,21.62,13.47,24.76,37.54,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:42:00Z,dry-run,MRVL,13:35,216.4,-1.1748,-0.931,24.2,13.22,39.27,25.71,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:42:00Z,dry-run,MU,13:35,929.3381,-3.9111,-3.7363,49.32,7.41,39.82,21.95,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:42:00Z,dry-run,NBIS,13:35,170.0364,-1.2716,-1.0402,37.86,8.62,39.06,20.13,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:47:00Z,dry-run,SNDK,13:40,1327.3595,-7.4342,-6.9874,45.44,8.56,40.92,22.09,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:47:00Z,dry-run,ARM,13:40,227.255,-0.6189,-0.3609,15.74,13.04,32.42,37.69,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:47:00Z,dry-run,AMD,13:40,562.302,-1.8072,-1.5512,28.02,11.33,32.9,32.3,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:47:00Z,dry-run,PANW,13:40,375.48,-0.0445,-0.0752,9.99,19.44,22.98,44.0,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:47:00Z,dry-run,TSLA,13:40,404.8645,0.0156,-0.0154,14.3,20.97,23.86,48.6,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:47:00Z,dry-run,CSCO,13:40,108.455,-0.1078,-0.1178,22.18,12.76,23.45,37.54,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:47:00Z,dry-run,MRVL,13:40,216.62,-1.2525,-0.9953,26.17,12.45,39.13,27.88,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:47:00Z,dry-run,MU,13:40,929.96,-3.8738,-3.7638,50.7,7.03,37.81,25.22,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:47:00Z,dry-run,NBIS,13:40,169.962,-1.3181,-1.0958,39.78,8.27,38.65,19.84,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:52:00Z,dry-run,SNDK,13:45,1327.25,-7.4383,-7.0776,46.19,10.93,38.64,22.0,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:52:00Z,dry-run,ARM,13:45,226.7,-0.6923,-0.4272,17.79,12.29,31.96,34.7,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:52:00Z,dry-run,AMD,13:45,562.51,-1.809,-1.6028,29.11,12.52,31.6,33.58,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:52:00Z,dry-run,PANW,13:45,374.005,-0.2379,-0.1078,11.08,17.49,29.28,37.71,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:52:00Z,dry-run,TSLA,13:45,404.99,0.0143,-0.0095,13.31,22.36,22.55,50.16,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:52:00Z,dry-run,CSCO,13:45,108.375,-0.1155,-0.1173,23.19,11.96,25.55,34.59,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T18:52:00Z,dry-run,MRVL,13:45,217.255,-1.2485,-1.0459,26.98,16.34,35.97,33.89,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:52:00Z,dry-run,MU,13:45,929.532,-3.8345,-3.7779,51.38,8.83,35.55,24.46,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:52:00Z,dry-run,NBIS,13:45,169.9789,-1.3382,-1.1443,41.2,9.31,36.95,20.12,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:56:59Z,dry-run,SNDK,13:50,1327.8,-7.3097,-7.1201,46.06,12.27,35.94,23.67,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:56:59Z,dry-run,ARM,13:50,227.21,-0.7011,-0.482,19.46,12.41,29.81,39.46,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:56:59Z,dry-run,AMD,13:50,563.03,-1.7484,-1.6319,29.08,16.46,29.72,36.81,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:56:59Z,dry-run,PANW,13:50,375.62,-0.2579,-0.1378,11.57,18.57,26.68,46.69,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:56:59Z,dry-run,TSLA,13:50,405.57,0.0593,0.0043,13.24,26.58,20.76,56.7,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T18:56:59Z,dry-run,CSCO,13:50,108.5229,-0.1084,-0.1155,23.11,14.73,23.11,43.46,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:56:59Z,dry-run,MRVL,13:50,216.75,-1.2713,-1.091,27.67,15.68,33.81,31.63,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:56:59Z,dry-run,MU,13:50,929.755,-3.7423,-3.7708,51.89,8.7,33.37,25.72,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T18:56:59Z,dry-run,NBIS,13:50,170.47,-1.2995,-1.1753,41.6,12.51,34.43,28.07,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:02:02Z,dry-run,SNDK,13:55,1325.11,-7.3429,-7.1646,46.56,11.47,37.45,21.22,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:02:02Z,dry-run,ARM,13:55,227.64,-0.6658,-0.5187,20.12,15.43,27.83,43.21,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:02:02Z,dry-run,AMD,13:55,562.35,-1.7352,-1.6526,29.13,15.57,28.8,34.45,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:02:02Z,dry-run,PANW,13:55,375.52,-0.2786,-0.166,11.8,19.12,25.77,46.25,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:02:02Z,dry-run,TSLA,13:55,405.47,0.0859,0.0206,13.35,26.87,19.95,55.35,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T19:02:02Z,dry-run,CSCO,13:55,108.36,-0.1146,-0.1153,23.04,13.53,21.22,37.44,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:02:02Z,dry-run,MRVL,13:55,216.1,-1.3266,-1.1381,28.82,14.73,37.68,28.96,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:02:02Z,dry-run,MU,13:55,928.3565,-3.739,-3.7644,52.55,8.2,34.0,23.12,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:02:02Z,dry-run,NBIS,13:55,169.765,-1.3106,-1.2024,42.21,11.46,34.58,24.33,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:07:04Z,dry-run,SNDK,14:00,1326.992,-7.1379,-7.1627,47.59,10.48,37.96,26.93,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:07:04Z,dry-run,ARM,14:00,227.95,-0.6058,-0.5361,20.73,14.6,26.33,45.82,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:07:04Z,dry-run,AMD,14:00,562.525,-1.6911,-1.6603,29.51,14.48,29.7,35.59,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:07:04Z,dry-run,PANW,14:00,375.78,-0.271,-0.187,12.25,18.1,26.09,47.64,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:07:04Z,dry-run,TSLA,14:00,405.19,0.0835,0.0332,12.52,24.93,24.05,51.65,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T19:07:04Z,dry-run,CSCO,14:00,108.46,-0.1102,-0.1143,23.23,12.67,21.4,42.68,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:07:04Z,dry-run,MRVL,14:00,216.6175,-1.3135,-1.1732,30.2,13.29,38.0,33.76,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:07:04Z,dry-run,MU,14:00,929.0707,-3.6367,-3.7389,53.41,7.52,34.87,27.17,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:07:04Z,dry-run,NBIS,14:00,169.985,-1.2868,-1.2192,43.1,10.54,35.85,27.57,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:12:01Z,dry-run,SNDK,14:05,1323.645,-7.1605,-7.1622,48.25,9.56,34.77,23.67,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:12:01Z,dry-run,ARM,14:05,227.18,-0.6133,-0.5516,21.61,13.37,26.61,40.81,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:12:01Z,dry-run,AMD,14:05,561.33,-1.7326,-1.6747,30.2,13.2,30.23,31.55,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:12:01Z,dry-run,PANW,14:05,374.89,-0.3328,-0.2161,12.91,17.07,26.42,43.48,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:12:01Z,dry-run,TSLA,14:05,405.26,0.0862,0.0438,11.76,23.75,22.92,52.5,70,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:12:01Z,dry-run,CSCO,14:05,108.36,-0.1134,-0.1141,23.18,12.5,19.8,39.15,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:12:01Z,dry-run,MRVL,14:05,215.85,-1.3496,-1.2085,31.48,12.21,34.91,30.47,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:12:01Z,dry-run,MU,14:05,928.385,-3.5699,-3.7051,54.2,7.03,32.61,25.76,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:12:01Z,dry-run,NBIS,14:05,169.36,-1.3034,-1.2361,43.91,9.85,33.49,24.37,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:17:01Z,dry-run,SNDK,14:10,1325.475,-6.9507,-7.1199,48.87,8.95,32.55,28.76,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:17:01Z,dry-run,ARM,14:10,226.5,-0.6665,-0.5746,23.17,11.78,29.89,36.96,10,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:17:01Z,dry-run,AMD,14:10,562.215,-1.6748,-1.6747,30.85,12.3,28.17,37.24,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:17:01Z,dry-run,PANW,14:10,375.41,-0.3361,-0.2401,13.5,16.18,24.89,46.43,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:17:01Z,dry-run,TSLA,14:10,404.96,0.0634,0.0477,11.32,21.94,24.58,48.54,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:17:01Z,dry-run,CSCO,14:10,108.365,-0.1143,-0.1142,23.18,11.68,18.73,39.42,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:17:01Z,dry-run,MRVL,14:10,214.8601,-1.4413,-1.2551,33.18,11.14,38.56,26.84,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:17:01Z,dry-run,MU,14:10,928.26,-3.4869,-3.6615,54.94,6.7,31.06,25.51,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:17:01Z,dry-run,NBIS,14:10,169.42,-1.2967,-1.2482,44.78,8.98,31.88,25.27,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:22:05Z,dry-run,SNDK,14:15,1327.62,-6.536,-7.0032,48.2,12.62,29.14,34.29,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:22:05Z,dry-run,ARM,14:15,226.56,-0.6957,-0.5988,24.63,11.1,28.25,37.52,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:22:05Z,dry-run,AMD,14:15,562.4,-1.5957,-1.6589,31.45,11.31,25.9,38.39,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:22:05Z,dry-run,PANW,14:15,375.25,-0.3475,-0.2616,14.1,15.32,23.88,45.64,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:22:05Z,dry-run,TSLA,14:15,404.74,0.0273,0.0436,11.16,20.42,24.49,45.81,10,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:22:05Z,dry-run,CSCO,14:15,108.44,-0.1077,-0.1129,23.43,10.77,18.57,43.47,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:22:05Z,dry-run,MRVL,14:15,215.345,-1.4582,-1.2957,34.83,10.35,37.1,31.17,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:22:05Z,dry-run,MU,14:15,928.7,-3.3469,-3.5986,55.75,6.24,30.84,28.24,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:22:05Z,dry-run,NBIS,14:15,169.54,-1.2671,-1.252,45.83,8.15,32.14,27.13,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:26:59Z,dry-run,SNDK,14:20,1331.895,-5.7936,-6.7587,46.19,16.42,26.45,43.68,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:26:59Z,dry-run,ARM,14:20,227.015,-0.6744,-0.6139,25.4,12.69,26.65,41.74,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:26:59Z,dry-run,AMD,14:20,563.4099,-1.4349,-1.6141,31.04,14.25,24.13,44.38,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:26:59Z,dry-run,PANW,14:20,376.16,-0.2799,-0.2653,14.16,16.76,22.71,50.76,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:26:59Z,dry-run,TSLA,14:20,404.64,-0.0093,0.033,11.15,19.47,24.31,44.58,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:26:59Z,dry-run,CSCO,14:20,108.66,-0.0837,-0.107,22.07,17.68,16.16,53.34,70,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:26:59Z,dry-run,MRVL,14:20,215.7501,-1.4224,-1.321,35.77,12.29,34.89,34.64,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:26:59Z,dry-run,MU,14:20,929.8,-3.1114,-3.5011,55.79,8.17,29.13,34.68,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:26:59Z,dry-run,NBIS,14:20,170.57,-1.1474,-1.2311,44.87,14.58,28.55,40.75,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:32:01Z,dry-run,SNDK,14:25,1332.78,-5.077,-6.4224,43.47,20.76,24.48,45.42,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:32:01Z,dry-run,ARM,14:25,226.81,-0.6664,-0.6244,25.85,13.26,25.52,40.42,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:32:01Z,dry-run,AMD,14:25,563.23,-1.307,-1.5527,30.1,15.85,22.74,43.57,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:32:01Z,dry-run,PANW,14:25,375.88,-0.2461,-0.2614,13.16,20.97,20.94,49.22,60,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:32:01Z,dry-run,TSLA,14:25,404.64,-0.0379,0.0188,11.72,17.96,26.43,44.58,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:32:01Z,dry-run,CSCO,14:25,108.86,-0.048,-0.0952,22.56,26.11,14.43,60.15,70,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:32:01Z,dry-run,MRVL,14:25,215.46,-1.4013,-1.3371,36.17,13.55,32.7,33.34,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:32:01Z,dry-run,MU,14:25,929.625,-2.9054,-3.382,54.17,13.5,26.88,34.16,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:32:01Z,dry-run,NBIS,14:25,170.67,-1.0325,-1.1913,43.03,18.11,26.62,41.89,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:37:00Z,dry-run,SNDK,14:30,1336.6,-4.1547,-5.971,40.74,22.91,22.02,52.27,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:37:00Z,dry-run,ARM,14:30,227.0,-0.6373,-0.627,25.42,15.73,23.55,42.25,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:37:00Z,dry-run,AMD,14:30,565.605,-1.0024,-1.4426,28.83,24.58,19.14,55.24,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:37:00Z,dry-run,PANW,14:30,376.5,-0.1674,-0.2426,12.37,19.69,20.54,52.64,30,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:37:00Z,dry-run,TSLA,14:30,404.22,-0.0934,-0.0036,11.83,18.07,23.59,39.43,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:37:00Z,dry-run,CSCO,14:30,108.915,-0.0151,-0.0792,23.52,28.32,13.3,61.8,70,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:37:00Z,dry-run,MRVL,14:30,215.8,-1.3417,-1.338,35.45,17.29,29.47,36.36,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:37:00Z,dry-run,MU,14:30,932.48,-2.4832,-3.2022,51.47,16.74,23.3,48.0,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:37:00Z,dry-run,NBIS,14:30,170.795,-0.9207,-1.1372,40.78,19.5,24.57,43.35,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:42:01Z,dry-run,SNDK,14:35,1328.18,-4.055,-5.5878,38.82,19.53,25.87,40.27,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:42:01Z,dry-run,ARM,14:35,226.56,-0.6424,-0.6301,25.68,14.76,26.81,39.24,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:42:01Z,dry-run,AMD,14:35,564.34,-0.8532,-1.3247,27.66,22.88,17.81,49.38,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:42:01Z,dry-run,PANW,14:35,376.45,-0.1078,-0.2157,11.54,19.04,19.31,52.33,30,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:42:01Z,dry-run,TSLA,14:35,403.5845,-0.1864,-0.0402,12.96,16.44,29.05,33.19,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:42:01Z,dry-run,CSCO,14:35,108.69,-0.0072,-0.0648,23.1,25.8,18.09,52.26,70,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:42:01Z,dry-run,MRVL,14:35,215.565,-1.2985,-1.3301,34.9,16.5,29.22,35.17,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:42:01Z,dry-run,MU,14:35,930.45,-2.286,-3.019,48.96,15.3,21.29,41.34,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:42:01Z,dry-run,NBIS,14:35,170.165,-0.8729,-1.0844,39.35,18.26,27.85,38.14,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:47:01Z,dry-run,SNDK,14:40,1325.01,-4.1835,-5.3069,37.68,17.98,28.62,36.84,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:47:01Z,dry-run,ARM,14:40,225.995,-0.6842,-0.6409,26.34,13.66,28.34,35.72,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:47:01Z,dry-run,AMD,14:40,563.4,-0.8016,-1.2201,25.77,21.13,20.65,45.52,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:47:01Z,dry-run,PANW,14:40,376.9,-0.0239,-0.1773,11.39,21.94,18.15,54.88,60,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:47:01Z,dry-run,TSLA,14:40,403.66,-0.2512,-0.0824,14.02,15.78,27.88,34.52,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:47:01Z,dry-run,CSCO,14:40,108.53,-0.0136,-0.0546,21.45,23.67,23.72,46.74,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:47:01Z,dry-run,MRVL,14:40,215.585,-1.2482,-1.3137,33.86,18.23,27.52,35.37,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:47:01Z,dry-run,MU,14:40,929.8,-2.1573,-2.8466,46.91,14.63,22.08,39.46,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:47:01Z,dry-run,NBIS,14:40,170.76,-0.7781,-1.0231,38.1,16.96,26.47,44.88,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:52:01Z,dry-run,SNDK,14:45,1331.93,-3.6845,-4.9825,35.85,19.35,24.62,47.37,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:52:01Z,dry-run,ARM,14:45,226.55,-0.6648,-0.6457,27.29,12.38,28.63,41.29,20,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:52:01Z,dry-run,AMD,14:45,564.27,-0.6827,-1.1126,24.41,19.29,22.07,49.46,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:52:01Z,dry-run,PANW,14:45,376.66,0.0229,-0.1373,10.9,20.19,22.1,53.24,40,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:52:01Z,dry-run,TSLA,14:45,403.83,-0.2855,-0.123,15.15,15.0,27.79,37.53,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:52:01Z,dry-run,CSCO,14:45,108.45,-0.0248,-0.0486,20.49,21.74,25.49,44.22,40,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:52:01Z,dry-run,MRVL,14:45,216.7499,-1.1016,-1.2713,31.97,20.96,24.31,45.53,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:52:01Z,dry-run,MU,14:45,933.85,-1.7088,-2.6191,44.29,22.78,18.54,53.65,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:52:01Z,dry-run,NBIS,14:45,171.51,-0.6351,-0.9455,35.52,24.1,23.16,51.98,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:57:00Z,dry-run,SNDK,14:50,1333.1,-3.1749,-4.6023,33.71,21.49,24.25,48.77,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:57:00Z,dry-run,ARM,14:50,228.08,-0.5199,-0.6204,25.69,22.64,25.07,53.3,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:57:00Z,dry-run,AMD,14:50,565.15,-0.5257,-0.9883,26.0,25.27,22.92,53.14,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:57:00Z,dry-run,PANW,14:50,378.59,0.2166,-0.0655,11.05,28.98,18.66,62.64,70,False,False,none,no trend entry (score 70),,,,,-42.69
+2026-10-29T19:57:00Z,dry-run,TSLA,14:50,403.43,-0.341,-0.1661,16.06,20.34,24.42,33.65,0,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:57:00Z,dry-run,CSCO,14:50,108.63,-0.0191,-0.0428,19.69,21.47,23.52,50.66,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T19:57:00Z,dry-run,MRVL,14:50,217.62,-0.9091,-1.1943,28.37,30.12,21.9,51.61,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:57:00Z,dry-run,MU,14:50,937.14,-1.0792,-2.2966,42.64,30.96,17.48,61.85,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T19:57:00Z,dry-run,NBIS,14:50,171.965,-0.4804,-0.853,34.15,23.46,22.29,55.69,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T20:02:04Z,dry-run,SNDK,14:55,1330.3,-2.9535,-4.2725,32.7,19.28,28.67,45.19,50,False,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T20:02:04Z,dry-run,ARM,14:55,228.79,-0.3439,-0.5651,24.48,27.54,23.11,57.63,70,True,False,none,trend up but close not above opening-range high,,,,,-42.69
+2026-10-29T20:02:04Z,dry-run,AMD,14:55,566.46,-0.2827,-0.8472,25.02,26.96,21.03,58.34,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T20:02:04Z,dry-run,PANW,14:55,380.57,0.5214,0.0519,12.64,33.6,16.8,69.43,70,False,False,none,entry fired but no buys after 14:55 CT,,,,,-42.69
+2026-10-29T20:02:04Z,dry-run,TSLA,14:55,403.29,-0.3918,-0.2113,16.33,18.38,27.44,32.38,0,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T20:02:04Z,dry-run,CSCO,14:55,108.61,-0.0159,-0.0374,18.61,19.82,21.72,49.97,30,False,False,none,no buy: trend fade,,,,,-42.69
+2026-10-29T20:02:04Z,dry-run,MRVL,14:55,218.2,-0.6992,-1.0953,28.08,31.92,19.42,55.44,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T20:02:04Z,dry-run,MU,14:55,934.26,-0.8027,-1.9978,40.74,27.62,19.99,53.04,80,True,False,none,no buy: below VWAP,,,,,-42.69
+2026-10-29T20:02:04Z,dry-run,NBIS,14:55,171.98,-0.3518,-0.7528,32.36,24.47,20.39,55.81,80,True,False,none,no buy: below VWAP,,,,,-42.69

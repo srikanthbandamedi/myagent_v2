@@ -1,0 +1,721 @@
+logged_at,mode,symbol,bar,close,macd,signal,adx,pdi,mdi,rsi,score,entry,holding,action,reason,qty,price,order_type,limit_price,pnl_day
+2026-11-06T14:44:04Z,dry_run,GEHC,8:35,82.02,-0.1784,-0.1062,27.14,19.2,38.32,33.48,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:44:04Z,dry_run,PAYX,8:35,116.31,-0.5182,-0.225,21.22,10.68,49.03,24.75,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:44:04Z,dry_run,ADP,8:35,299.49,-1.0625,-0.4362,22.76,19.34,43.32,31.44,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:44:04Z,dry_run,EXC,8:35,45.38,-0.0645,0.001,27.26,15.57,44.73,26.78,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:44:04Z,dry_run,MDLZ,8:35,64.955,-0.3588,-0.1708,36.11,10.44,55.01,14.94,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:44:04Z,dry_run,CSGP,8:35,30.99,0.01,0.0566,25.86,26.32,40.71,40.69,30,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:44:04Z,dry_run,AEP,8:35,124.48,-0.5177,-0.4142,41.77,11.41,47.03,17.62,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:44:04Z,dry_run,AMZN,8:35,263.24,0.3729,0.03,19.85,31.0,12.69,69.67,70,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:44:04Z,dry_run,MSFT,8:35,531.2875,-1.4782,-1.1365,26.7,13.93,40.82,33.58,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:44:04Z,dry_run,DASH,8:35,180.64,1.3613,1.8107,44.95,24.83,22.42,57.14,60,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,GEHC,8:40,82.235,-0.2207,-0.1291,27.68,18.11,37.33,37.5,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,PAYX,8:40,116.53,-0.6261,-0.3052,24.33,9.8,45.86,27.85,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,ADP,8:40,300.79,-1.2197,-0.5929,23.87,17.9,40.1,37.1,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,EXC,8:40,45.44,-0.1086,-0.0209,28.89,14.61,43.96,29.44,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,MDLZ,8:40,65.21,-0.4235,-0.2213,38.4,9.64,50.8,22.73,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,CSGP,8:40,31.04,-0.0212,0.0411,25.55,24.98,38.63,41.97,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,AEP,8:40,125.31,-0.5413,-0.4397,42.51,12.96,41.27,34.04,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,AMZN,8:40,262.26,0.4795,0.1199,21.42,28.13,11.52,61.72,80,True,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,MSFT,8:40,529.6312,-1.7552,-1.2603,28.7,12.12,41.39,30.16,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:49:00Z,dry_run,DASH,8:40,179.455,1.2602,1.7006,42.1,23.71,21.38,53.64,60,False,False,none,outside trading hours,,,,,0.0
+2026-11-06T14:54:29Z,dry_run,GEHC,8:45,82.05,-0.2662,-0.1565,27.8,18.72,34.26,35.51,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-06T14:54:29Z,dry_run,PAYX,8:45,116.63,-0.6955,-0.3833,26.06,14.87,42.85,29.27,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:54:29Z,dry_run,ADP,8:45,300.75,-1.3321,-0.7408,24.43,19.74,38.1,37.0,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T14:54:29Z,dry_run,EXC,8:45,45.43,-0.1426,-0.0452,30.14,15.57,42.5,29.25,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-06T14:54:29Z,dry_run,MDLZ,8:45,65.23,-0.4677,-0.2706,39.6,13.24,45.91,23.32,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:54:29Z,dry_run,CSGP,8:45,31.16,-0.0357,0.0257,24.96,25.82,36.62,45.04,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T14:54:29Z,dry_run,AEP,8:45,125.26,-0.5576,-0.4632,42.87,14.01,39.3,33.61,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:54:29Z,dry_run,AMZN,8:45,262.04,0.54,0.2039,22.36,26.08,12.67,60.06,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T14:54:29Z,dry_run,MSFT,8:45,530.62,-1.8734,-1.3829,30.56,11.47,39.18,34.45,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:54:29Z,dry_run,DASH,8:45,179.69,1.1855,1.5976,39.38,22.82,21.07,54.24,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-11-06T14:59:02Z,dry_run,GEHC,8:50,82.33,-0.2764,-0.1805,27.64,18.72,31.65,40.63,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:59:02Z,dry_run,PAYX,8:50,116.95,-0.7164,-0.4499,27.75,13.53,40.32,33.78,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:59:02Z,dry_run,ADP,8:50,301.75,-1.3253,-0.8577,24.3,22.01,34.91,41.32,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T14:59:02Z,dry_run,EXC,8:50,45.625,-0.1521,-0.0666,30.22,19.64,37.48,37.72,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:59:02Z,dry_run,MDLZ,8:50,65.68,-0.4611,-0.3087,39.45,18.51,40.7,35.36,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:59:02Z,dry_run,CSGP,8:50,31.24,-0.0404,0.0125,23.95,27.63,34.36,47.04,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T14:59:02Z,dry_run,AEP,8:50,125.68,-0.5306,-0.4767,42.42,16.38,35.27,40.49,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:59:02Z,dry_run,AMZN,8:50,262.61,0.6267,0.2885,23.55,26.41,11.61,62.84,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T14:59:02Z,dry_run,MSFT,8:50,530.37,-1.9646,-1.4992,32.04,11.97,37.2,33.89,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T14:59:02Z,dry_run,DASH,8:50,180.365,1.1673,1.5115,37.11,23.47,20.16,56.0,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-11-06T15:04:13Z,dry_run,GEHC,8:55,82.045,-0.304,-0.2052,27.33,18.2,29.23,37.38,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-06T15:04:13Z,dry_run,PAYX,8:55,116.59,-0.7534,-0.5106,29.32,12.65,37.72,31.36,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:04:13Z,dry_run,ADP,8:55,300.91,-1.3719,-0.9605,24.18,20.95,33.22,38.91,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:04:13Z,dry_run,EXC,8:55,45.55,-0.1638,-0.0861,30.15,19.34,35.38,35.93,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:04:13Z,dry_run,MDLZ,8:55,65.68,-0.4508,-0.3371,39.19,18.49,39.1,35.36,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:04:13Z,dry_run,CSGP,8:55,31.04,-0.0595,-0.0019,23.18,25.74,33.56,42.83,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:04:13Z,dry_run,AEP,8:55,125.45,-0.5217,-0.4857,41.59,17.24,32.58,38.16,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:04:13Z,dry_run,AMZN,8:55,262.48,0.6772,0.3662,24.64,25.31,11.13,61.78,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T15:04:13Z,dry_run,MSFT,8:55,529.9025,-2.051,-1.6096,33.61,11.33,37.93,32.8,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-06T15:04:13Z,dry_run,DASH,8:55,180.65,1.1624,1.4417,35.59,25.92,18.87,56.75,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-11-06T15:08:59Z,dry_run,GEHC,9:00,81.8875,-0.3347,-0.2311,27.7,16.48,32.4,35.68,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-06T15:08:59Z,dry_run,PAYX,9:00,116.47,-0.7833,-0.5651,30.9,12.06,37.51,30.57,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:08:59Z,dry_run,ADP,9:00,301.415,-1.3524,-1.0389,24.16,20.06,32.63,41.13,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:08:59Z,dry_run,EXC,9:00,45.67,-0.1615,-0.1012,29.74,20.11,33.1,40.76,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:08:59Z,dry_run,MDLZ,9:00,66.02,-0.4104,-0.3518,37.92,23.25,35.97,43.17,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:08:59Z,dry_run,CSGP,9:00,30.95,-0.081,-0.0177,23.05,23.94,36.97,41.05,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-11-06T15:08:59Z,dry_run,AEP,9:00,125.41,-0.5119,-0.4909,40.82,16.25,30.72,37.75,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:08:59Z,dry_run,AMZN,9:00,262.825,0.7365,0.4403,25.97,26.56,10.52,63.54,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T15:08:59Z,dry_run,MSFT,9:00,529.955,-2.0911,-1.7059,35.12,10.85,37.13,33.06,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:08:59Z,dry_run,DASH,9:00,180.175,1.1075,1.3749,33.83,24.04,19.26,55.06,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-11-06T15:13:57Z,dry_run,GEHC,9:05,82.27,-0.3245,-0.2498,27.84,16.3,29.97,42.52,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:13:57Z,dry_run,PAYX,9:05,116.605,-0.7871,-0.6095,32.4,11.52,36.46,32.62,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:13:57Z,dry_run,ADP,9:05,301.84,-1.2879,-1.0887,23.92,20.72,31.57,43.01,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:13:57Z,dry_run,EXC,9:05,45.835,-0.1448,-0.1099,28.34,24.75,30.27,46.7,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:13:57Z,dry_run,MDLZ,9:05,66.26,-0.3549,-0.3524,35.79,27.98,32.89,47.95,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:13:57Z,dry_run,CSGP,9:05,31.035,-0.0901,-0.0322,22.94,22.8,35.2,43.44,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:13:57Z,dry_run,AEP,9:05,125.78,-0.4689,-0.4865,39.79,16.65,28.67,43.73,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:13:57Z,dry_run,AMZN,9:05,262.43,0.743,0.5008,26.68,25.19,11.88,60.14,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T15:13:57Z,dry_run,MSFT,9:05,531.32,-1.9898,-1.7627,35.74,13.62,34.81,39.59,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:13:57Z,dry_run,DASH,9:05,181.61,1.1663,1.3331,32.25,22.52,17.8,59.04,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-11-06T15:18:58Z,dry_run,GEHC,9:10,82.66,-0.2816,-0.2561,26.67,21.95,27.66,48.53,20,False,True,buy,double bottom breakout above 82.50; ranked #1,24,82.66,limit,82.71,0.0
+2026-11-06T15:18:58Z,dry_run,PAYX,9:10,116.63,-0.7791,-0.6434,33.42,12.68,34.87,33.01,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:18:58Z,dry_run,ADP,9:10,301.745,-1.2302,-1.117,23.57,20.61,30.34,42.68,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:18:58Z,dry_run,EXC,9:10,45.945,-0.1212,-0.1121,26.43,27.53,28.5,50.28,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:18:58Z,dry_run,MDLZ,9:10,66.46,-0.2914,-0.3402,33.27,30.64,30.92,51.61,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:18:58Z,dry_run,CSGP,9:10,31.005,-0.0987,-0.0455,22.55,23.59,33.64,42.78,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:18:58Z,dry_run,AEP,9:10,125.885,-0.4216,-0.4735,38.36,18.53,27.65,45.33,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:18:58Z,dry_run,AMZN,9:10,263.09,0.7924,0.5591,27.71,26.5,11.09,63.64,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T15:18:58Z,dry_run,MSFT,9:10,533.725,-1.6959,-1.7493,34.64,21.01,31.76,49.04,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:18:58Z,dry_run,DASH,9:10,182.64,1.2812,1.3228,31.39,25.42,16.89,61.66,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-11-06T15:24:02Z,dry_run,GEHC,9:15,82.825,-0.2317,-0.2513,25.29,23.05,26.73,50.87,50,False,True,none,holding,,,,,0.0
+2026-11-06T15:24:02Z,dry_run,PAYX,9:15,116.76,-0.7536,-0.6655,33.33,16.57,32.25,35.14,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:24:02Z,dry_run,ADP,9:15,301.94,-1.1554,-1.1247,22.42,24.37,28.29,43.64,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:24:02Z,dry_run,EXC,9:15,45.92,-0.1033,-0.1104,24.59,27.24,27.54,49.46,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-11-06T15:24:02Z,dry_run,MDLZ,9:15,66.445,-0.2396,-0.3201,31.09,31.36,29.69,51.32,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3808.14 in use); ranked #2",,,,,0.0
+2026-11-06T15:24:02Z,dry_run,CSGP,9:15,30.895,-0.113,-0.059,22.46,21.89,33.67,40.36,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-06T15:24:02Z,dry_run,AEP,9:15,125.9,-0.3784,-0.4545,36.8,19.1,26.65,45.57,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:24:02Z,dry_run,AMZN,9:15,263.34,0.8419,0.6157,28.78,26.51,10.63,64.9,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T15:24:02Z,dry_run,MSFT,9:15,532.91,-1.5113,-1.7017,33.54,20.3,29.94,46.39,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:24:02Z,dry_run,DASH,9:15,182.43,1.3399,1.3262,31.18,28.62,15.93,60.81,90,True,True,buy,trend entry (score 90); ranked #1,10,182.43,limit,182.53,0.0
+2026-11-06T15:29:26Z,dry_run,GEHC,9:20,82.895,-0.1843,-0.2379,23.7,23.88,25.32,51.87,40,False,True,none,holding,,,,,0.0
+2026-11-06T15:29:26Z,dry_run,DASH,9:20,181.97,1.334,1.3277,30.47,27.4,17.83,58.88,90,True,True,none,holding,,,,,0.0
+2026-11-06T15:29:26Z,dry_run,PAYX,9:20,116.9085,-0.7131,-0.675,33.61,15.62,34.17,37.57,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:29:26Z,dry_run,ADP,9:20,301.64,-1.1076,-1.1213,21.8,23.21,30.64,42.47,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-11-06T15:29:26Z,dry_run,EXC,9:20,45.955,-0.0854,-0.1054,23.41,25.19,29.65,50.67,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-11-06T15:29:26Z,dry_run,MDLZ,9:20,66.6,-0.1839,-0.2928,29.28,30.93,27.56,54.19,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3808.14 in use); ranked #1",,,,,0.0
+2026-11-06T15:29:26Z,dry_run,CSGP,9:20,30.63,-0.1441,-0.076,23.14,19.92,38.68,35.19,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-11-06T15:29:26Z,dry_run,AEP,9:20,126.38,-0.302,-0.424,34.45,22.28,24.07,52.69,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:29:26Z,dry_run,AMZN,9:20,262.85,0.8321,0.659,29.51,25.16,11.05,60.48,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T15:29:26Z,dry_run,MSFT,9:20,532.65,-1.3702,-1.6354,32.64,19.26,29.44,45.55,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:33:55Z,dry_run,GEHC,9:25,82.85,-0.1487,-0.22,22.21,23.07,24.47,51.15,40,False,True,none,holding,,,,,0.0
+2026-11-06T15:33:55Z,dry_run,DASH,9:25,181.93,1.3109,1.3244,29.75,26.38,17.44,58.7,60,False,True,none,holding,,,,,0.0
+2026-11-06T15:33:55Z,dry_run,PAYX,9:25,116.69,-0.6907,-0.6781,33.87,15.16,33.16,35.46,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-06T15:33:55Z,dry_run,ADP,9:25,301.75,-1.0488,-1.1068,21.23,22.53,29.74,43.07,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-11-06T15:33:55Z,dry_run,EXC,9:25,45.975,-0.0687,-0.098,22.16,25.46,28.68,51.38,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-11-06T15:33:55Z,dry_run,MDLZ,9:25,66.62,-0.1365,-0.2616,27.69,30.53,26.52,54.56,80,True,False,none,"entry fired but QQQ 658.27 is below its VWAP 660.15, buy paused",,,,,0.0
+2026-11-06T15:33:55Z,dry_run,CSGP,9:25,30.755,-0.1568,-0.0922,23.8,19.0,37.22,39.15,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-06T15:33:55Z,dry_run,AEP,9:25,126.82,-0.2036,-0.38,32.79,27.74,22.14,58.1,80,True,False,none,"entry fired but QQQ 658.27 is below its VWAP 660.15, buy paused",,,,,0.0
+2026-11-06T15:33:55Z,dry_run,AMZN,9:25,262.6868,0.8019,0.6876,29.27,23.48,13.75,59.04,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T15:33:55Z,dry_run,MSFT,9:25,532.605,-1.2477,-1.5579,31.8,18.43,28.16,45.39,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:38:58Z,dry_run,GEHC,9:30,82.865,-0.1179,-0.1996,21.08,22.22,25.22,51.39,40,False,True,none,holding,,,,,0.0
+2026-11-06T15:38:58Z,dry_run,DASH,9:30,180.66,1.1766,1.2948,28.17,24.82,21.27,53.31,60,False,True,none,holding,,,,,0.0
+2026-11-06T15:38:58Z,dry_run,PAYX,9:30,116.88,-0.6502,-0.6726,33.77,16.27,31.91,38.68,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:38:58Z,dry_run,ADP,9:30,302.37,-0.9412,-1.0737,20.22,24.62,28.36,46.47,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-11-06T15:38:58Z,dry_run,EXC,9:30,45.995,-0.0533,-0.0891,20.62,27.31,27.04,52.12,70,True,False,none,"entry fired but QQQ 656.25 is below its VWAP 659.97, buy paused",,,,,0.0
+2026-11-06T15:38:58Z,dry_run,MDLZ,9:30,66.7255,-0.0894,-0.2271,26.54,32.02,25.35,56.57,80,True,False,none,"entry fired but QQQ 656.25 is below its VWAP 659.97, buy paused",,,,,0.0
+2026-11-06T15:38:58Z,dry_run,CSGP,9:30,30.845,-0.1578,-0.1053,23.88,21.21,35.28,41.9,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:38:58Z,dry_run,AEP,9:30,126.85,-0.1218,-0.3283,31.8,30.52,20.81,58.45,80,True,False,none,"entry fired but QQQ 656.25 is below its VWAP 659.97, buy paused",,,,,0.0
+2026-11-06T15:38:58Z,dry_run,AMZN,9:30,262.2001,0.7302,0.6961,28.92,22.05,13.4,54.84,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T15:38:58Z,dry_run,MSFT,9:30,534.0,-1.0262,-1.4515,30.69,19.14,26.6,50.93,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:43:57Z,dry_run,GEHC,9:35,82.865,-0.0925,-0.1782,19.93,22.03,24.35,51.39,30,False,True,none,holding,,,,,0.0
+2026-11-06T15:43:57Z,dry_run,DASH,9:35,180.465,1.0424,1.2443,26.6,24.16,21.33,52.51,60,False,True,none,holding,,,,,0.0
+2026-11-06T15:43:57Z,dry_run,PAYX,9:35,117.18,-0.5871,-0.6555,32.86,19.67,30.18,43.48,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:43:57Z,dry_run,ADP,9:35,302.8374,-0.809,-1.0207,18.81,26.75,27.02,48.94,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-11-06T15:43:57Z,dry_run,EXC,9:35,46.0,-0.0402,-0.0793,19.26,26.25,27.13,52.32,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-11-06T15:43:57Z,dry_run,MDLZ,9:35,66.8,-0.0456,-0.1908,25.56,31.66,24.43,57.98,80,True,False,none,"entry fired but QQQ 657.17 is below its VWAP 659.83, buy paused",,,,,0.0
+2026-11-06T15:43:57Z,dry_run,CSGP,9:35,30.88,-0.154,-0.115,23.76,21.88,34.34,42.98,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-11-06T15:43:57Z,dry_run,AEP,9:35,126.96,-0.0476,-0.2722,30.82,29.29,20.29,59.77,80,True,False,none,"entry fired but QQQ 657.17 is below its VWAP 659.83, buy paused",,,,,0.0
+2026-11-06T15:43:57Z,dry_run,AMZN,9:35,262.775,0.7116,0.6992,28.33,20.6,13.55,58.58,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-06T15:43:57Z,dry_run,MSFT,9:35,534.715,-0.7839,-1.318,28.81,22.79,24.88,53.53,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-11-06T15:49:02Z,dry_run,GEHC,9:40,82.705,-0.0842,-0.1594,19.31,20.59,25.84,48.42,30,False,True,none,holding,,,,,-14.9
+2026-11-06T15:49:02Z,dry_run,DASH,9:40,180.94,0.9632,1.1881,24.78,22.77,23.24,54.31,20,False,False,sell,trend fade,10,180.94,limit,180.75,-14.9
+2026-11-06T15:49:02Z,dry_run,PAYX,9:40,116.95,-0.5493,-0.6342,32.13,18.87,29.87,40.84,50,False,False,none,no trend entry (score 50),,,,,-14.9
+2026-11-06T15:49:02Z,dry_run,ADP,9:40,302.82,-0.6975,-0.9561,17.5,25.98,26.24,48.85,30,False,False,none,no trend entry (score 30),,,,,-14.9
+2026-11-06T15:49:02Z,dry_run,EXC,9:40,45.895,-0.0379,-0.071,18.37,24.73,28.34,47.88,30,False,False,none,no trend entry (score 30),,,,,-14.9
+2026-11-06T15:49:02Z,dry_run,MDLZ,9:40,66.595,-0.0271,-0.1581,24.13,29.37,26.29,52.89,70,True,False,none,"entry fired but QQQ 658.07 is below its VWAP 659.77, buy paused",,,,,-14.9
+2026-11-06T15:49:02Z,dry_run,CSGP,9:40,30.735,-0.1608,-0.1242,23.99,20.44,35.64,39.69,10,False,False,none,no buy: below VWAP,,,,,-14.9
+2026-11-06T15:49:02Z,dry_run,AEP,9:40,126.76,-0.0048,-0.2187,29.77,27.86,20.13,56.27,80,True,False,none,"entry fired but QQQ 658.07 is below its VWAP 659.77, buy paused",,,,,-14.9
+2026-11-06T15:49:02Z,dry_run,AMZN,9:40,263.67,0.7604,0.7114,28.68,24.62,12.35,63.64,90,True,False,none,"entry fired but QQQ 658.07 is below its VWAP 659.77, buy paused",,,,,-14.9
+2026-11-06T15:49:02Z,dry_run,MSFT,9:40,535.01,-0.5616,-1.1667,27.07,21.8,23.79,54.6,50,False,False,none,no trend entry (score 50),,,,,-14.9
+2026-11-06T15:55:19Z,dry_run,GEHC,9:50,82.71,-0.0767,-0.1311,18.32,20.72,25.16,48.81,30,False,False,sell,trend fade,24,82.71,limit,82.62,-13.7
+2026-11-06T15:55:19Z,dry_run,PAYX,9:50,117.215,-0.4608,-0.5807,30.82,19.28,28.94,45.42,50,False,False,none,no trend entry (score 50),,,,,-13.7
+2026-11-06T15:55:19Z,dry_run,ADP,9:50,303.205,-0.5095,-0.8142,15.63,28.26,24.74,51.21,60,False,False,none,no trend entry (score 60),,,,,-13.7
+2026-11-06T15:55:19Z,dry_run,EXC,9:50,45.885,-0.0361,-0.0588,17.3,22.68,28.06,47.61,30,False,False,none,no buy: trend fade,,,,,-13.7
+2026-11-06T15:55:19Z,dry_run,MDLZ,9:50,66.625,-0.0046,-0.1054,21.61,32.02,26.18,53.42,70,True,False,none,no buy: trend fade,,,,,-13.7
+2026-11-06T15:55:19Z,dry_run,CSGP,9:50,30.82,-0.1594,-0.1379,23.66,24.21,33.71,42.83,10,False,False,none,no buy: below VWAP,,,,,-13.7
+2026-11-06T15:55:19Z,dry_run,AEP,9:50,126.69,0.0343,-0.1316,26.48,24.83,21.99,54.73,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3451.59 in use); ranked #3",,,,,-13.7
+2026-11-06T15:55:19Z,dry_run,AMZN,9:50,263.61,0.7986,0.7413,29.67,23.65,11.15,63.05,90,True,True,buy,trend entry (score 90); ranked #1,7,263.61,limit,263.75,-13.7
+2026-11-06T15:55:19Z,dry_run,MSFT,9:50,535.44,-0.1904,-0.8436,23.93,24.38,22.36,56.26,70,True,True,buy,trend entry (score 70); ranked #2,3,535.44,limit,535.71,-13.7
+2026-11-06T15:55:19Z,dry_run,DASH,9:50,180.8175,0.8122,1.0651,21.8,24.47,21.82,53.71,50,False,False,none,no buy: trend fade,,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,AMZN,9:55,263.59,0.7953,0.7521,29.5,22.49,12.87,62.84,90,True,True,none,holding,,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,MSFT,9:55,535.67,-0.0312,-0.6811,22.46,23.49,22.0,57.18,70,True,True,none,holding,,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,GEHC,9:55,82.77,-0.0639,-0.1176,17.73,19.77,24.22,50.04,30,False,False,none,no buy: trend fade,,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,PAYX,9:55,117.165,-0.4158,-0.5477,30.05,18.73,28.11,44.75,50,False,False,none,no trend entry (score 50),,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,ADP,9:55,303.11,-0.4188,-0.7351,15.02,27.52,23.84,50.64,60,False,False,none,no trend entry (score 60),,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,EXC,9:55,45.82,-0.0394,-0.0549,17.26,21.43,30.02,44.8,30,False,False,none,no buy: trend fade,,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,MDLZ,9:55,66.605,0.0064,-0.083,20.79,31.05,25.39,52.92,80,True,False,none,no buy: trend fade,,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,CSGP,9:55,30.81,-0.1535,-0.141,23.14,23.37,32.54,42.56,10,False,False,none,no buy: below VWAP,,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,AEP,9:55,126.56,0.043,-0.0967,25.02,23.97,21.23,52.53,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3451.59 in use); ranked #1",,,,,-13.7
+2026-11-06T16:03:02Z,dry_run,DASH,9:55,180.81,0.7422,1.0005,20.62,23.67,21.27,53.67,50,False,False,none,no buy: trend fade,,,,,-13.7
+2026-11-06T16:08:03Z,dry_run,AMZN,10:00,263.37,0.7662,0.7549,29.14,21.61,13.1,60.43,90,True,True,none,holding,,,,,-13.34
+2026-11-06T16:08:03Z,dry_run,MSFT,10:00,535.561,0.0852,-0.5278,21.53,25.36,20.95,56.57,80,True,False,sell,trend fade,3,535.561,limit,535.02,-13.34
+2026-11-06T16:08:03Z,dry_run,GEHC,10:00,82.765,-0.0535,-0.1048,16.86,20.91,23.35,49.94,30,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:08:03Z,dry_run,PAYX,10:00,117.07,-0.3834,-0.5148,29.62,17.9,29.21,43.45,50,False,False,none,no trend entry (score 50),,,,,-13.34
+2026-11-06T16:08:03Z,dry_run,ADP,10:00,302.96,-0.355,-0.6591,14.54,27.1,22.95,49.7,60,False,False,none,no trend entry (score 60),,,,,-13.34
+2026-11-06T16:08:03Z,dry_run,EXC,10:00,45.83,-0.0407,-0.052,17.22,20.54,28.78,45.33,30,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:08:03Z,dry_run,MDLZ,10:00,66.495,0.0062,-0.0652,19.72,29.67,26.41,50.09,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:08:03Z,dry_run,CSGP,10:00,30.83,-0.1456,-0.1419,22.47,23.79,31.37,43.31,10,False,False,none,no trend entry (score 10),,,,,-13.34
+2026-11-06T16:08:03Z,dry_run,AEP,10:00,126.28,0.0269,-0.072,23.46,22.68,24.13,48.03,50,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:08:03Z,dry_run,DASH,10:00,180.83,0.6805,0.9365,19.38,22.68,21.24,53.76,40,False,False,none,no trend entry (score 40),,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,AMZN,10:05,263.44,0.7402,0.752,28.83,21.34,12.85,60.94,60,False,True,none,holding,,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,GEHC,10:05,83.025,-0.024,-0.0886,15.86,23.21,21.9,55.35,60,False,False,none,no trend entry (score 60),,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,PAYX,10:05,117.31,-0.3344,-0.4788,28.53,20.87,27.88,47.61,50,False,False,none,no trend entry (score 50),,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,ADP,10:05,303.73,-0.2395,-0.5752,14.51,28.75,21.61,54.38,60,False,False,none,no trend entry (score 60),,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,EXC,10:05,46.015,-0.0265,-0.0469,16.01,25.82,25.95,54.19,30,False,False,none,no trend entry (score 30),,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,MDLZ,10:05,66.71,0.0231,-0.0475,19.2,31.62,24.59,55.13,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,CSGP,10:05,30.895,-0.1326,-0.14,21.58,24.6,30.14,45.78,40,False,False,none,no trend entry (score 40),,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,AEP,10:05,126.69,0.0467,-0.0482,22.07,23.98,22.12,54.21,80,True,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,MSFT,10:05,535.07,0.1363,-0.395,20.54,24.7,21.22,53.78,80,True,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:13:07Z,dry_run,DASH,10:05,180.58,0.6044,0.8701,18.21,22.01,20.73,52.28,40,False,False,none,no trend entry (score 40),,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,AMZN,10:10,263.26,0.697,0.741,27.32,20.06,17.23,58.83,60,False,True,none,holding,,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,GEHC,10:10,83.005,-0.0022,-0.0714,15.22,23.94,20.89,54.86,60,False,False,none,no trend entry (score 60),,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,PAYX,10:10,117.37,-0.2875,-0.4405,27.21,22.28,27.22,48.63,50,False,False,none,no trend entry (score 50),,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,ADP,10:10,303.67,-0.1511,-0.4904,14.6,29.13,21.19,53.96,60,False,False,none,no trend entry (score 60),,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,EXC,10:10,46.055,-0.0119,-0.0399,15.24,27.61,24.87,55.85,60,False,False,none,no trend entry (score 60),,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,MDLZ,10:10,66.715,0.0365,-0.0307,18.94,32.32,23.65,55.24,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,CSGP,10:10,30.9,-0.1204,-0.1361,20.47,25.92,29.25,45.98,40,False,False,none,no trend entry (score 40),,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,AEP,10:10,126.78,0.0689,-0.0248,20.71,22.7,24.11,55.46,50,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,MSFT,10:10,535.035,0.1719,-0.2816,19.22,23.68,22.73,53.58,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:18:01Z,dry_run,DASH,10:10,180.24,0.5108,0.7982,17.2,20.72,22.48,50.25,10,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,AMZN,10:15,262.82,0.6202,0.7168,25.83,19.02,16.7,53.91,60,False,True,none,holding,,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,GEHC,10:15,83.02,0.016,-0.0539,14.44,23.1,21.21,55.18,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,PAYX,10:15,117.225,-0.2591,-0.4042,26.27,21.37,28.35,46.29,50,False,False,none,no trend entry (score 50),,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,ADP,10:15,303.535,-0.0909,-0.4105,14.24,27.87,23.04,52.96,60,False,False,none,no trend entry (score 60),,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,EXC,10:15,46.035,-0.0019,-0.0323,14.52,26.78,24.13,54.78,60,False,False,none,no trend entry (score 60),,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,MDLZ,10:15,66.64,0.0406,-0.0165,18.26,30.74,25.42,53.08,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,CSGP,10:15,30.8001,-0.1175,-0.1324,20.04,24.04,32.12,42.67,40,False,False,none,no buy: below VWAP,,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,AEP,10:15,126.71,0.0799,-0.0039,19.44,21.93,23.29,54.22,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,MSFT,10:15,535.135,0.2059,-0.1841,18.04,23.23,21.98,54.11,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:22:59Z,dry_run,DASH,10:15,179.6,0.3806,0.7147,16.62,19.71,23.61,46.58,10,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,AMZN,10:20,263.708,0.6237,0.6982,25.02,20.14,15.03,61.0,60,False,True,none,holding,,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,GEHC,10:20,82.82,0.0142,-0.0403,13.52,21.74,22.44,50.06,40,False,False,none,no trend entry (score 40),,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,PAYX,10:20,116.99,-0.2526,-0.3739,25.85,20.4,30.91,42.7,50,False,False,none,no trend entry (score 50),,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,ADP,10:20,303.175,-0.0714,-0.3427,13.71,26.61,23.22,50.3,60,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,EXC,10:20,45.97,0.0008,-0.0257,13.52,25.39,25.09,51.33,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,MDLZ,10:20,66.5,0.0322,-0.0067,17.3,29.06,26.35,49.21,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,CSGP,10:20,30.7,-0.1219,-0.1303,20.24,22.14,35.22,39.6,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,AEP,10:20,126.43,0.0652,0.01,18.76,20.48,24.96,49.45,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,MSFT,10:20,536.4125,0.332,-0.0809,17.6,25.72,20.25,60.36,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:27:59Z,dry_run,DASH,10:20,179.475,0.2642,0.6246,16.56,18.84,25.89,45.87,10,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,AMZN,10:25,263.66,0.6156,0.6817,24.41,19.76,14.19,60.46,50,False,True,none,holding,,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,GEHC,10:25,82.76,0.0079,-0.0306,13.0,20.92,23.75,48.6,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,PAYX,10:25,116.84,-0.2565,-0.3504,25.9,19.57,33.72,40.54,50,False,False,none,no trend entry (score 50),,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,ADP,10:25,303.0432,-0.0658,-0.2873,12.8,25.53,26.05,49.33,30,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,EXC,10:25,45.985,0.0041,-0.0197,12.72,24.72,25.89,52.08,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,MDLZ,10:25,66.52,0.0268,-0.0,16.28,28.25,26.66,49.77,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,CSGP,10:25,30.7,-0.1239,-0.129,20.42,21.32,33.91,39.6,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,AEP,10:25,126.5653,0.0638,0.0207,18.15,19.83,24.37,51.66,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,MSFT,10:25,536.89,0.4652,0.0283,17.52,26.43,18.99,62.42,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:32:58Z,dry_run,DASH,10:25,179.44,0.1673,0.5331,16.38,18.97,25.16,45.66,10,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,AMZN,10:30,263.205,0.5659,0.6585,23.85,18.76,13.42,55.44,50,False,True,none,holding,,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,GEHC,10:30,82.945,0.0175,-0.021,12.28,23.65,22.33,53.13,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,PAYX,10:30,116.83,-0.2575,-0.3318,25.98,19.28,33.54,40.39,50,False,False,none,no trend entry (score 50),,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,ADP,10:30,302.89,-0.0729,-0.2444,11.96,24.88,25.39,48.16,30,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,EXC,10:30,45.97,0.0054,-0.0147,12.1,23.83,25.85,51.23,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,MDLZ,10:30,66.455,0.0171,0.0034,15.12,27.13,27.05,47.91,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,CSGP,10:30,30.77,-0.1185,-0.1269,20.14,22.89,31.9,42.93,40,False,False,none,no buy: below VWAP,,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,AEP,10:30,126.79,0.0799,0.0326,16.86,22.78,22.78,55.17,40,False,False,none,no trend entry (score 40),,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,MSFT,10:30,536.81,0.5578,0.1342,18.13,30.24,17.72,61.84,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:37:59Z,dry_run,DASH,10:30,179.78,0.1166,0.4498,15.92,19.9,24.34,48.13,10,False,False,none,no buy: below VWAP,,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,AMZN,10:35,263.56,0.5488,0.6366,23.15,18.01,13.57,58.34,50,False,True,none,holding,,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,GEHC,10:35,83.0,0.0293,-0.0109,11.76,23.89,21.58,54.42,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,PAYX,10:35,117.05,-0.2378,-0.313,25.22,23.29,31.74,45.1,50,False,False,none,no trend entry (score 50),,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,ADP,10:35,303.9,0.0029,-0.195,12.09,30.51,23.13,55.63,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,EXC,10:35,45.905,0.0012,-0.0115,11.79,22.72,26.51,47.61,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,MDLZ,10:35,66.46,0.0097,0.0047,14.13,25.74,26.39,48.08,40,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,CSGP,10:35,30.81,-0.1097,-0.1235,19.87,22.11,30.8,44.81,30,False,False,none,no trend entry (score 30),,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,AEP,10:35,126.695,0.084,0.0429,15.81,22.8,21.85,53.41,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,MSFT,10:35,536.565,0.6045,0.2283,17.99,28.31,20.44,60.0,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:43:01Z,dry_run,DASH,10:35,180.15,0.105,0.3809,15.17,20.87,23.25,50.75,10,False,False,none,no trend entry (score 10),,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,AMZN,10:40,263.06,0.4893,0.6071,22.26,17.09,13.8,53.09,50,False,True,none,holding,,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,GEHC,10:40,83.01,0.039,-0.001,11.37,23.59,20.83,54.66,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,PAYX,10:40,117.1,-0.2157,-0.2936,24.25,23.98,30.27,46.14,40,False,False,none,no trend entry (score 40),,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,ADP,10:40,303.95,0.0663,-0.1427,12.37,30.57,22.09,55.97,70,False,False,none,no trend entry (score 70),,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,EXC,10:40,45.92,-0.001,-0.0094,11.67,22.06,27.03,48.51,30,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,MDLZ,10:40,66.46,0.0038,0.0045,13.21,24.95,25.58,48.08,10,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,CSGP,10:40,30.81,-0.1016,-0.1191,19.38,22.85,29.7,44.81,30,False,False,none,no trend entry (score 30),,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,AEP,10:40,126.785,0.0935,0.053,14.83,21.93,21.01,54.88,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,MSFT,10:40,535.86,0.5779,0.2982,17.72,26.96,20.24,54.94,70,False,False,none,no buy: trend fade,,,,,-13.34
+2026-11-06T16:48:01Z,dry_run,DASH,10:40,180.2507,0.1028,0.3252,14.22,21.72,22.51,51.46,10,False,False,none,no trend entry (score 10),,,,,-13.34
+2026-11-06T16:53:01Z,dry_run,AMZN,10:45,262.775,0.4144,0.5686,20.85,16.33,15.5,50.31,50,False,False,sell,trend fade,7,262.775,limit,262.51,-19.18
+2026-11-06T16:53:01Z,dry_run,GEHC,10:45,83.1,0.0533,0.0099,11.17,23.72,19.96,56.9,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T16:53:01Z,dry_run,PAYX,10:45,116.65,-0.2318,-0.2812,24.1,21.57,33.86,38.98,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T16:53:01Z,dry_run,ADP,10:45,302.71,0.0162,-0.1109,11.82,26.7,29.29,46.5,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T16:53:01Z,dry_run,EXC,10:45,45.925,-0.0022,-0.008,11.45,22.21,26.39,48.83,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T16:53:01Z,dry_run,MDLZ,10:45,66.39,-0.0064,0.0023,12.53,23.96,25.76,45.78,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T16:53:01Z,dry_run,CSGP,10:45,30.79,-0.0957,-0.1144,19.12,22.0,30.19,43.97,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T16:53:01Z,dry_run,AEP,10:45,126.84,0.1042,0.0632,14.28,23.38,20.29,55.8,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T16:53:01Z,dry_run,MSFT,10:45,535.72,0.5394,0.3464,16.93,25.47,22.3,53.97,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T16:53:01Z,dry_run,DASH,10:45,179.9,0.0719,0.2746,13.41,21.04,22.33,48.8,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,GEHC,10:50,83.0975,0.0637,0.0207,11.46,25.95,19.08,56.81,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,PAYX,10:50,116.74,-0.2346,-0.2719,24.23,20.49,34.78,40.95,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,ADP,10:50,303.15,0.012,-0.0863,11.42,24.71,27.98,49.75,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,EXC,10:50,45.92,-0.0036,-0.0071,11.44,21.13,26.5,48.51,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,MDLZ,10:50,66.47,-0.008,0.0002,11.89,23.08,24.81,48.79,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,CSGP,10:50,30.77,-0.0915,-0.1098,18.79,22.05,29.52,43.1,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,AEP,10:50,126.82,0.1098,0.0726,13.35,22.27,21.67,55.36,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,AMZN,10:50,263.5101,0.4096,0.5368,20.08,17.6,14.4,56.62,50,False,False,none,no trend entry (score 50),,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,MSFT,10:50,536.405,0.5577,0.3887,16.5,26.33,21.16,57.9,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T16:57:58Z,dry_run,DASH,10:50,180.225,0.0728,0.2342,12.66,20.4,21.64,51.32,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,GEHC,10:55,83.16,0.0761,0.0318,11.73,25.16,18.5,58.46,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,PAYX,10:55,116.79,-0.2301,-0.2635,23.94,22.42,33.78,42.07,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,ADP,10:55,303.39,0.0276,-0.0636,10.61,26.99,26.91,51.48,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,EXC,10:55,45.92,-0.0046,-0.0066,11.43,20.51,25.72,48.51,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,MDLZ,10:55,66.38,-0.0164,-0.0031,11.39,21.96,24.24,45.72,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,CSGP,10:55,30.84,-0.0817,-0.1042,18.11,23.22,28.01,47.04,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,AEP,10:55,126.785,0.1102,0.0801,12.5,21.34,20.75,54.54,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,AMZN,10:55,263.29,0.3836,0.5061,19.53,17.92,13.98,54.39,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,MSFT,10:55,536.14,0.5445,0.4198,16.2,25.83,20.17,55.91,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:03:01Z,dry_run,DASH,10:55,180.23,0.0731,0.202,11.79,20.68,20.84,51.35,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,GEHC,11:00,83.06,0.077,0.0408,11.37,23.93,20.94,54.86,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,PAYX,11:00,116.69,-0.232,-0.2572,23.88,21.62,34.6,40.42,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,ADP,11:00,303.35,0.0364,-0.0436,9.87,26.48,26.4,51.16,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,EXC,11:00,45.89,-0.0077,-0.0068,11.77,19.66,27.29,46.38,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,MDLZ,11:00,66.39,-0.0219,-0.0068,11.09,21.19,24.48,46.12,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,CSGP,11:00,30.81,-0.0754,-0.0984,17.49,22.67,27.34,45.58,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,AEP,11:00,126.6398,0.0976,0.0836,11.95,20.29,22.37,51.18,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,AMZN,11:00,262.47,0.2935,0.4636,18.79,16.58,19.95,46.98,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,MSFT,11:00,534.84,0.4243,0.4207,15.19,23.91,24.95,47.32,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:08:37Z,dry_run,DASH,11:00,179.63,0.0246,0.1665,11.6,19.46,23.36,46.46,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,GEHC,11:05,83.03,0.0745,0.0475,10.77,23.1,21.81,53.79,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,PAYX,11:05,116.67,-0.2324,-0.2522,23.82,21.24,33.99,40.08,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,ADP,11:05,303.325,0.0408,-0.0267,9.33,27.08,25.82,50.95,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,EXC,11:05,45.86,-0.0125,-0.0079,12.34,18.9,28.18,44.29,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,MDLZ,11:05,66.3,-0.0332,-0.0121,11.32,20.01,26.68,43.0,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,CSGP,11:05,30.82,-0.0688,-0.0925,17.15,22.1,28.54,46.18,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,AEP,11:05,126.58,0.0819,0.0833,11.72,19.64,23.39,49.82,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,AMZN,11:05,262.22,0.1996,0.4108,18.51,15.71,21.21,44.97,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,MSFT,11:05,534.42,0.2917,0.3949,14.54,22.81,25.73,44.92,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:12:55Z,dry_run,DASH,11:05,179.55,-0.02,0.1292,11.9,18.62,25.6,45.84,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,GEHC,11:10,83.03,0.0716,0.0524,10.01,22.15,22.23,53.79,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,PAYX,11:10,116.58,-0.2372,-0.2492,24.06,20.52,35.84,38.52,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,ADP,11:10,303.26,0.0387,-0.0136,8.69,26.21,26.41,50.37,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,EXC,11:10,45.88,-0.0145,-0.0092,12.43,20.39,26.83,46.03,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,MDLZ,11:10,66.2901,-0.0424,-0.0182,11.62,19.32,26.45,42.66,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,CSGP,11:10,30.79,-0.0653,-0.0871,17.15,20.63,29.17,44.6,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,AEP,11:10,126.67,0.0758,0.0818,11.18,20.79,22.6,51.9,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,AMZN,11:10,262.2,0.1221,0.3531,18.4,15.0,21.14,44.8,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,MSFT,11:10,534.585,0.1977,0.3555,13.97,21.83,24.9,46.08,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:17:58Z,dry_run,DASH,11:10,179.695,-0.0432,0.0947,11.72,19.85,24.0,47.23,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,GEHC,11:15,82.955,0.0625,0.0544,9.31,21.53,21.43,50.91,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,PAYX,11:15,116.4375,-0.2497,-0.2493,24.54,19.62,37.03,36.11,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,ADP,11:15,303.23,0.0342,-0.0041,8.19,25.51,26.4,50.09,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,EXC,11:15,45.865,-0.0171,-0.0108,12.57,19.96,26.68,44.9,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,MDLZ,11:15,66.3,-0.0484,-0.0242,11.91,18.94,25.93,43.15,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,CSGP,11:15,30.66,-0.0721,-0.0841,17.8,18.83,32.23,38.45,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,AEP,11:15,126.64,0.0678,0.079,10.68,20.23,21.99,51.14,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,AMZN,11:15,262.32,0.0696,0.2964,18.32,14.61,20.69,46.08,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,MSFT,11:15,535.16,0.1677,0.3179,13.01,23.73,23.47,50.02,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T17:22:57Z,dry_run,DASH,11:15,179.925,-0.0426,0.0673,11.35,20.23,23.04,49.44,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,GEHC,11:20,82.955,0.0547,0.0545,8.95,20.41,22.23,50.91,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,PAYX,11:20,116.44,-0.2564,-0.2507,25.1,18.75,36.71,36.18,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,ADP,11:20,303.275,0.0338,0.0035,7.63,25.82,25.64,50.54,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,EXC,11:20,45.875,-0.0181,-0.0123,12.4,21.1,25.86,45.86,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,MDLZ,11:20,66.29,-0.0533,-0.03,11.98,19.48,25.27,42.75,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,CSGP,11:20,30.65,-0.0775,-0.0828,18.4,18.34,31.39,38.01,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,AEP,11:20,126.695,0.0652,0.0762,9.99,21.11,21.51,52.51,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,AMZN,11:20,262.16,0.0149,0.2401,18.64,13.63,21.69,44.59,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,MSFT,11:20,535.04,0.1327,0.2809,12.17,22.24,22.78,49.21,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T17:27:58Z,dry_run,DASH,11:20,179.5028,-0.0752,0.0388,11.28,19.13,23.56,45.65,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,GEHC,11:25,83.03,0.054,0.0544,8.42,20.68,21.35,53.78,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,PAYX,11:25,116.49,-0.2547,-0.2515,25.57,18.39,35.44,37.76,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,ADP,11:25,303.24,0.0304,0.0089,7.28,26.25,24.89,50.16,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,EXC,11:25,45.89,-0.0175,-0.0133,12.24,20.71,25.38,47.34,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,MDLZ,11:25,66.315,-0.0545,-0.0349,12.12,18.96,25.13,44.13,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,CSGP,11:25,30.66,-0.08,-0.0822,19.14,17.66,31.91,38.76,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,AEP,11:25,126.7098,0.0635,0.0737,9.28,20.95,20.93,52.89,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,AMZN,11:25,262.25,-0.0209,0.1879,18.89,13.17,20.66,45.66,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,MSFT,11:25,534.84,0.0878,0.2423,11.38,21.46,21.97,47.83,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T17:32:58Z,dry_run,DASH,11:25,179.6,-0.0922,0.0126,11.21,18.65,22.97,46.67,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,GEHC,11:30,82.925,0.0444,0.0524,8.3,19.62,22.45,49.42,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,PAYX,11:30,116.635,-0.239,-0.249,26.28,16.97,35.7,42.23,50,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,ADP,11:30,303.67,0.0616,0.0194,7.39,27.07,22.65,54.66,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,EXC,11:30,45.89,-0.0169,-0.014,11.84,21.36,24.4,47.34,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,MDLZ,11:30,66.31,-0.0553,-0.039,12.41,18.22,25.26,43.9,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,CSGP,11:30,30.59,-0.0866,-0.0831,20.27,16.46,34.15,35.54,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,AEP,11:30,126.7698,0.0663,0.0722,9.08,22.72,19.93,54.49,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,AMZN,11:30,261.9409,-0.0734,0.1356,19.65,12.27,22.55,42.63,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,MSFT,11:30,534.28,0.0069,0.1952,11.27,19.75,24.06,44.08,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:37:56Z,dry_run,DASH,11:30,179.115,-0.1431,-0.0186,11.88,17.52,26.59,42.42,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,GEHC,11:35,82.85,0.0304,0.048,8.97,18.15,25.89,46.52,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,PAYX,11:35,116.705,-0.2183,-0.2429,26.46,18.68,33.78,44.31,50,False,False,none,no trend entry (score 50),,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,ADP,11:35,303.8475,0.0996,0.0355,8.3,30.97,20.58,56.41,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,EXC,11:35,45.905,-0.015,-0.0142,11.69,20.01,24.32,48.96,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,MDLZ,11:35,66.34,-0.0529,-0.0418,12.05,20.58,23.83,45.71,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,CSGP,11:35,30.65,-0.086,-0.0837,21.57,15.03,33.87,40.13,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,AEP,11:35,126.725,0.0641,0.0706,8.59,21.58,20.66,53.04,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,AMZN,11:35,261.355,-0.1604,0.0764,21.5,10.74,28.73,37.56,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,MSFT,11:35,533.78,-0.0964,0.1369,12.38,17.21,29.81,40.99,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:42:56Z,dry_run,DASH,11:35,178.71,-0.2137,-0.0576,13.44,16.03,32.3,39.21,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,GEHC,11:40,82.89,0.0223,0.0428,9.58,17.22,24.57,48.26,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,PAYX,11:40,116.93,-0.1817,-0.2306,25.52,23.98,31.27,50.48,50,False,False,none,no trend entry (score 50),,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,ADP,11:40,304.63,0.1906,0.0665,9.44,30.9,18.84,63.16,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,EXC,11:40,45.915,-0.0125,-0.0139,11.46,19.81,23.46,50.07,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,MDLZ,11:40,66.43,-0.0432,-0.0421,11.25,22.58,22.21,50.82,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,CSGP,11:40,30.685,-0.0818,-0.0833,21.92,18.76,32.24,42.69,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,AEP,11:40,126.7409,0.063,0.0691,8.38,22.41,20.0,53.52,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,AMZN,11:40,261.73,-0.1969,0.0218,23.22,10.2,27.29,42.29,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,MSFT,11:40,535.04,-0.0757,0.0944,12.19,21.87,26.54,50.42,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:47:56Z,dry_run,DASH,11:40,178.88,-0.253,-0.0967,14.88,15.45,31.12,41.22,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,GEHC,11:45,82.925,0.0185,0.038,10.15,16.5,23.54,49.81,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,PAYX,11:45,116.83,-0.1589,-0.2163,24.64,22.97,29.96,47.94,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,ADP,11:45,304.65,0.2613,0.1055,10.57,30.48,18.2,63.31,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,EXC,11:45,45.915,-0.0104,-0.0132,10.78,21.47,22.37,50.07,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,MDLZ,11:45,66.45,-0.0335,-0.0403,10.78,23.21,21.12,51.91,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,CSGP,11:45,30.675,-0.0784,-0.0823,22.35,17.97,31.94,42.14,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,AEP,11:45,126.65,0.0541,0.0661,8.0,21.64,20.35,50.39,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,AMZN,11:45,261.52,-0.2399,-0.0306,24.48,10.73,25.51,40.44,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,MSFT,11:45,532.875,-0.2313,0.0292,12.64,19.42,28.26,38.92,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T17:52:56Z,dry_run,DASH,11:45,178.695,-0.2957,-0.1365,16.32,14.77,30.66,39.68,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,GEHC,11:50,82.92,0.0149,0.0333,10.42,16.78,22.2,49.58,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,PAYX,11:50,116.775,-0.1436,-0.2018,24.14,21.64,30.97,46.55,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,ADP,11:50,304.565,0.307,0.1458,11.79,30.16,17.07,62.11,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,EXC,11:50,45.93,-0.0075,-0.012,10.33,20.45,22.36,51.88,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,MDLZ,11:50,66.41,-0.0287,-0.038,10.35,21.78,19.82,49.55,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,CSGP,11:50,30.7,-0.0728,-0.0804,22.62,17.98,30.65,44.1,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,AEP,11:50,126.74,0.0537,0.0636,7.55,20.45,21.13,53.3,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,AMZN,11:50,261.25,-0.2925,-0.083,26.09,9.94,27.58,38.14,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,MSFT,11:50,533.01,-0.3399,-0.0446,13.22,18.1,27.55,39.84,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T17:57:56Z,dry_run,DASH,11:50,178.76,-0.3206,-0.1733,17.71,14.23,30.14,40.52,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,GEHC,11:55,82.935,0.0131,0.0293,10.54,16.71,21.3,50.31,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,PAYX,11:55,116.645,-0.1404,-0.1895,23.91,20.04,30.64,43.35,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,ADP,11:55,303.92,0.2878,0.1742,12.15,27.65,19.7,53.74,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,EXC,11:55,45.87,-0.0099,-0.0116,10.34,18.93,23.35,44.87,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,MDLZ,11:55,66.37,-0.0279,-0.036,9.65,20.73,20.97,47.25,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,CSGP,11:55,30.67,-0.07,-0.0783,22.38,19.43,28.73,42.25,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,AEP,11:55,126.71,0.0504,0.061,7.03,19.84,19.94,52.2,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,AMZN,11:55,261.49,-0.3112,-0.1286,27.37,10.21,26.24,41.34,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,MSFT,11:55,533.57,-0.3764,-0.1109,13.75,17.35,26.41,43.64,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:02:57Z,dry_run,DASH,11:55,179.46,-0.2806,-0.1948,17.64,19.98,27.98,48.79,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,GEHC,12:00,82.87,0.0063,0.0247,10.87,16.1,21.88,47.12,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,PAYX,12:00,116.635,-0.1371,-0.179,24.27,18.89,34.28,43.11,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,ADP,12:00,303.74,0.2551,0.1904,11.71,26.21,23.23,51.65,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,EXC,12:00,45.88,-0.0109,-0.0115,11.04,17.81,26.8,46.17,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,MDLZ,12:00,66.53,-0.0141,-0.0316,10.09,25.89,18.83,56.06,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,CSGP,12:00,30.655,-0.0682,-0.0763,22.44,18.69,29.93,41.32,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,AEP,12:00,126.8798,0.0608,0.0609,7.19,22.32,18.53,57.53,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,AMZN,12:00,261.19,-0.3462,-0.1721,28.55,9.79,25.17,38.65,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,MSFT,12:00,533.6901,-0.3911,-0.167,14.4,16.44,26.2,44.45,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:08:01Z,dry_run,DASH,12:00,179.115,-0.2736,-0.2105,17.57,18.93,26.51,45.44,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,GEHC,12:05,82.9725,0.0091,0.0216,10.7,17.65,20.91,52.26,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,PAYX,12:05,116.5762,-0.1376,-0.1707,24.35,19.39,32.61,41.62,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,ADP,12:05,303.72,0.225,0.1973,11.31,25.0,22.16,51.41,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,EXC,12:05,45.855,-0.0135,-0.0119,11.58,17.78,25.9,43.41,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,MDLZ,12:05,66.52,-0.004,-0.0261,10.74,26.68,18.1,55.44,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,CSGP,12:05,30.66,-0.0656,-0.0742,22.48,18.24,29.21,41.78,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,AEP,12:05,126.9838,0.0765,0.064,7.97,25.45,17.66,60.45,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,AMZN,12:05,261.64,-0.3338,-0.2045,29.08,11.18,23.69,44.49,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,MSFT,12:05,533.45,-0.4173,-0.217,14.57,17.77,24.95,43.11,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:12:57Z,dry_run,DASH,12:05,179.28,-0.2518,-0.2188,17.5,18.27,25.56,47.3,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,GEHC,12:10,82.96,0.0103,0.0193,10.12,19.24,20.25,51.6,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,PAYX,12:10,116.66,-0.1297,-0.1625,24.43,18.51,31.12,44.56,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,ADP,12:10,303.83,0.2077,0.1994,11.08,25.22,21.43,52.71,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,EXC,12:10,45.88,-0.0134,-0.0122,12.16,17.06,25.43,46.84,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,MDLZ,12:10,66.54,0.0056,-0.0197,11.34,26.01,17.64,56.48,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,CSGP,12:10,30.71,-0.0588,-0.0711,21.41,23.33,27.1,46.32,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,AEP,12:10,126.87,0.0789,0.067,7.89,23.32,20.29,55.93,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,AMZN,12:10,262.02,-0.29,-0.2216,28.53,14.44,22.35,48.92,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,MSFT,12:10,533.79,-0.406,-0.2548,14.8,17.02,24.37,45.6,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:17:56Z,dry_run,DASH,12:10,179.355,-0.2259,-0.2202,17.3,18.62,25.04,48.17,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,GEHC,12:15,82.975,0.0122,0.0179,10.27,18.01,23.05,52.38,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,PAYX,12:15,116.715,-0.1177,-0.1536,24.08,20.14,29.92,46.47,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,ADP,12:15,303.81,0.1901,0.1975,10.72,24.29,21.55,52.43,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,EXC,12:15,45.875,-0.0136,-0.0124,12.23,18.62,24.23,46.23,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,MDLZ,12:15,66.54,0.0131,-0.0132,11.9,25.32,17.17,56.48,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,CSGP,12:15,30.665,-0.0564,-0.0682,20.29,22.45,25.15,43.06,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,AEP,12:15,126.8995,0.0822,0.0701,7.82,22.09,19.22,56.83,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,AMZN,12:15,261.77,-0.2723,-0.2317,28.26,13.61,22.53,46.3,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,MSFT,12:15,532.9489,-0.4596,-0.2958,15.49,15.87,26.17,40.84,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:22:55Z,dry_run,DASH,12:15,179.07,-0.2257,-0.2213,17.56,17.91,27.34,45.13,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,GEHC,12:20,82.97,0.0132,0.017,10.41,17.71,22.66,52.08,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,PAYX,12:20,116.66,-0.1114,-0.1451,23.57,20.42,28.78,44.81,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,ADP,12:20,303.97,0.1869,0.1954,10.41,23.76,20.91,54.47,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,EXC,12:20,45.9,-0.0116,-0.0123,12.29,18.04,23.48,49.72,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,MDLZ,12:20,66.505,0.016,-0.0073,12.08,24.53,18.37,53.92,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,CSGP,12:20,30.7,-0.0511,-0.0648,19.24,21.61,24.21,46.23,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,AEP,12:20,127.03,0.0943,0.0749,8.49,25.89,18.29,60.66,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,AMZN,12:20,261.9599,-0.2401,-0.2334,27.38,15.11,20.85,48.55,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,MSFT,12:20,532.665,-0.519,-0.3404,16.28,15.32,26.33,39.35,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:27:57Z,dry_run,DASH,12:20,179.005,-0.2282,-0.2227,17.93,17.43,27.67,44.44,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,GEHC,12:25,83.105,0.0246,0.0185,9.96,22.74,20.95,58.92,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,PAYX,12:25,116.61,-0.1091,-0.1379,23.32,19.47,29.23,43.29,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,ADP,12:25,303.81,0.1696,0.1902,10.0,22.89,20.8,52.07,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,EXC,12:25,45.89,-0.0107,-0.0119,11.64,20.53,21.88,48.37,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,MDLZ,12:25,66.52,0.0193,-0.002,12.77,27.31,17.52,54.86,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,CSGP,12:25,30.685,-0.0476,-0.0613,17.88,23.06,22.97,45.07,60,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,AEP,12:25,127.0543,0.1046,0.0808,9.38,27.01,17.7,61.35,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,AMZN,12:25,262.25,-0.1891,-0.2245,26.07,16.08,19.28,51.87,50,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,MSFT,12:25,533.045,-0.5293,-0.3782,16.33,17.44,24.56,42.38,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:32:56Z,dry_run,DASH,12:25,179.315,-0.2029,-0.2187,17.51,20.17,25.7,48.48,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,GEHC,12:30,83.2,0.0408,0.0229,10.41,26.69,19.26,62.93,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,PAYX,12:30,116.555,-0.1105,-0.1324,23.37,18.51,30.16,41.63,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,ADP,12:30,303.56,0.1341,0.179,9.78,21.3,24.46,48.47,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,EXC,12:30,45.87,-0.0114,-0.0118,11.25,19.37,21.9,45.69,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,MDLZ,12:30,66.44,0.0152,0.0014,12.32,25.01,22.0,49.09,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,CSGP,12:30,30.705,-0.0427,-0.0576,16.66,21.96,22.31,46.98,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,AEP,12:30,126.985,0.106,0.0859,10.35,26.69,16.71,58.22,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,AMZN,12:30,263.15,-0.0752,-0.1947,25.06,21.98,17.28,60.41,80,True,False,none,trend up but close not above opening-range high,,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,MSFT,12:30,532.92,-0.5413,-0.4108,16.29,16.83,23.16,41.64,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:37:55Z,dry_run,DASH,12:30,179.21,-0.189,-0.2128,17.18,19.03,24.66,47.23,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,GEHC,12:35,83.185,0.0519,0.0287,11.07,26.63,17.85,61.91,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,PAYX,12:35,116.6,-0.1067,-0.1273,23.6,17.51,30.21,43.54,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,ADP,12:35,303.565,0.1051,0.1642,9.58,20.25,23.25,48.54,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,EXC,12:35,45.885,-0.0107,-0.0116,10.88,18.73,21.18,48.02,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,MDLZ,12:35,66.42,0.0103,0.0032,11.78,24.02,21.85,47.73,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,CSGP,12:35,30.6,-0.0467,-0.0554,16.55,19.9,27.02,39.28,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,AEP,12:35,127.03,0.1094,0.0906,10.92,25.6,17.67,59.66,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,AMZN,12:35,262.89,-0.0058,-0.1569,24.13,20.77,16.33,57.25,70,True,False,none,trend up but close not above opening-range high,,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,MSFT,12:35,532.9504,-0.5421,-0.4371,16.26,15.89,21.87,41.91,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:42:56Z,dry_run,DASH,12:35,178.68,-0.2183,-0.2139,17.26,17.33,25.16,41.41,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,GEHC,12:40,83.12,0.0547,0.0339,11.36,24.5,18.07,57.52,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,PAYX,12:40,116.585,-0.1037,-0.1226,23.21,19.69,28.44,43.04,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,ADP,12:40,303.63,0.0864,0.1487,9.21,20.07,21.95,49.59,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,EXC,12:40,45.8975,-0.009,-0.0111,10.28,19.33,20.32,49.94,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,MDLZ,12:40,66.43,0.0071,0.004,11.33,23.49,21.03,48.5,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,CSGP,12:40,30.67,-0.0438,-0.0531,16.15,19.75,24.55,45.67,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,AEP,12:40,127.1,0.1165,0.0958,11.89,28.02,17.0,61.86,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,AMZN,12:40,262.85,0.0455,-0.1164,23.26,19.89,15.63,56.76,80,True,False,none,trend up but close not above opening-range high,,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,MSFT,12:40,533.175,-0.5187,-0.4534,16.23,15.51,21.35,43.94,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T18:47:56Z,dry_run,DASH,12:40,178.94,-0.2181,-0.2147,17.42,16.37,24.26,44.99,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,GEHC,12:45,83.1,0.0548,0.0381,11.63,23.55,17.36,56.2,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,PAYX,12:45,116.56,-0.1022,-0.1185,23.09,18.67,28.89,42.15,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,ADP,12:45,303.53,0.0628,0.1315,8.88,19.29,21.1,47.97,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,EXC,12:45,45.905,-0.007,-0.0103,10.04,22.28,19.4,51.11,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,MDLZ,12:45,66.45,0.0062,0.0044,11.27,24.72,20.05,50.07,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,CSGP,12:45,30.65,-0.0426,-0.051,15.77,19.06,23.7,44.24,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,AEP,12:45,127.15,0.1246,0.1015,13.05,29.5,16.54,63.39,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,AMZN,12:45,262.58,0.0636,-0.0804,22.15,18.95,16.25,53.42,80,True,False,none,trend up but close not above opening-range high,,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,MSFT,12:45,533.76,-0.4477,-0.4523,15.54,17.94,20.49,48.94,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T18:52:55Z,dry_run,DASH,12:45,179.13,-0.2002,-0.2118,17.37,16.69,23.38,47.51,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,GEHC,12:50,83.12,0.0558,0.0416,11.88,22.84,16.84,57.26,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,PAYX,12:50,116.56,-0.0998,-0.1147,23.05,18.07,28.56,42.15,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,ADP,12:50,303.5275,0.0434,0.1139,8.88,18.67,22.33,47.93,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,EXC,12:50,45.885,-0.0069,-0.0096,9.34,21.3,21.41,47.9,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,MDLZ,12:50,66.4301,0.0037,0.0043,11.06,23.92,20.21,48.48,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,CSGP,12:50,30.73,-0.0348,-0.0477,14.78,20.85,21.68,50.88,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,AEP,12:50,127.065,0.1238,0.1071,14.94,28.7,18.86,59.17,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,AMZN,12:50,262.62,0.0802,-0.0483,20.59,18.22,18.11,53.85,80,True,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,MSFT,12:50,533.95,-0.3719,-0.4362,14.46,19.62,19.48,50.48,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T18:58:00Z,dry_run,DASH,12:50,179.0936,-0.1869,-0.2068,16.9,17.98,22.35,47.07,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,GEHC,12:55,82.925,0.0404,0.0414,12.15,19.69,26.99,45.7,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,PAYX,12:55,116.54,-0.0984,-0.1115,23.06,17.39,27.91,41.37,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,ADP,12:55,303.36,0.0144,0.094,9.04,17.77,22.24,45.07,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,EXC,12:55,45.885,-0.0068,-0.009,8.94,20.66,22.27,47.9,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,MDLZ,12:55,66.425,0.0014,0.0037,10.36,22.37,22.95,48.06,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,CSGP,12:55,30.72,-0.029,-0.044,13.87,20.29,21.1,50.08,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,AEP,12:55,127.15,0.1268,0.11,13.67,25.77,18.72,61.86,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,AMZN,12:55,262.61,0.0915,-0.0203,19.36,18.66,17.44,53.72,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,MSFT,12:55,534.01,-0.3034,-0.4096,13.81,20.57,18.46,50.98,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T19:02:55Z,dry_run,DASH,12:55,179.465,-0.1446,-0.1944,16.06,22.64,20.41,52.01,60,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,GEHC,13:05,82.9223,0.0169,0.0342,12.69,17.76,24.76,45.66,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,PAYX,13:05,116.42,-0.1116,-0.1108,24.75,14.87,32.27,37.46,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,ADP,13:05,303.27,-0.0428,0.0483,11.35,15.45,26.18,43.93,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,EXC,13:05,45.81,-0.0157,-0.0107,10.7,17.59,29.58,37.46,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,MDLZ,13:05,66.38,-0.0083,0.0001,9.75,19.54,22.39,44.41,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,CSGP,13:05,30.805,-0.0075,-0.0323,14.54,26.33,18.0,56.13,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,AEP,13:05,126.96,0.1021,0.1091,12.95,22.93,20.75,53.04,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,AMZN,13:05,262.51,0.0822,0.0164,17.48,16.96,19.03,52.28,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,MSFT,13:05,533.99,-0.1936,-0.3389,12.38,18.97,19.57,50.68,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T19:13:25Z,dry_run,DASH,13:05,179.21,-0.1242,-0.1715,14.27,20.04,22.03,48.83,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,GEHC,13:10,82.895,0.0065,0.0287,13.04,16.78,23.97,44.14,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,PAYX,13:10,116.4106,-0.1144,-0.1115,25.64,14.0,30.59,37.11,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,ADP,13:10,303.08,-0.075,0.0236,12.67,14.28,26.47,40.75,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,EXC,13:10,45.8,-0.0201,-0.0126,11.93,16.66,29.53,36.26,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,MDLZ,13:10,66.35,-0.0139,-0.0027,9.67,18.33,21.83,41.94,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,CSGP,13:10,30.82,0.0009,-0.0257,14.97,26.52,17.5,57.2,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,AEP,13:10,126.98,0.0931,0.1059,13.22,26.97,19.25,53.84,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,AMZN,13:10,262.42,0.075,0.0281,16.26,18.12,18.28,50.98,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,MSFT,13:10,533.78,-0.1738,-0.3059,11.53,18.87,18.72,48.61,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T19:18:13Z,dry_run,DASH,13:10,179.11,-0.1192,-0.161,13.91,18.59,22.4,47.51,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,GEHC,13:15,82.82,-0.0076,0.0214,13.52,15.76,23.53,40.16,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,PAYX,13:15,116.515,-0.1069,-0.1106,25.34,18.42,28.41,43.42,50,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,ADP,13:15,303.58,-0.0594,0.007,12.84,17.98,24.31,50.84,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,EXC,13:15,45.765,-0.0261,-0.0153,13.4,15.65,30.78,32.36,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,MDLZ,13:15,66.37,-0.0165,-0.0055,9.61,17.33,20.63,44.17,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,CSGP,13:15,30.82,0.0075,-0.0191,15.49,26.34,16.75,57.2,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,AEP,13:15,126.94,0.0825,0.102,14.58,26.6,19.83,51.98,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,AMZN,13:15,261.9702,0.0327,0.029,16.06,16.63,21.8,44.97,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,MSFT,13:15,533.01,-0.2176,-0.2882,11.73,17.24,23.03,41.86,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:23:21Z,dry_run,DASH,13:15,178.41,-0.1698,-0.1628,14.47,16.56,25.76,39.47,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,GEHC,13:20,82.8939,-0.0127,0.0146,14.09,15.03,23.22,45.38,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,PAYX,13:20,116.68,-0.0867,-0.1058,24.02,23.03,26.44,51.67,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,ADP,13:20,303.825,-0.027,0.0002,12.29,20.69,22.94,54.9,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,EXC,13:20,45.795,-0.0281,-0.0178,15.02,14.35,30.49,38.47,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,MDLZ,13:20,66.4,-0.016,-0.0076,9.54,16.43,19.57,47.42,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,CSGP,13:20,30.85,0.0149,-0.0123,16.22,27.13,16.01,59.5,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,AEP,13:20,127.1,0.0854,0.0987,15.26,29.85,18.3,58.37,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,AMZN,13:20,261.805,-0.0141,0.0204,16.43,15.81,24.31,42.96,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,MSFT,13:20,532.905,-0.2579,-0.2822,12.12,16.47,23.29,41.03,30,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:29:46Z,dry_run,DASH,13:20,178.79,-0.1772,-0.1657,15.24,15.18,25.41,44.92,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,GEHC,13:25,82.915,-0.0149,0.0087,14.06,16.77,22.11,46.81,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,PAYX,13:25,116.595,-0.0766,-0.1,22.92,21.29,25.29,47.8,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,ADP,13:25,303.76,-0.0065,-0.0011,11.65,20.62,22.07,53.63,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,EXC,13:25,45.8,-0.0289,-0.02,16.34,14.68,29.53,39.45,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,MDLZ,13:25,66.365,-0.0182,-0.0097,9.48,15.7,18.7,44.19,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,CSGP,13:25,30.84,0.0198,-0.0058,17.03,26.64,15.13,58.37,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,AEP,13:25,127.025,0.0807,0.0951,15.94,28.87,17.4,54.7,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,AMZN,13:25,261.84,-0.0477,0.0068,16.63,15.8,23.31,43.53,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,MSFT,13:25,532.748,-0.299,-0.2855,12.39,16.24,22.38,39.75,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:34:21Z,dry_run,DASH,13:25,178.805,-0.1797,-0.1685,15.46,16.81,24.36,45.13,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,GEHC,13:30,82.7601,-0.0288,0.0012,14.87,15.28,25.64,38.79,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,PAYX,13:30,116.555,-0.0711,-0.0942,22.97,18.59,30.14,46.06,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,ADP,13:30,303.93,0.0232,0.0037,11.1,21.59,19.99,56.46,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,EXC,13:30,45.745,-0.0336,-0.0227,18.34,13.03,33.72,33.18,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,MDLZ,13:30,66.38,-0.0185,-0.0115,9.93,14.72,20.21,45.89,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,CSGP,13:30,30.81,0.021,-0.0005,17.78,25.41,14.44,55.02,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,AEP,13:30,127.01,0.0744,0.0903,14.68,26.92,20.0,53.92,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,AMZN,13:30,261.8017,-0.0766,-0.0099,17.19,14.94,24.64,43.02,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,MSFT,13:30,533.01,-0.307,-0.2898,13.0,15.33,23.44,42.94,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:39:21Z,dry_run,DASH,13:30,178.235,-0.2252,-0.1798,16.65,15.2,29.6,39.04,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,GEHC,13:35,82.89,-0.029,-0.0048,15.61,14.24,23.89,46.99,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,PAYX,13:35,116.62,-0.0607,-0.0875,23.03,18.01,29.21,49.3,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,ADP,13:35,304.295,0.0753,0.018,11.08,23.19,18.62,61.83,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,EXC,13:35,45.765,-0.0353,-0.0253,20.25,12.33,32.67,37.1,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,MDLZ,13:35,66.35,-0.021,-0.0134,10.34,14.04,19.28,43.06,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,CSGP,13:35,30.8,0.0209,0.0038,17.37,23.35,18.34,53.9,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,AEP,13:35,126.92,0.0619,0.0846,14.5,25.67,20.11,49.65,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,AMZN,13:35,261.925,-0.0885,-0.0256,17.71,14.59,24.07,45.25,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,MSFT,13:35,533.135,-0.2997,-0.2918,13.36,15.78,22.73,44.46,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:44:21Z,dry_run,DASH,13:35,178.1425,-0.2656,-0.197,17.83,14.35,28.6,38.14,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,GEHC,13:40,82.81,-0.0352,-0.0109,16.42,13.37,23.22,43.16,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,PAYX,13:40,116.49,-0.0623,-0.0825,23.41,16.83,30.17,43.65,40,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,ADP,13:40,304.015,0.0929,0.033,11.42,23.67,17.22,56.11,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,EXC,13:40,45.76,-0.0367,-0.0275,20.86,16.85,30.42,36.52,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,MDLZ,13:40,66.24,-0.0314,-0.017,12.0,12.44,24.98,34.61,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,CSGP,13:40,30.79,0.0198,0.007,16.99,22.49,17.66,52.75,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,AEP,13:40,126.85,0.0463,0.0775,14.63,24.18,23.79,46.57,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,AMZN,13:40,262.075,-0.0849,-0.0375,17.37,17.58,22.79,47.92,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,MSFT,13:40,532.94,-0.3061,-0.2947,13.46,16.12,21.72,42.56,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:49:21Z,dry_run,DASH,13:40,177.615,-0.3363,-0.2248,19.59,13.07,32.31,33.41,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,GEHC,13:45,82.81,-0.0396,-0.0167,17.37,12.85,23.71,43.16,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,PAYX,13:45,116.55,-0.058,-0.0776,24.32,15.51,33.15,46.69,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,ADP,13:45,303.8541,0.0929,0.045,11.03,22.28,19.78,53.07,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,EXC,13:45,45.755,-0.0377,-0.0296,21.59,15.93,30.32,35.92,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,MDLZ,13:45,66.26,-0.0376,-0.0211,13.65,11.99,24.98,37.03,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,CSGP,13:45,30.775,0.0175,0.0091,15.92,21.51,20.69,51.0,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,AEP,13:45,126.795,0.0283,0.0671,12.82,22.69,24.8,44.23,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,AMZN,13:45,261.8,-0.103,-0.0506,17.16,16.52,22.11,43.71,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,MSFT,13:45,532.17,-0.3691,-0.3096,14.45,14.94,26.18,36.02,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:54:20Z,dry_run,DASH,13:45,177.35,-0.409,-0.2617,21.7,12.08,35.52,31.31,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,GEHC,13:50,82.88,-0.0371,-0.0207,16.28,21.62,20.76,47.5,30,False,False,none,no trend entry (score 30),,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,PAYX,13:50,116.5,-0.058,-0.0736,25.0,15.44,31.22,44.53,50,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,ADP,13:50,303.77,0.085,0.053,10.58,21.45,19.53,51.5,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,EXC,13:50,45.745,-0.0389,-0.0314,22.36,14.93,29.19,34.69,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,MDLZ,13:50,66.19,-0.0477,-0.0264,15.63,11.15,26.87,32.5,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,CSGP,13:50,30.79,0.0167,0.0106,14.93,20.22,21.09,52.69,40,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,AEP,13:50,126.82,0.0162,0.057,12.23,21.82,23.85,45.56,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,AMZN,13:50,261.43,-0.1456,-0.0696,17.71,15.42,25.61,38.78,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,MSFT,13:50,532.0825,-0.4212,-0.3319,15.48,14.29,25.86,35.36,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T19:59:20Z,dry_run,DASH,13:50,177.0,-0.4892,-0.3072,23.91,11.3,36.32,28.74,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,GEHC,13:55,82.855,-0.0367,-0.0239,15.7,19.02,22.44,46.15,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,PAYX,13:55,116.38,-0.0669,-0.0723,25.89,14.59,32.05,39.79,50,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,ADP,13:55,303.38,0.0468,0.0518,10.59,19.77,24.56,44.87,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,EXC,13:55,45.72,-0.0413,-0.0334,23.57,13.98,32.11,31.76,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,MDLZ,13:55,66.18,-0.0558,-0.0323,18.03,10.24,30.1,31.9,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,CSGP,13:55,30.7,0.0087,0.0102,14.65,17.71,22.09,43.06,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,AEP,13:55,126.8388,0.0081,0.0472,11.8,20.9,23.69,46.6,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,AMZN,13:55,261.55,-0.1677,-0.0892,18.59,14.47,26.89,41.1,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,MSFT,13:55,532.48,-0.4256,-0.3506,16.68,13.35,26.08,40.71,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:04:23Z,dry_run,DASH,13:55,177.63,-0.4962,-0.345,24.72,14.94,31.25,38.52,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,GEHC,14:00,82.835,-0.0375,-0.0267,15.17,18.03,21.27,45.04,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,PAYX,14:00,116.25,-0.0835,-0.0745,27.5,13.16,37.92,35.39,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,ADP,14:00,303.63,0.0363,0.0487,10.61,18.61,23.12,49.37,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,EXC,14:00,45.71,-0.0436,-0.0355,25.54,12.2,37.74,30.65,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,MDLZ,14:00,66.225,-0.0579,-0.0374,19.32,12.99,27.68,37.5,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,CSGP,14:00,30.815,0.0115,0.0105,14.56,15.54,20.37,54.5,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,AEP,14:00,127.005,0.0149,0.0407,11.83,27.41,21.41,54.77,40,False,False,none,no trend entry (score 40),,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,AMZN,14:00,261.605,-0.1787,-0.1071,19.41,13.79,25.63,42.18,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,MSFT,14:00,531.91,-0.4696,-0.3744,17.69,12.93,24.44,36.1,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:09:24Z,dry_run,DASH,14:00,178.096,-0.4589,-0.3678,24.41,18.97,28.66,44.58,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,GEHC,14:10,82.69,-0.0479,-0.0324,14.44,17.17,24.03,37.93,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,PAYX,14:10,116.36,-0.0889,-0.0795,29.92,14.2,34.66,41.34,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,ADP,14:10,303.675,0.0251,0.0408,9.87,19.28,21.13,50.2,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,EXC,14:10,45.61,-0.0555,-0.0414,29.93,9.65,42.88,21.95,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,MDLZ,14:10,66.14,-0.0692,-0.0479,22.19,11.49,29.52,32.0,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,CSGP,14:10,30.89,0.0229,0.0139,13.64,22.5,17.74,60.36,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,AEP,14:10,126.79,0.0098,0.0322,12.63,26.01,29.49,44.8,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,AMZN,14:10,261.69,-0.1514,-0.1222,17.16,19.41,20.66,44.86,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,MSFT,14:10,532.1702,-0.4538,-0.4016,17.98,13.76,20.56,40.75,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:19:09Z,dry_run,DASH,14:10,178.58,-0.2795,-0.3437,22.11,25.25,21.5,49.63,70,True,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,GEHC,14:15,82.56,-0.0668,-0.0393,15.72,15.67,30.68,32.83,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,PAYX,14:15,116.4899,-0.0786,-0.0793,29.97,16.98,31.97,47.87,50,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,ADP,14:15,303.765,0.029,0.0384,9.77,18.09,21.48,51.93,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,EXC,14:15,45.635,-0.059,-0.0449,32.35,8.86,40.07,27.62,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,MDLZ,14:15,66.16,-0.0715,-0.0526,24.25,9.8,30.22,34.55,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,CSGP,14:15,30.96,0.0336,0.0178,14.24,24.79,15.81,65.02,70,False,False,none,"entry fired but QQQ 658.39 is below its VWAP 659.04, buy paused",,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,AEP,14:15,126.6,-0.0169,0.022,12.92,22.46,37.53,38.44,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,AMZN,14:15,261.35,-0.1808,-0.1339,16.85,18.26,23.61,40.55,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,MSFT,14:15,531.88,-0.4785,-0.417,18.55,13.01,22.17,38.5,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:24:01Z,dry_run,DASH,14:15,178.835,-0.218,-0.3186,21.1,23.48,19.99,51.86,70,True,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,GEHC,14:20,82.54,-0.0825,-0.0479,16.91,14.75,28.86,32.12,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,PAYX,14:20,116.695,-0.0531,-0.0739,28.17,24.55,27.85,56.18,50,False,False,none,no trend entry (score 50),,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,ADP,14:20,303.79,0.0337,0.0375,9.42,18.15,20.0,52.43,10,False,False,none,no trend entry (score 10),,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,EXC,14:20,45.675,-0.0579,-0.0475,32.82,15.19,34.52,35.68,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,MDLZ,14:20,66.16,-0.0724,-0.0565,28.64,8.23,27.4,34.61,20,False,False,none,no trend entry (score 20),,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,CSGP,14:20,31.0,0.0449,0.0232,15.68,25.82,14.17,67.37,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,AEP,14:20,126.86,-0.0163,0.0147,13.21,25.94,31.38,49.09,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,AMZN,14:20,261.48,-0.1915,-0.1454,16.73,17.16,23.31,42.81,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,MSFT,14:20,531.92,-0.4892,-0.4315,19.12,12.44,21.37,39.0,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:29:07Z,dry_run,DASH,14:20,178.94,-0.1586,-0.2863,21.13,22.41,19.5,52.78,70,True,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,GEHC,14:30,82.57,-0.1,-0.0658,19.79,13.35,28.79,34.99,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,PAYX,14:30,117.09,0.0264,-0.045,26.34,33.89,22.31,67.38,90,True,False,none,"entry fired but QQQ 658.83 is below its VWAP 659.04, buy paused",,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,ADP,14:30,303.65,0.0201,0.0323,9.3,15.71,20.46,49.34,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,EXC,14:30,45.64,-0.0571,-0.0508,34.31,13.31,37.91,32.39,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,MDLZ,14:30,65.99,-0.0918,-0.0675,31.07,7.38,35.87,25.05,20,False,False,none,no trend entry (score 20),,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,CSGP,14:30,30.91,0.0466,0.0316,15.62,21.28,18.63,57.88,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,AEP,14:30,126.72,-0.0278,0.001,13.29,23.09,33.11,44.35,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,AMZN,14:30,260.7109,-0.2985,-0.1921,18.27,14.85,27.23,34.34,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,MSFT,14:30,532.75,-0.4107,-0.4346,19.39,16.1,20.12,48.82,30,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:35:46Z,dry_run,DASH,14:30,179.725,-0.0007,-0.1995,19.6,26.32,17.01,59.47,60,False,False,none,no trend entry (score 60),,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,GEHC,14:35,82.5825,-0.1019,-0.0731,20.58,14.29,27.08,36.01,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,PAYX,14:35,117.25,0.0738,-0.0213,26.41,35.56,20.26,70.75,90,True,False,none,"entry fired but QQQ 658.27 is below its VWAP 659.03, buy paused",,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,ADP,14:35,303.63,0.0131,0.0284,9.57,15.04,19.58,48.87,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,EXC,14:35,45.705,-0.052,-0.0511,34.5,15.14,32.92,43.6,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,MDLZ,14:35,65.9781,-0.1,-0.074,33.64,6.91,35.18,24.52,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,CSGP,14:35,30.91,0.0463,0.0345,15.2,21.29,17.48,57.88,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,AEP,14:35,126.7425,-0.0338,-0.0059,13.91,21.7,33.85,45.27,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,AMZN,14:35,260.195,-0.3778,-0.2292,19.99,13.47,33.17,29.83,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,MSFT,14:35,531.74,-0.4348,-0.4346,19.4,14.53,21.61,40.2,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:44:04Z,dry_run,DASH,14:35,179.37,0.0486,-0.1499,19.87,25.57,15.88,55.59,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,GEHC,14:40,82.63,-0.0985,-0.0782,21.47,13.14,26.11,39.89,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,PAYX,14:40,117.555,0.1344,0.0099,27.42,42.17,17.85,75.88,90,True,False,none,"entry fired but QQQ 657.84 is below its VWAP 659.01, buy paused",,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,ADP,14:40,303.995,0.0365,0.0301,9.25,19.84,17.93,56.99,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,EXC,14:40,45.825,-0.0379,-0.0484,32.15,27.31,28.2,57.59,50,False,False,none,no trend entry (score 50),,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,MDLZ,14:40,66.12,-0.094,-0.078,33.46,16.09,30.59,40.71,20,False,False,none,no trend entry (score 20),,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,CSGP,14:40,30.8456,0.0403,0.0357,14.28,19.96,19.07,51.43,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,AEP,14:40,126.875,-0.0277,-0.0105,13.12,27.1,31.34,50.48,0,False,False,none,no trend entry (score 0),,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,AMZN,14:40,260.0,-0.4512,-0.2736,21.84,12.84,34.6,28.31,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,MSFT,14:40,531.865,-0.4387,-0.4354,19.51,13.74,21.04,41.57,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:49:07Z,dry_run,DASH,14:40,178.865,0.0463,-0.1107,18.88,23.23,20.63,50.53,70,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,GEHC,14:50,82.44,-0.1003,-0.0841,21.54,15.9,29.57,33.98,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,PAYX,14:50,117.05,0.1669,0.0671,27.07,33.97,28.91,57.01,90,True,False,none,entry fired but no buys after 14:55 CT,,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,ADP,14:50,303.425,0.0016,0.0239,9.19,17.89,19.88,44.68,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,EXC,14:50,45.67,-0.0344,-0.0431,29.92,19.59,35.83,42.41,50,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,MDLZ,14:50,66.015,-0.0954,-0.0841,33.82,13.51,32.85,34.64,20,False,False,none,no trend entry (score 20),,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,CSGP,14:50,30.715,0.0188,0.0319,15.24,15.58,26.46,40.86,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,AEP,14:50,126.47,-0.0674,-0.0273,14.96,19.29,39.9,38.21,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,AMZN,14:50,259.68,-0.5397,-0.3585,23.62,14.14,31.4,29.73,10,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,MSFT,14:50,530.6475,-0.5123,-0.4479,19.27,14.26,24.55,34.13,0,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T20:55:32Z,dry_run,DASH,14:50,179.63,0.14,-0.0281,18.15,21.84,16.47,57.01,70,False,False,none,no trend entry (score 70),,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,GEHC,14:55,82.38,-0.114,-0.0901,22.55,14.85,31.26,31.99,10,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,PAYX,14:55,117.03,0.1601,0.0857,25.71,31.28,26.62,56.4,90,True,False,none,entry fired but no buys after 14:55 CT,,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,ADP,14:55,303.29,-0.0294,0.0133,8.91,16.99,18.88,42.25,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,EXC,14:55,45.6,-0.0409,-0.0427,29.88,18.15,33.2,37.43,50,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,MDLZ,14:55,65.99,-0.0976,-0.0868,34.38,12.29,29.88,33.3,20,False,False,none,no trend entry (score 20),,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,CSGP,14:55,30.55,-0.0058,0.0244,17.19,13.63,33.78,31.84,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,AEP,14:55,126.49,-0.0828,-0.0382,16.57,17.63,36.28,39.03,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,AMZN,14:55,259.35,-0.6132,-0.4094,25.07,12.82,32.88,27.51,20,False,False,none,no buy: below VWAP,,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,MSFT,14:55,530.54,-0.5895,-0.4762,19.98,12.81,23.37,33.52,0,False,False,none,no buy: trend fade,,,,,-19.18
+2026-11-06T21:03:48Z,dry_run,DASH,14:55,179.53,0.1678,0.0111,18.3,22.37,14.84,55.92,70,False,False,none,no trend entry (score 70),,,,,-19.18

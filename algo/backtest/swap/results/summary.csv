@@ -1,0 +1,9 @@
+version,trades,win_rate,total,mar_jun,jul_oct,max_drawdown,swaps,swap_sells_pnl
+no swap (now),767,39.1,3995,2492,1504,-446,0,0
+swap if new trend score > holding + 0,1062,42.9,3796,2368,1428,-527,333,4635
+swap if new trend score > holding + 15,998,42.4,3884,2329,1555,-690,261,4086
+swap if new ADX > holding ADX + 5,853,42.6,3149,2097,1053,-710,142,1327
+swap if new ADX > holding ADX + 10,813,40.6,3247,2229,1018,-607,83,817
+swap only a faded holding (score below buy level),1032,42.1,4140,2648,1491,-518,276,3944
+"faded holding, held 30+ min",1005,42.4,3963,2502,1460,-501,243,4332
+"ADX +10, held 30+ min",797,39.9,3426,2248,1178,-539,55,756

@@ -1,0 +1,360 @@
+utc,ct,call,gap_s,note
+2026-11-04T14:36:37.487,08:36:37,get_equity_positions,,positions: none
+2026-11-04T14:36:37.678,08:36:37,get_equity_historicals,0.2,10 S&P
+2026-11-04T14:41:32.815,08:41:32,get_equity_positions,295.1,positions: none
+2026-11-04T14:41:32.937,08:41:32,get_equity_historicals,0.1,10 S&P
+2026-11-04T14:46:42.479,08:46:42,get_equity_positions,309.5,none
+2026-11-04T14:46:48.674,08:46:48,get_equity_historicals,6.2,SP 10
+2026-11-04T14:51:32.745,08:51:32,get_equity_positions,284.1,none
+2026-11-04T14:51:32.854,08:51:32,get_equity_historicals,0.1,SP 10
+2026-11-04T14:56:31.101,08:56:31,get_equity_positions,298.2,none
+2026-11-04T14:56:31.303,08:56:31,get_equity_historicals,0.2,SP 10
+2026-11-04T14:56:52.753,08:56:52,place_equity_order,21.5,CCI buy 21 @91.30
+2026-11-04T14:56:57.396,08:56:57,get_equity_orders,4.6,CCI buy filled
+2026-11-04T14:57:12.421,08:57:12,place_equity_order,15.0,CCI stop 90.19
+2026-11-04T15:01:32.328,09:01:32,get_equity_orders,259.9,CCI stop confirmed
+2026-11-04T15:01:32.392,09:01:32,get_equity_positions,0.1,CCI 21
+2026-11-04T15:01:32.507,09:01:32,get_equity_historicals,0.1,SP 10
+2026-11-04T15:01:47.659,09:01:47,place_equity_order,15.2,KHC buy 77 @25.98
+2026-11-04T15:01:52.332,09:01:52,get_equity_orders,4.7,KHC buy filled
+2026-11-04T15:02:03.927,09:02:03,place_equity_order,11.6,KHC stop 25.63
+2026-11-04T15:06:34.367,09:06:34,get_equity_orders,270.4,CCI stop confirmed
+2026-11-04T15:06:34.424,09:06:34,get_equity_orders,0.1,KHC stop confirmed
+2026-11-04T15:06:34.478,09:06:34,get_equity_positions,0.1,"CCI 21, KHC 77"
+2026-11-04T15:06:34.604,09:06:34,get_equity_historicals,0.1,SP 10
+2026-11-04T15:11:34.760,09:11:34,get_equity_orders,300.2,CCI stop confirmed
+2026-11-04T15:11:34.824,09:11:34,get_equity_orders,0.1,KHC stop confirmed
+2026-11-04T15:11:34.903,09:11:34,get_equity_positions,0.1,"CCI 21, KHC 77"
+2026-11-04T15:11:35.021,09:11:35,get_equity_historicals,0.1,SP 10
+2026-11-04T15:16:33.017,09:16:33,get_equity_orders,298.0,CCI stop FILLED 90.13
+2026-11-04T15:16:33.073,09:16:33,get_equity_orders,0.1,KHC stop confirmed
+2026-11-04T15:16:33.189,09:16:33,get_equity_positions,0.1,KHC 77
+2026-11-04T15:16:38.086,09:16:38,get_equity_historicals,4.9,SP 10
+2026-11-04T15:16:54.733,09:16:54,place_equity_order,16.6,PAYX buy 16 @118.47
+2026-11-04T15:17:00.647,09:17:00,get_equity_orders,5.9,PAYX buy filled
+2026-11-04T15:17:13.799,09:17:13,place_equity_order,13.2,PAYX stop 117.48
+2026-11-04T15:21:36.055,09:21:36,get_equity_orders,262.3,KHC stop FILLED 25.63
+2026-11-04T15:21:36.109,09:21:36,get_equity_orders,0.1,PAYX stop confirmed
+2026-11-04T15:21:36.279,09:21:36,get_equity_positions,0.2,PAYX 16
+2026-11-04T15:21:41.183,09:21:41,get_equity_historicals,4.9,SP 10
+2026-11-04T15:21:56.324,09:21:56,place_equity_order,15.1,ED buy 16 @118.55
+2026-11-04T15:22:02.122,09:22:02,get_equity_orders,5.8,ED buy filled
+2026-11-04T15:22:16.292,09:22:16,place_equity_order,14.2,ED stop 117.77
+2026-11-04T15:26:35.246,09:26:35,get_equity_orders,259.0,PAYX stop confirmed
+2026-11-04T15:26:35.298,09:26:35,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T15:26:35.364,09:26:35,get_equity_positions,0.1,"PAYX 16, ED 16"
+2026-11-04T15:26:35.488,09:26:35,get_equity_historicals,0.1,SP 10
+2026-11-04T15:31:36.008,09:31:36,get_equity_orders,300.5,PAYX stop confirmed
+2026-11-04T15:31:36.067,09:31:36,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T15:31:36.143,09:31:36,get_equity_positions,0.1,"PAYX 16, ED 16"
+2026-11-04T15:31:36.285,09:31:36,get_equity_historicals,0.1,SP 10
+2026-11-04T15:36:34.920,09:36:34,get_equity_orders,298.6,PAYX stop confirmed
+2026-11-04T15:36:34.979,09:36:34,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T15:36:35.046,09:36:35,get_equity_positions,0.1,"PAYX 16, ED 16"
+2026-11-04T15:36:35.170,09:36:35,get_equity_historicals,0.1,SP 10
+2026-11-04T15:41:36.665,09:41:36,get_equity_orders,301.5,PAYX stop confirmed
+2026-11-04T15:41:36.724,09:41:36,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T15:41:36.774,09:41:36,get_equity_positions,0.1,"PAYX 16, ED 16"
+2026-11-04T15:41:36.878,09:41:36,get_equity_historicals,0.1,SP 10
+2026-11-04T15:46:35.238,09:46:35,get_equity_orders,298.4,PAYX stop confirmed
+2026-11-04T15:46:35.304,09:46:35,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T15:46:35.374,09:46:35,get_equity_positions,0.1,"PAYX 16, ED 16"
+2026-11-04T15:46:35.508,09:46:35,get_equity_historicals,0.1,SP 10
+2026-11-04T15:51:35.212,09:51:35,get_equity_orders,299.7,PAYX stop confirmed
+2026-11-04T15:51:35.263,09:51:35,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T15:51:35.333,09:51:35,get_equity_positions,0.1,"PAYX 16, ED 16"
+2026-11-04T15:51:35.457,09:51:35,get_equity_historicals,0.1,SP 10
+2026-11-04T15:52:08.461,09:52:08,cancel_equity_order,33.0,PAYX stop 117.48
+2026-11-04T15:52:08.521,09:52:08,get_equity_orders,0.1,PAYX old stop cancelled
+2026-11-04T15:52:08.583,09:52:08,place_equity_order,0.1,PAYX stop 118.93
+2026-11-04T15:56:39.230,09:56:39,get_equity_orders,270.6,PAYX stop confirmed
+2026-11-04T15:56:39.282,09:56:39,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T15:56:39.332,09:56:39,get_equity_positions,0.1,"PAYX 16, ED 16"
+2026-11-04T15:56:39.439,09:56:39,get_equity_historicals,0.1,SP 10
+2026-11-04T15:57:04.374,09:57:04,cancel_equity_order,24.9,ED stop 117.77
+2026-11-04T15:57:04.430,09:57:04,get_equity_orders,0.1,ED old stop cancelled
+2026-11-04T15:57:04.480,09:57:04,place_equity_order,0.1,ED stop 119.14
+2026-11-04T16:01:35.613,10:01:35,get_equity_orders,271.1,PAYX stop confirmed
+2026-11-04T16:01:35.672,10:01:35,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T16:01:35.726,10:01:35,get_equity_positions,0.1,"PAYX 16, ED 16"
+2026-11-04T16:01:35.834,10:01:35,get_equity_historicals,0.1,SP 10
+2026-11-04T16:02:01.766,10:02:01,cancel_equity_order,25.9,ED stop 119.14
+2026-11-04T16:02:01.822,10:02:01,get_equity_orders,0.1,ED old stop cancelled
+2026-11-04T16:02:01.871,10:02:01,place_equity_order,0.0,ED stop 119.80
+2026-11-04T16:06:36.246,10:06:36,get_equity_orders,274.4,PAYX stop confirmed
+2026-11-04T16:06:36.301,10:06:36,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T16:06:36.350,10:06:36,get_equity_positions,0.0,"PAYX 16, ED 16"
+2026-11-04T16:06:36.450,10:06:36,get_equity_historicals,0.1,SP 10
+2026-11-04T16:06:59.696,10:06:59,cancel_equity_order,23.2,ED stop 119.80
+2026-11-04T16:06:59.751,10:06:59,get_equity_orders,0.1,ED old stop cancelled
+2026-11-04T16:06:59.804,10:06:59,place_equity_order,0.1,ED stop 120.07
+2026-11-04T16:11:31.786,10:11:31,get_equity_orders,272.0,PAYX stop FILLED 118.81
+2026-11-04T16:11:31.836,10:11:31,get_equity_orders,0.1,ED stop confirmed
+2026-11-04T16:11:32.001,10:11:32,get_equity_positions,0.2,ED 16
+2026-11-04T16:11:38.110,10:11:38,get_equity_historicals,6.1,SP 10
+2026-11-04T16:11:54.807,10:11:54,place_equity_order,16.7,GEHC buy 23 @86.02
+2026-11-04T16:11:59.124,10:11:59,get_equity_orders,4.3,GEHC buy filled
+2026-11-04T16:12:13.802,10:12:13,place_equity_order,14.7,GEHC stop 85.09
+2026-11-04T16:16:38.547,10:16:38,get_equity_orders,264.7,ED stop confirmed
+2026-11-04T16:16:38.614,10:16:38,get_equity_orders,0.1,GEHC stop confirmed
+2026-11-04T16:16:38.672,10:16:38,get_equity_positions,0.1,"ED 16, GEHC 23"
+2026-11-04T16:16:38.779,10:16:38,get_equity_historicals,0.1,SP 10
+2026-11-04T16:21:35.159,10:21:35,get_equity_orders,296.4,ED stop confirmed
+2026-11-04T16:21:35.219,10:21:35,get_equity_orders,0.1,GEHC stop confirmed
+2026-11-04T16:21:35.277,10:21:35,get_equity_positions,0.1,"ED 16, GEHC 23"
+2026-11-04T16:21:35.389,10:21:35,get_equity_historicals,0.1,SP 10
+2026-11-04T16:26:35.270,10:26:35,get_equity_orders,299.9,ED stop confirmed
+2026-11-04T16:26:35.333,10:26:35,get_equity_orders,0.1,GEHC stop confirmed
+2026-11-04T16:26:35.388,10:26:35,get_equity_positions,0.1,"ED 16, GEHC 23"
+2026-11-04T16:26:35.496,10:26:35,get_equity_historicals,0.1,SP 10
+2026-11-04T16:31:35.737,10:31:35,get_equity_orders,300.2,ED stop confirmed
+2026-11-04T16:31:35.789,10:31:35,get_equity_orders,0.1,GEHC stop confirmed
+2026-11-04T16:31:35.840,10:31:35,get_equity_positions,0.1,"ED 16, GEHC 23"
+2026-11-04T16:31:35.944,10:31:35,get_equity_historicals,0.1,SP 10
+2026-11-04T16:36:40.167,10:36:40,get_equity_orders,304.2,ED stop
+2026-11-04T16:36:40.221,10:36:40,get_equity_orders,0.1,GEHC stop
+2026-11-04T16:36:40.276,10:36:40,get_equity_positions,0.1,positions
+2026-11-04T16:36:40.463,10:36:40,get_equity_historicals,0.2,S&P bars
+2026-11-04T16:41:35.509,10:41:35,get_equity_orders,295.0,ED stop
+2026-11-04T16:41:35.582,10:41:35,get_equity_orders,0.1,GEHC stop
+2026-11-04T16:41:35.651,10:41:35,get_equity_positions,0.1,positions
+2026-11-04T16:41:35.782,10:41:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T16:46:35.194,10:46:35,get_equity_orders,299.4,ED stop
+2026-11-04T16:46:35.258,10:46:35,get_equity_orders,0.1,GEHC stop
+2026-11-04T16:46:35.320,10:46:35,get_equity_positions,0.1,positions
+2026-11-04T16:46:35.439,10:46:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T16:51:34.748,10:51:34,get_equity_orders,299.3,ED stop
+2026-11-04T16:51:34.819,10:51:34,get_equity_orders,0.1,GEHC stop
+2026-11-04T16:51:34.873,10:51:34,get_equity_positions,0.1,positions
+2026-11-04T16:51:35.002,10:51:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T16:56:30.623,10:56:30,get_equity_orders,295.6,ED stop
+2026-11-04T16:56:30.679,10:56:30,get_equity_orders,0.1,GEHC stop
+2026-11-04T16:56:30.733,10:56:30,get_equity_positions,0.1,positions
+2026-11-04T16:56:39.457,10:56:39,get_equity_historicals,8.7,S&P bars
+2026-11-04T16:56:54.596,10:56:54,place_equity_order,15.1,EXC buy 43 @46.27
+2026-11-04T16:57:02.478,10:57:02,get_equity_orders,7.9,EXC buy check
+2026-11-04T16:57:15.053,10:57:15,place_equity_order,12.6,EXC stop 45.94
+2026-11-04T17:01:36.865,11:01:36,get_equity_orders,261.8,GEHC stop
+2026-11-04T17:01:36.934,11:01:36,get_equity_orders,0.1,EXC stop
+2026-11-04T17:01:36.999,11:01:36,get_equity_positions,0.1,positions
+2026-11-04T17:01:37.136,11:01:37,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:06:35.123,11:06:35,get_equity_orders,298.0,GEHC stop
+2026-11-04T17:06:35.189,11:06:35,get_equity_orders,0.1,EXC stop
+2026-11-04T17:06:35.257,11:06:35,get_equity_positions,0.1,positions
+2026-11-04T17:06:35.389,11:06:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:11:35.386,11:11:35,get_equity_orders,300.0,GEHC stop
+2026-11-04T17:11:35.453,11:11:35,get_equity_orders,0.1,EXC stop
+2026-11-04T17:11:35.515,11:11:35,get_equity_positions,0.1,positions
+2026-11-04T17:11:35.635,11:11:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:16:36.869,11:16:36,get_equity_orders,301.2,GEHC stop
+2026-11-04T17:16:36.937,11:16:36,get_equity_orders,0.1,EXC stop
+2026-11-04T17:16:36.998,11:16:36,get_equity_positions,0.1,positions
+2026-11-04T17:16:37.113,11:16:37,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:21:35.287,11:21:35,get_equity_orders,298.2,GEHC stop
+2026-11-04T17:21:35.343,11:21:35,get_equity_orders,0.1,EXC stop
+2026-11-04T17:21:35.399,11:21:35,get_equity_positions,0.1,positions
+2026-11-04T17:21:35.512,11:21:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:26:34.395,11:26:34,get_equity_orders,298.9,GEHC stop
+2026-11-04T17:26:34.446,11:26:34,get_equity_orders,0.1,EXC stop
+2026-11-04T17:26:34.516,11:26:34,get_equity_positions,0.1,positions
+2026-11-04T17:26:34.641,11:26:34,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:31:35.611,11:31:35,get_equity_orders,301.0,GEHC stop
+2026-11-04T17:31:35.666,11:31:35,get_equity_orders,0.1,EXC stop
+2026-11-04T17:31:35.719,11:31:35,get_equity_positions,0.1,positions
+2026-11-04T17:31:35.831,11:31:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:36:34.359,11:36:34,get_equity_orders,298.5,GEHC stop
+2026-11-04T17:36:34.431,11:36:34,get_equity_orders,0.1,EXC stop
+2026-11-04T17:36:34.487,11:36:34,get_equity_positions,0.1,positions
+2026-11-04T17:36:34.595,11:36:34,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:41:35.713,11:41:35,get_equity_orders,301.1,GEHC stop
+2026-11-04T17:41:35.769,11:41:35,get_equity_orders,0.1,EXC stop
+2026-11-04T17:41:35.825,11:41:35,get_equity_positions,0.1,positions
+2026-11-04T17:41:35.923,11:41:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:46:35.570,11:46:35,get_equity_orders,299.6,GEHC stop
+2026-11-04T17:46:35.622,11:46:35,get_equity_orders,0.1,EXC stop
+2026-11-04T17:46:35.679,11:46:35,get_equity_positions,0.1,positions
+2026-11-04T17:46:35.800,11:46:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:51:37.644,11:51:37,get_equity_orders,301.8,GEHC stop
+2026-11-04T17:51:37.702,11:51:37,get_equity_orders,0.1,EXC stop
+2026-11-04T17:51:37.756,11:51:37,get_equity_positions,0.1,positions
+2026-11-04T17:51:37.871,11:51:37,get_equity_historicals,0.1,S&P bars
+2026-11-04T17:56:34.781,11:56:34,get_equity_orders,296.9,GEHC stop
+2026-11-04T17:56:34.836,11:56:34,get_equity_orders,0.1,EXC stop
+2026-11-04T17:56:34.894,11:56:34,get_equity_positions,0.1,positions
+2026-11-04T17:56:35.003,11:56:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:01:34.838,12:01:34,get_equity_orders,299.8,GEHC stop
+2026-11-04T18:01:34.904,12:01:34,get_equity_orders,0.1,EXC stop
+2026-11-04T18:01:34.968,12:01:34,get_equity_positions,0.1,positions
+2026-11-04T18:01:35.080,12:01:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:02:00.284,12:02:00,cancel_equity_order,25.2,GEHC old stop 85.09
+2026-11-04T18:02:00.350,12:02:00,get_equity_orders,0.1,GEHC cancel check
+2026-11-04T18:02:00.411,12:02:00,place_equity_order,0.1,GEHC stop 86.10
+2026-11-04T18:06:37.094,12:06:37,get_equity_orders,276.7,GEHC stop
+2026-11-04T18:06:37.152,12:06:37,get_equity_orders,0.1,EXC stop
+2026-11-04T18:06:37.215,12:06:37,get_equity_positions,0.1,positions
+2026-11-04T18:06:37.336,12:06:37,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:07:02.256,12:07:02,cancel_equity_order,24.9,GEHC old stop 86.10
+2026-11-04T18:07:02.328,12:07:02,get_equity_orders,0.1,GEHC cancel check
+2026-11-04T18:07:02.394,12:07:02,place_equity_order,0.1,GEHC stop 86.42
+2026-11-04T18:11:35.044,12:11:35,get_equity_orders,272.7,GEHC stop
+2026-11-04T18:11:35.097,12:11:35,get_equity_orders,0.1,EXC stop
+2026-11-04T18:11:35.163,12:11:35,get_equity_positions,0.1,positions
+2026-11-04T18:11:35.270,12:11:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:11:57.367,12:11:57,cancel_equity_order,22.1,GEHC old stop 86.42
+2026-11-04T18:11:57.427,12:11:57,get_equity_orders,0.1,GEHC cancel check
+2026-11-04T18:11:57.481,12:11:57,place_equity_order,0.1,GEHC stop 86.52
+2026-11-04T18:16:35.913,12:16:35,get_equity_orders,278.4,GEHC stop
+2026-11-04T18:16:35.972,12:16:35,get_equity_orders,0.1,EXC stop
+2026-11-04T18:16:36.027,12:16:36,get_equity_positions,0.1,positions
+2026-11-04T18:16:36.159,12:16:36,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:21:35.225,12:21:35,get_equity_orders,299.1,GEHC stop
+2026-11-04T18:21:35.293,12:21:35,get_equity_orders,0.1,EXC stop
+2026-11-04T18:21:35.351,12:21:35,get_equity_positions,0.1,positions
+2026-11-04T18:21:35.462,12:21:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:26:34.673,12:26:34,get_equity_orders,299.2,GEHC stop
+2026-11-04T18:26:34.731,12:26:34,get_equity_orders,0.1,EXC stop
+2026-11-04T18:26:34.797,12:26:34,get_equity_positions,0.1,positions
+2026-11-04T18:26:34.908,12:26:34,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:31:35.754,12:31:35,get_equity_orders,300.8,GEHC stop
+2026-11-04T18:31:35.816,12:31:35,get_equity_orders,0.1,EXC stop
+2026-11-04T18:31:35.867,12:31:35,get_equity_positions,0.1,positions
+2026-11-04T18:31:35.970,12:31:35,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:36:36.367,12:36:36,get_equity_orders,300.4,GEHC stop
+2026-11-04T18:36:36.420,12:36:36,get_equity_orders,0.1,EXC stop
+2026-11-04T18:36:36.473,12:36:36,get_equity_positions,0.1,positions
+2026-11-04T18:36:36.581,12:36:36,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:41:35.783,12:41:35,get_equity_orders,299.2,GEHC stop
+2026-11-04T18:41:35.835,12:41:35,get_equity_orders,0.1,EXC stop
+2026-11-04T18:41:35.889,12:41:35,get_equity_positions,0.1,positions
+2026-11-04T18:41:36.031,12:41:36,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:46:36.486,12:46:36,get_equity_orders,300.5,GEHC stop
+2026-11-04T18:46:36.536,12:46:36,get_equity_orders,0.1,EXC stop
+2026-11-04T18:46:36.594,12:46:36,get_equity_positions,0.1,positions
+2026-11-04T18:46:36.697,12:46:36,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:47:01.581,12:47:01,cancel_equity_order,24.9,GEHC old stop 86.52
+2026-11-04T18:47:01.638,12:47:01,get_equity_orders,0.1,GEHC cancel check
+2026-11-04T18:47:01.685,12:47:01,place_equity_order,0.0,GEHC stop 86.62
+2026-11-04T18:51:34.451,12:51:34,get_equity_orders,272.8,GEHC stop
+2026-11-04T18:51:34.518,12:51:34,get_equity_orders,0.1,EXC stop
+2026-11-04T18:51:34.588,12:51:34,get_equity_positions,0.1,positions
+2026-11-04T18:51:34.721,12:51:34,get_equity_historicals,0.1,S&P bars
+2026-11-04T18:56:32.439,12:56:32,get_equity_orders,297.7,GEHC stop open
+2026-11-04T18:56:32.500,12:56:32,get_equity_orders,0.1,EXC stop open
+2026-11-04T18:56:32.554,12:56:32,get_equity_positions,0.1,GEHC 23 EXC 43
+2026-11-04T18:56:41.791,12:56:41,get_equity_historicals,9.2,10 S&P bars
+2026-11-04T19:01:31.561,13:01:31,get_equity_orders,289.8,GEHC stop open
+2026-11-04T19:01:31.617,13:01:31,get_equity_orders,0.1,EXC stop open
+2026-11-04T19:01:31.682,13:01:31,get_equity_positions,0.1,GEHC 23 EXC 43
+2026-11-04T19:01:37.119,13:01:37,get_equity_historicals,5.4,10 S&P bars
+2026-11-04T19:06:30.510,13:06:30,get_equity_orders,293.4,GEHC stop open
+2026-11-04T19:06:30.566,13:06:30,get_equity_orders,0.1,EXC stop open
+2026-11-04T19:06:30.638,13:06:30,get_equity_positions,0.1,GEHC 23 EXC 43
+2026-11-04T19:06:36.661,13:06:36,get_equity_historicals,6.0,10 S&P bars
+2026-11-04T19:11:34.680,13:11:34,get_equity_orders,298.0,GEHC stop open
+2026-11-04T19:11:34.736,13:11:34,get_equity_orders,0.1,EXC stop open
+2026-11-04T19:11:34.792,13:11:34,get_equity_positions,0.1,GEHC 23 EXC 43
+2026-11-04T19:11:39.265,13:11:39,get_equity_historicals,4.5,10 S&P bars
+2026-11-04T19:16:31.035,13:16:31,get_equity_orders,291.8,GEHC stop open
+2026-11-04T19:16:31.091,13:16:31,get_equity_orders,0.1,EXC stop open
+2026-11-04T19:16:31.148,13:16:31,get_equity_positions,0.1,GEHC 23 EXC 43
+2026-11-04T19:16:36.852,13:16:36,get_equity_historicals,5.7,10 S&P bars
+2026-11-04T19:21:30.886,13:21:30,get_equity_orders,294.0,GEHC stop open
+2026-11-04T19:21:30.954,13:21:30,get_equity_orders,0.1,EXC stop open
+2026-11-04T19:21:31.020,13:21:31,get_equity_positions,0.1,GEHC 23 EXC 43
+2026-11-04T19:21:36.276,13:21:36,get_equity_historicals,5.3,10 S&P bars
+2026-11-04T19:26:30.192,13:26:30,get_equity_orders,293.9,GEHC stop open
+2026-11-04T19:26:30.248,13:26:30,get_equity_orders,0.1,EXC stop open
+2026-11-04T19:26:30.301,13:26:30,get_equity_positions,0.1,GEHC 23 EXC 43
+2026-11-04T19:26:35.524,13:26:35,get_equity_historicals,5.2,10 S&P bars
+2026-11-04T19:31:31.733,13:31:31,get_equity_orders,296.2,GEHC stop open
+2026-11-04T19:31:31.787,13:31:31,get_equity_orders,0.1,EXC stop open
+2026-11-04T19:31:31.848,13:31:31,get_equity_positions,0.1,GEHC 23 EXC 43
+2026-11-04T19:31:36.141,13:31:36,get_equity_historicals,4.3,10 S&P bars
+2026-11-04T19:36:30.732,13:36:30,get_equity_orders,294.6,GEHC stop open
+2026-11-04T19:36:30.782,13:36:30,get_equity_orders,0.1,EXC stop open
+2026-11-04T19:36:30.840,13:36:30,get_equity_positions,0.1,GEHC 23 EXC 43
+2026-11-04T19:36:37.120,13:36:37,get_equity_historicals,6.3,10 S&P bars
+2026-11-04T19:36:59.367,13:36:59,cancel_equity_order,22.2,GEHC stop
+2026-11-04T19:36:59.430,13:36:59,get_equity_orders,0.1,GEHC stop cancelled
+2026-11-04T19:37:16.222,13:37:16,place_equity_order,16.8,GEHC sell 23 @86.97
+2026-11-04T19:37:22.628,13:37:22,get_equity_orders,6.4,GEHC sell filled 87.0401
+2026-11-04T19:41:30.096,13:41:30,get_equity_orders,247.5,EXC stop open
+2026-11-04T19:41:30.156,13:41:30,get_equity_positions,0.1,EXC 43
+2026-11-04T19:41:35.349,13:41:35,get_equity_historicals,5.2,10 S&P bars
+2026-11-04T19:46:31.802,13:46:31,get_equity_orders,296.5,EXC stop open
+2026-11-04T19:46:31.862,13:46:31,get_equity_positions,0.1,EXC 43
+2026-11-04T19:46:37.543,13:46:37,get_equity_historicals,5.7,10 S&P bars
+2026-11-04T19:51:29.410,13:51:29,get_equity_orders,291.9,EXC stop open
+2026-11-04T19:51:29.466,13:51:29,get_equity_positions,0.1,EXC 43
+2026-11-04T19:51:33.590,13:51:33,get_equity_historicals,4.1,10 S&P bars
+2026-11-04T19:56:30.020,13:56:30,get_equity_orders,296.4,EXC stop open
+2026-11-04T19:56:30.086,13:56:30,get_equity_positions,0.1,EXC 43
+2026-11-04T19:56:34.435,13:56:34,get_equity_historicals,4.3,10 S&P bars
+2026-11-04T20:01:29.118,14:01:29,get_equity_orders,294.7,EXC stop open
+2026-11-04T20:01:29.171,14:01:29,get_equity_positions,0.1,EXC 43
+2026-11-04T20:01:34.779,14:01:34,get_equity_historicals,5.6,10 S&P bars
+2026-11-04T20:01:53.659,14:01:53,cancel_equity_order,18.9,EXC stop
+2026-11-04T20:01:53.712,14:01:53,get_equity_orders,0.1,EXC stop cancelled
+2026-11-04T20:02:10.551,14:02:10,place_equity_order,16.8,EXC sell 43 @46.35
+2026-11-04T20:02:17.600,14:02:17,place_equity_order,7.0,CCI buy 21 @92.13
+2026-11-04T20:02:23.009,14:02:23,get_equity_orders,5.4,EXC sell filled 46.4401
+2026-11-04T20:02:23.068,14:02:23,get_equity_orders,0.1,CCI buy filled 91.9999
+2026-11-04T20:02:34.647,14:02:34,place_equity_order,11.6,CCI stop 21 @91.55
+2026-11-04T20:06:31.128,14:06:31,get_equity_orders,236.5,CCI stop open
+2026-11-04T20:06:31.179,14:06:31,get_equity_positions,0.1,CCI 21
+2026-11-04T20:06:36.238,14:06:36,get_equity_historicals,5.1,10 S&P bars
+2026-11-04T20:06:54.718,14:06:54,place_equity_order,18.5,KR buy 28 @69.32
+2026-11-04T20:06:59.386,14:06:59,get_equity_orders,4.7,KR buy filled 69.185
+2026-11-04T20:07:13.975,14:07:13,place_equity_order,14.6,KR stop 28 @68.93
+2026-11-04T20:11:31.582,14:11:31,get_equity_orders,257.6,CCI stop open
+2026-11-04T20:11:31.645,14:11:31,get_equity_orders,0.1,KR stop open
+2026-11-04T20:11:31.700,14:11:31,get_equity_positions,0.1,CCI 21 KR 28
+2026-11-04T20:11:38.540,14:11:38,get_equity_historicals,6.8,10 S&P bars
+2026-11-04T20:16:35.911,14:16:35,get_equity_historicals,297.4,10 S&P bars
+2026-11-04T20:16:50.194,14:16:50,cancel_equity_order,14.3,KR stop
+2026-11-04T20:16:50.248,14:16:50,get_equity_orders,0.1,KR stop cancelled
+2026-11-04T20:17:06.051,14:17:06,place_equity_order,15.8,KR sell 28 @69.16
+2026-11-04T20:17:12.317,14:17:12,get_equity_orders,6.3,KR sell filled 69.2048
+2026-11-04T20:21:31.083,14:21:31,get_equity_orders,258.8,CCI stop open
+2026-11-04T20:21:31.142,14:21:31,get_equity_positions,0.1,CCI 21
+2026-11-04T20:21:36.926,14:21:36,get_equity_historicals,5.8,10 S&P bars
+2026-11-04T20:21:54.753,14:21:54,cancel_equity_order,17.8,CCI stop
+2026-11-04T20:21:54.807,14:21:54,get_equity_orders,0.1,CCI stop cancelled
+2026-11-04T20:22:09.208,14:22:09,place_equity_order,14.4,CCI sell 21 @91.53
+2026-11-04T20:22:14.714,14:22:14,get_equity_orders,5.5,CCI sell filled 91.6293
+2026-11-04T20:26:31.716,14:26:31,get_equity_positions,257.0,flat
+2026-11-04T20:26:31.827,14:26:31,get_equity_historicals,0.1,10 S&P bars
+2026-11-04T20:31:30.410,14:31:30,get_equity_positions,298.6,flat
+2026-11-04T20:31:30.523,14:31:30,get_equity_historicals,0.1,10 S&P bars
+2026-11-04T20:36:31.503,14:36:31,get_equity_positions,301.0,flat
+2026-11-04T20:36:31.620,14:36:31,get_equity_historicals,0.1,10 S&P bars
+2026-11-04T20:36:52.525,14:36:52,place_equity_order,20.9,KR buy 28 @69.42
+2026-11-04T20:36:57.382,14:36:57,get_equity_orders,4.9,KR buy filled 69.3599
+2026-11-04T20:37:14.355,14:37:14,place_equity_order,17.0,KR stop 28 @69.03
+2026-11-04T20:41:30.806,14:41:30,get_equity_orders,256.5,KR stop open
+2026-11-04T20:41:30.859,14:41:30,get_equity_positions,0.1,KR 28
+2026-11-04T20:41:37.498,14:41:37,get_equity_historicals,6.6,10 S&P bars
+2026-11-04T20:41:51.396,14:41:51,place_equity_order,13.9,ACGL buy 18 @110.61
+2026-11-04T20:41:57.062,14:41:57,get_equity_orders,5.7,ACGL buy filled 110.61
+2026-11-04T20:42:11.084,14:42:11,place_equity_order,14.0,ACGL stop 18 @109.99
+2026-11-04T20:46:31.913,14:46:31,get_equity_orders,260.8,KR stop open
+2026-11-04T20:46:31.970,14:46:31,get_equity_orders,0.1,ACGL stop open
+2026-11-04T20:46:32.027,14:46:32,get_equity_positions,0.1,KR 28 ACGL 18
+2026-11-04T20:46:37.678,14:46:37,get_equity_historicals,5.7,10 S&P bars
+2026-11-04T20:51:32.179,14:51:32,get_equity_orders,294.5,KR stop open
+2026-11-04T20:51:32.228,14:51:32,get_equity_orders,0.0,ACGL stop open
+2026-11-04T20:51:32.281,14:51:32,get_equity_positions,0.1,KR 28 ACGL 18
+2026-11-04T20:51:36.982,14:51:36,get_equity_historicals,4.7,10 S&P bars
+2026-11-04T20:51:57.979,14:51:57,cancel_equity_order,21.0,KR stop
+2026-11-04T20:51:58.037,14:51:58,get_equity_orders,0.1,KR stop cancelled
+2026-11-04T20:52:03.879,14:52:03,place_equity_order,5.8,KR sell 28 @69.06
+2026-11-04T20:52:10.797,14:52:10,get_equity_orders,6.9,KR sell filled 69.34
+2026-11-04T20:56:31.045,14:56:31,get_equity_orders,260.2,ACGL stop open
+2026-11-04T20:56:31.117,14:56:31,get_equity_positions,0.1,ACGL 18
+2026-11-04T20:56:37.096,14:56:37,get_equity_historicals,6.0,10 S&P bars
+2026-11-04T20:57:04.708,14:57:04,cancel_equity_order,27.6,ACGL stop
+2026-11-04T20:57:04.759,14:57:04,get_equity_orders,0.1,ACGL stop cancelled
+2026-11-04T20:57:10.435,14:57:10,place_equity_order,5.7,ACGL sell 18 @110.37
+2026-11-04T20:57:16.147,14:57:16,get_equity_orders,5.7,ACGL sell filled 110.66
+2026-11-04T21:01:33.810,15:01:33,get_equity_positions,257.7,flat
+2026-11-04T21:01:33.915,15:01:33,get_equity_historicals,0.1,10 S&P bars

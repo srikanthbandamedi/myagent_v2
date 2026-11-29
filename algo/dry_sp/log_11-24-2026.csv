@@ -1,0 +1,386 @@
+logged_at,mode,symbol,bar,close,macd,signal,adx,pdi,mdi,rsi,score,entry,holding,action,reason,qty,price,order_type,limit_price,pnl_day
+2026-11-24T14:38:57Z,dry_run,TTWO,8:30,210.09,-0.1382,0.0498,20.64,12.63,36.88,47.41,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:38:57Z,dry_run,KDP,8:30,35.55,0.0367,0.0495,28.0,35.95,15.51,59.01,60,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:38:57Z,dry_run,MCHP,8:30,58.485,-0.097,0.0617,18.81,13.43,52.62,27.07,0,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:38:57Z,dry_run,TER,8:30,219.83,-0.9014,-0.2404,23.35,11.3,53.27,24.49,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:38:57Z,dry_run,COIN,8:30,106.495,-0.1529,-0.1042,21.07,13.9,44.02,28.66,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:42:27Z,dry_run,TTWO,8:35,212.465,0.0462,0.0491,20.01,23.47,29.7,61.81,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:42:27Z,dry_run,KDP,8:35,35.7,0.0514,0.0499,28.83,30.93,13.35,67.03,90,True,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:42:27Z,dry_run,MCHP,8:35,58.055,-0.298,-0.0103,21.71,12.22,47.89,24.91,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:42:27Z,dry_run,TER,8:35,215.41,-2.0524,-0.6028,26.5,9.75,50.28,20.56,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:42:27Z,dry_run,COIN,8:35,105.56,-0.362,-0.1558,23.67,12.06,44.67,23.87,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:47:24Z,dry_run,TTWO,8:40,215.57,0.4378,0.1268,19.55,31.66,24.04,72.43,70,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:47:24Z,dry_run,KDP,8:40,35.905,0.0787,0.0556,30.72,39.53,11.39,74.4,90,True,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:47:24Z,dry_run,MCHP,8:40,58.55,-0.4125,-0.0907,23.9,13.39,42.82,31.67,10,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:47:24Z,dry_run,TER,8:40,217.11,-2.7951,-1.0412,29.43,8.76,45.18,25.51,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:47:24Z,dry_run,COIN,8:40,105.935,-0.4919,-0.223,26.08,10.92,40.45,28.99,20,False,False,none,outside trading hours,,,,,0.0
+2026-11-24T14:52:49Z,dry_run,TTWO,8:45,217.29,0.8769,0.2768,20.46,40.09,20.56,76.36,80,True,True,buy,trend entry (score 80); ranked #1,9,217.29,limit,217.4,0.0
+2026-11-24T14:52:49Z,dry_run,KDP,8:45,35.82,0.0925,0.063,32.48,36.64,10.56,67.65,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-24T14:52:49Z,dry_run,MCHP,8:45,58.02,-0.5398,-0.1805,25.69,12.99,38.03,28.69,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T14:52:49Z,dry_run,TER,8:45,217.038,-3.3509,-1.5032,31.97,8.84,41.72,25.44,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T14:52:49Z,dry_run,COIN,8:45,106.35,-0.5549,-0.2894,27.29,14.43,36.23,34.26,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-11-24T14:57:23Z,dry_run,TTWO,8:50,217.835,1.2543,0.4723,21.36,37.38,18.81,77.45,80,True,True,none,holding,,,,,0.0
+2026-11-24T14:57:23Z,dry_run,KDP,8:50,35.8833,0.1072,0.0719,34.1,34.7,10.0,69.84,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-24T14:57:23Z,dry_run,MCHP,8:50,57.78,-0.6526,-0.2749,27.58,12.04,38.24,27.43,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T14:57:23Z,dry_run,TER,8:50,216.84,-3.7639,-1.9553,34.33,8.33,39.28,25.23,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T14:57:23Z,dry_run,COIN,8:50,106.23,-0.6075,-0.353,27.48,17.42,32.27,33.49,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:02:25Z,dry_run,TTWO,8:55,219.31,1.6535,0.7086,22.57,38.18,16.99,80.14,80,True,True,none,holding,,,,,0.0
+2026-11-24T15:02:25Z,dry_run,KDP,8:55,35.8,0.1109,0.0797,34.7,31.34,12.66,63.72,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-11-24T15:02:25Z,dry_run,MCHP,8:55,57.46,-0.759,-0.3718,29.68,11.33,41.28,25.81,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:02:25Z,dry_run,TER,8:55,216.36,-4.083,-2.3809,36.7,7.87,40.42,24.69,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:02:25Z,dry_run,COIN,8:55,106.38,-0.6298,-0.4084,27.99,16.46,33.87,35.45,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:07:23Z,dry_run,TTWO,9:00,221.69,2.1372,0.9943,24.38,42.66,15.02,83.54,80,True,True,none,holding,,,,,0.0
+2026-11-24T15:07:23Z,dry_run,KDP,9:00,35.955,0.1249,0.0887,35.54,30.97,11.33,69.14,90,True,True,buy,trend entry (score 90); ranked #1,55,35.955,limit,35.98,0.0
+2026-11-24T15:07:23Z,dry_run,MCHP,9:00,57.11,-0.8616,-0.4697,32.05,10.15,44.63,24.12,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:07:23Z,dry_run,TER,9:00,215.4,-4.363,-2.7773,39.0,7.32,39.8,23.61,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:07:23Z,dry_run,COIN,9:00,105.715,-0.6932,-0.4653,29.04,14.25,35.53,31.07,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:12:25Z,dry_run,TTWO,9:05,221.62,2.4862,1.2927,26.2,41.82,14.0,83.09,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:12:25Z,dry_run,KDP,9:05,35.985,0.1368,0.0983,36.48,30.82,10.63,70.07,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:12:25Z,dry_run,MCHP,9:05,57.0,-0.941,-0.564,34.26,9.73,42.79,23.6,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:12:25Z,dry_run,TER,9:05,213.09,-4.7169,-3.1652,41.46,6.58,43.1,21.2,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:12:25Z,dry_run,COIN,9:05,105.0,-0.792,-0.5307,30.47,12.83,37.52,27.19,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:17:24Z,dry_run,TTWO,9:10,221.01,2.6827,1.5707,27.79,39.96,13.91,79.08,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:17:24Z,dry_run,KDP,9:10,36.065,0.151,0.1089,37.66,32.76,10.06,72.46,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:17:24Z,dry_run,MCHP,9:10,56.985,-0.9937,-0.6499,36.48,9.21,43.9,23.53,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:17:24Z,dry_run,TER,9:10,212.615,-4.9783,-3.5278,43.79,6.25,42.03,20.73,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:17:24Z,dry_run,COIN,9:10,104.82,-0.8747,-0.5995,31.93,12.16,37.36,26.29,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:22:23Z,dry_run,TTWO,9:15,219.045,2.6493,1.7864,27.78,35.57,20.17,67.75,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:22:23Z,dry_run,KDP,9:15,36.075,0.1612,0.1193,39.01,34.85,9.65,72.76,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:22:23Z,dry_run,MCHP,9:15,56.5,-1.0623,-0.7324,38.59,8.56,41.85,21.19,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:22:23Z,dry_run,TER,9:15,209.72,-5.3573,-3.8937,46.11,5.7,42.24,18.11,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:22:23Z,dry_run,COIN,9:15,103.68,-1.0205,-0.6837,33.86,10.61,41.16,21.49,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:27:24Z,dry_run,TTWO,9:20,220.39,2.7002,1.9691,27.77,32.31,18.32,70.83,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:27:24Z,dry_run,KDP,9:20,36.045,0.1649,0.1285,39.49,31.48,11.74,70.34,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:27:24Z,dry_run,MCHP,9:20,56.07,-1.1383,-0.8136,40.87,7.73,44.72,19.36,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:27:24Z,dry_run,TER,9:20,209.685,-5.596,-4.2342,48.38,5.44,43.62,18.08,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:27:24Z,dry_run,COIN,9:20,103.9,-1.1056,-0.7681,35.66,10.01,38.81,24.36,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:32:24Z,dry_run,TTWO,9:25,219.3074,2.623,2.0999,27.76,29.7,16.84,65.42,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:32:24Z,dry_run,KDP,9:25,35.985,0.1612,0.135,39.21,29.74,14.16,65.64,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:32:24Z,dry_run,MCHP,9:25,56.05,-1.1864,-0.8881,43.12,7.29,45.45,19.27,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:32:24Z,dry_run,TER,9:25,210.97,-5.6168,-4.5107,49.76,7.69,40.02,23.08,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:32:24Z,dry_run,COIN,9:25,103.5626,-1.1865,-0.8518,37.4,9.23,36.92,22.97,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:37:25Z,dry_run,TTWO,9:30,220.7,2.6437,2.2087,27.87,28.14,15.36,68.73,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:37:25Z,dry_run,KDP,9:30,36.07,0.1632,0.1407,39.11,29.0,13.08,68.82,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:37:25Z,dry_run,MCHP,9:30,56.04,-1.2114,-0.9528,44.64,9.43,43.58,19.23,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:37:25Z,dry_run,TER,9:30,212.05,-5.4829,-4.7051,49.76,12.51,37.27,27.11,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:37:25Z,dry_run,COIN,9:30,104.695,-1.1461,-0.9106,37.41,14.44,31.83,36.13,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:42:22Z,dry_run,TTWO,9:35,219.785,2.5568,2.2783,27.98,26.53,14.48,64.37,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:42:22Z,dry_run,KDP,9:35,36.095,0.1649,0.1455,39.31,30.36,12.42,69.71,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:42:22Z,dry_run,MCHP,9:35,56.195,-1.2048,-1.0032,45.61,10.76,40.77,22.24,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:42:22Z,dry_run,TER,9:35,210.445,-5.4435,-4.8528,49.84,11.6,35.68,25.02,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:42:22Z,dry_run,COIN,9:35,104.35,-1.1289,-0.9543,37.42,13.65,30.07,34.21,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:47:22Z,dry_run,TTWO,9:40,219.06,2.4017,2.303,27.6,25.26,15.95,61.06,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:47:22Z,dry_run,KDP,9:40,36.015,0.158,0.148,38.97,28.27,13.76,63.48,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:47:22Z,dry_run,MCHP,9:40,55.87,-1.2119,-1.0449,46.58,10.23,39.84,20.51,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:47:22Z,dry_run,TER,9:40,208.13,-5.5353,-4.9893,50.31,10.66,38.19,22.33,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:47:22Z,dry_run,COIN,9:40,103.31,-1.1855,-1.0005,38.12,12.44,34.62,29.19,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:52:22Z,dry_run,TTWO,9:45,219.905,2.3203,2.3064,27.07,23.84,15.83,63.42,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:52:22Z,dry_run,KDP,9:45,35.985,0.1484,0.1481,38.14,26.91,15.35,61.27,90,True,True,none,holding,,,,,0.0
+2026-11-24T15:52:22Z,dry_run,MCHP,9:45,55.815,-1.2079,-1.0775,47.62,9.5,39.37,20.23,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:52:22Z,dry_run,TER,9:45,209.135,-5.464,-5.0842,50.83,9.91,36.8,26.04,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:52:22Z,dry_run,COIN,9:45,103.225,-1.2231,-1.045,38.97,11.36,34.16,28.81,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:57:21Z,dry_run,TTWO,9:50,220.37,2.2671,2.2986,26.94,25.59,15.26,64.69,60,False,True,none,holding,,,,,0.0
+2026-11-24T15:57:21Z,dry_run,KDP,9:50,36.08,0.1468,0.1478,37.65,27.34,14.31,65.38,60,False,True,none,holding,,,,,0.0
+2026-11-24T15:57:21Z,dry_run,MCHP,9:50,55.92,-1.1827,-1.0986,48.69,8.78,38.21,22.45,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:57:21Z,dry_run,TER,9:50,210.33,-5.2505,-5.1175,50.78,11.42,34.4,30.31,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T15:57:21Z,dry_run,COIN,9:50,103.96,-1.18,-1.072,39.6,11.06,31.35,36.38,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:02:21Z,dry_run,TTWO,9:55,220.665,2.2231,2.2835,26.53,24.11,15.69,65.5,60,False,True,none,holding,,,,,0.0
+2026-11-24T16:02:21Z,dry_run,KDP,9:55,36.125,0.1474,0.1477,37.54,28.86,13.55,67.16,60,False,True,none,holding,,,,,0.0
+2026-11-24T16:02:21Z,dry_run,MCHP,9:55,55.715,-1.1659,-1.112,49.41,9.22,35.54,21.21,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:02:21Z,dry_run,TER,9:55,209.36,-5.1008,-5.1141,50.64,11.21,32.58,28.85,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:02:21Z,dry_run,COIN,9:55,103.43,-1.1751,-1.0926,40.18,10.44,29.52,33.61,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:07:22Z,dry_run,TTWO,10:00,220.0,2.1103,2.2488,26.19,23.12,14.87,62.02,60,False,True,none,holding,,,,,0.0
+2026-11-24T16:07:22Z,dry_run,KDP,10:00,36.135,0.147,0.1476,37.62,28.61,12.66,67.56,60,False,True,none,holding,,,,,0.0
+2026-11-24T16:07:22Z,dry_run,MCHP,10:00,55.46,-1.1597,-1.1216,50.4,8.68,38.53,19.74,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:07:22Z,dry_run,TER,10:00,208.59,-4.9868,-5.0887,50.8,10.73,34.86,27.72,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:07:22Z,dry_run,COIN,10:00,103.28,-1.1698,-1.108,41.07,9.93,31.96,32.84,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:12:23Z,dry_run,TTWO,10:05,219.53,1.9604,2.1912,25.05,22.03,17.95,59.61,60,False,True,none,holding,,,,,0.0
+2026-11-24T16:12:23Z,dry_run,KDP,10:05,36.165,0.1474,0.1476,38.01,30.51,12.14,68.78,60,False,True,none,holding,,,,,0.0
+2026-11-24T16:12:23Z,dry_run,MCHP,10:05,55.5,-1.1385,-1.1249,51.35,8.39,37.8,20.67,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:12:23Z,dry_run,TER,10:05,208.89,-4.8167,-5.0343,51.06,10.31,34.91,28.89,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:12:23Z,dry_run,COIN,10:05,103.405,-1.1423,-1.1149,41.89,9.53,30.67,34.18,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-11-24T16:17:22Z,dry_run,TTWO,10:10,219.145,1.7899,2.1109,24.07,21.75,17.28,57.63,50,False,False,sell,trend fade,9,219.145,limit,218.92,16.7
+2026-11-24T16:17:22Z,dry_run,KDP,10:10,36.2,0.1489,0.1478,38.44,30.03,11.67,70.2,90,True,True,none,holding,,,,,16.7
+2026-11-24T16:17:22Z,dry_run,MCHP,10:10,55.135,-1.138,-1.1276,52.41,7.79,38.25,18.56,20,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:17:22Z,dry_run,TER,10:10,207.475,-4.7414,-4.9757,51.38,9.7,34.03,26.69,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:17:22Z,dry_run,COIN,10:10,102.7,-1.164,-1.1247,42.93,8.8,31.61,30.48,20,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:22:22Z,dry_run,KDP,10:15,36.205,0.1487,0.148,39.05,31.02,11.2,70.4,90,True,True,none,holding,,,,,16.7
+2026-11-24T16:22:22Z,dry_run,TTWO,10:15,218.84,1.6115,2.011,22.66,21.08,19.35,56.04,50,False,False,none,no buy: trend fade,,,,,16.7
+2026-11-24T16:22:22Z,dry_run,MCHP,10:15,55.14,-1.1242,-1.1269,53.39,7.38,36.31,18.69,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:22:22Z,dry_run,TER,10:15,207.3861,-4.6355,-4.9077,51.7,9.23,32.53,26.55,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:22:22Z,dry_run,COIN,10:15,103.0275,-1.1417,-1.1281,43.9,8.24,29.61,34.05,20,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:27:22Z,dry_run,KDP,10:20,36.225,0.1485,0.1481,39.65,29.99,10.69,71.26,90,True,True,none,holding,,,,,16.7
+2026-11-24T16:27:22Z,dry_run,TTWO,10:20,220.46,1.5827,1.9254,22.41,25.88,17.58,62.02,50,False,False,none,no trend entry (score 50),,,,,16.7
+2026-11-24T16:27:22Z,dry_run,MCHP,10:20,55.6,-1.0639,-1.1143,53.39,10.19,33.49,29.2,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:27:22Z,dry_run,TER,10:20,209.915,-4.298,-4.7857,50.96,12.36,29.81,36.53,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:27:22Z,dry_run,COIN,10:20,103.605,-1.065,-1.1155,44.11,10.08,27.82,39.91,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:32:22Z,dry_run,KDP,10:25,36.07,0.1342,0.1453,38.31,26.46,17.29,57.4,60,False,True,none,holding,,,,,16.7
+2026-11-24T16:32:22Z,dry_run,TTWO,10:25,221.0,1.5851,1.8573,23.08,31.24,16.14,63.79,50,False,False,none,no trend entry (score 50),,,,,16.7
+2026-11-24T16:32:22Z,dry_run,MCHP,10:25,55.5176,-1.0111,-1.0937,52.81,12.02,31.9,28.49,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:32:22Z,dry_run,TER,10:25,208.8003,-4.0735,-4.6433,50.1,12.5,28.42,34.32,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:32:22Z,dry_run,COIN,10:25,102.965,-1.0439,-1.1012,44.41,9.35,26.88,36.09,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:37:21Z,dry_run,KDP,10:30,36.06,0.1207,0.1404,35.84,24.22,22.52,56.63,60,False,True,none,holding,,,,,16.7
+2026-11-24T16:37:21Z,dry_run,TTWO,10:30,222.505,1.689,1.8237,24.12,32.49,14.71,68.23,50,False,True,buy,double bottom breakout above 221.09; ranked #1,8,222.505,limit,222.62,16.7
+2026-11-24T16:37:21Z,dry_run,MCHP,10:30,55.675,-0.9457,-1.0641,52.36,11.42,31.33,31.9,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:37:21Z,dry_run,TER,10:30,208.295,-3.8914,-4.4929,49.55,12.1,29.86,33.33,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:37:21Z,dry_run,COIN,10:30,102.78,-1.0303,-1.087,44.74,9.15,26.77,35.04,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:43:52Z,dry_run,TTWO,10:35,222.39,1.742,1.8073,25.1,31.67,14.29,67.55,60,False,True,none,holding,,,,,16.7
+2026-11-24T16:43:52Z,dry_run,KDP,10:35,35.965,0.1012,0.1326,33.72,21.68,24.56,49.83,30,False,True,none,holding,,,,,16.7
+2026-11-24T16:43:52Z,dry_run,MCHP,10:35,55.675,-0.8837,-1.028,51.95,11.11,30.5,31.9,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:43:52Z,dry_run,TER,10:35,206.96,-3.811,-4.3565,49.43,11.45,32.55,30.81,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:43:52Z,dry_run,COIN,10:35,102.33,-1.0437,-1.0783,45.45,8.73,29.77,32.57,50,False,False,none,no buy: below VWAP,,,,,16.7
+2026-11-24T16:49:14Z,dry_run,TTWO,10:40,222.01,1.7334,1.7925,25.18,30.15,17.62,65.23,60,False,True,none,holding,,,,,13.95
+2026-11-24T16:49:14Z,dry_run,KDP,10:40,35.905,0.08,0.122,32.01,20.27,24.67,46.07,30,False,False,sell,below VWAP,55,35.905,limit,35.86,13.95
+2026-11-24T16:49:14Z,dry_run,MCHP,10:40,56.11,-0.7903,-0.9805,50.0,16.88,27.89,40.93,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T16:49:14Z,dry_run,TER,10:40,209.03,-3.5394,-4.1931,48.67,13.35,30.28,38.57,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T16:49:14Z,dry_run,COIN,10:40,103.12,-0.9793,-1.0585,45.1,11.58,27.42,40.51,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T16:54:17Z,dry_run,TTWO,10:45,222.59,1.7531,1.7846,25.39,29.8,16.75,67.09,60,False,True,none,holding,,,,,13.95
+2026-11-24T16:54:17Z,dry_run,KDP,10:45,35.945,0.0656,0.1108,30.43,19.28,23.46,48.84,30,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T16:54:17Z,dry_run,MCHP,10:45,56.52,-0.6754,-0.9194,47.04,21.78,25.89,47.94,50,False,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T16:54:17Z,dry_run,TER,10:45,210.77,-3.1475,-3.984,46.77,18.0,28.18,44.23,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T16:54:17Z,dry_run,COIN,10:45,103.2,-0.9113,-1.0291,44.63,11.68,26.28,41.26,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T16:59:15Z,dry_run,TTWO,10:50,221.93,1.6959,1.7669,25.7,29.31,15.87,62.97,60,False,True,none,holding,,,,,13.95
+2026-11-24T16:59:15Z,dry_run,KDP,10:50,35.965,0.0552,0.0997,29.12,18.11,23.11,50.22,30,False,False,none,no trend entry (score 30),,,,,13.95
+2026-11-24T16:59:15Z,dry_run,MCHP,10:50,56.51,-0.5785,-0.8513,43.97,22.9,24.79,47.79,50,False,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T16:59:15Z,dry_run,TER,10:50,210.24,-2.8468,-3.7565,44.78,18.3,26.82,42.93,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T16:59:15Z,dry_run,COIN,10:50,103.29,-0.8405,-0.9914,43.75,13.06,25.54,42.15,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:04:15Z,dry_run,TTWO,10:55,221.555,1.6019,1.7339,25.3,28.09,18.69,60.69,60,False,True,none,holding,,,,,13.95
+2026-11-24T17:04:15Z,dry_run,KDP,10:55,35.915,0.0425,0.0882,27.62,18.64,21.94,46.83,30,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:04:15Z,dry_run,MCHP,10:55,56.32,-0.5112,-0.7832,41.43,21.55,25.56,44.93,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:04:15Z,dry_run,TER,10:55,209.51,-2.6371,-3.5326,43.12,17.25,26.74,41.14,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:04:15Z,dry_run,COIN,10:55,102.71,-0.8217,-0.9575,43.49,12.2,28.52,38.14,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:09:14Z,dry_run,TTWO,11:00,223.2,1.6412,1.7154,25.79,32.44,16.63,66.43,60,False,True,none,holding,,,,,13.95
+2026-11-24T17:09:14Z,dry_run,KDP,11:00,35.99,0.038,0.0782,26.35,17.49,21.31,52.06,30,False,False,none,no trend entry (score 30),,,,,13.95
+2026-11-24T17:09:14Z,dry_run,MCHP,11:00,56.0901,-0.4709,-0.7208,39.42,20.29,26.5,41.69,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:09:14Z,dry_run,TER,11:00,209.495,-2.4439,-3.3149,41.58,16.55,25.66,41.1,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:09:14Z,dry_run,COIN,11:00,102.8,-0.7904,-0.9241,43.27,11.62,27.36,39.11,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:14:14Z,dry_run,TTWO,11:05,223.38,1.6676,1.7058,26.54,34.02,15.92,67.0,60,False,True,none,holding,,,,,13.95
+2026-11-24T17:14:14Z,dry_run,KDP,11:05,36.105,0.0432,0.0712,25.25,24.25,19.47,58.77,60,False,False,none,no trend entry (score 60),,,,,13.95
+2026-11-24T17:14:14Z,dry_run,MCHP,11:05,56.79,-0.3782,-0.6523,36.66,23.84,23.47,52.85,80,True,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:14:14Z,dry_run,TER,11:05,212.38,-2.0345,-3.0588,38.81,21.67,22.9,50.54,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:14:14Z,dry_run,COIN,11:05,103.8,-0.6772,-0.8747,41.35,17.69,24.61,48.7,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:19:15Z,dry_run,TTWO,11:10,223.635,1.6897,1.7026,27.23,32.92,15.4,67.83,60,False,True,none,holding,,,,,13.95
+2026-11-24T17:19:15Z,dry_run,KDP,11:10,36.14,0.0496,0.0668,24.7,26.8,18.81,60.57,50,False,False,none,no trend entry (score 50),,,,,13.95
+2026-11-24T17:19:15Z,dry_run,MCHP,11:10,56.86,-0.2956,-0.5809,34.45,25.28,22.54,53.81,80,True,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:19:15Z,dry_run,TER,11:10,212.685,-1.6663,-2.7803,36.07,22.27,22.09,51.43,80,True,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:19:15Z,dry_run,COIN,11:10,103.88,-0.5743,-0.8146,38.76,21.27,23.54,49.39,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:24:14Z,dry_run,TTWO,11:15,223.1,1.645,1.6911,27.04,30.77,18.68,64.18,60,False,True,none,holding,,,,,13.95
+2026-11-24T17:24:14Z,dry_run,KDP,11:15,36.135,0.0536,0.0642,24.19,26.07,18.3,60.17,50,False,False,none,no trend entry (score 50),,,,,13.95
+2026-11-24T17:24:14Z,dry_run,MCHP,11:15,56.55,-0.2523,-0.5152,32.18,23.56,24.85,49.08,50,False,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:24:14Z,dry_run,TER,11:15,211.565,-1.4481,-2.5139,33.82,20.78,22.79,48.03,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:24:14Z,dry_run,COIN,11:15,103.285,-0.5346,-0.7586,37.24,19.75,28.18,44.6,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:29:15Z,dry_run,TTWO,11:20,223.6875,1.6382,1.6805,26.89,29.77,17.88,66.32,60,False,True,none,holding,,,,,13.95
+2026-11-24T17:29:15Z,dry_run,KDP,11:20,36.125,0.0553,0.0624,23.87,26.23,17.56,59.31,50,False,False,none,no trend entry (score 50),,,,,13.95
+2026-11-24T17:29:15Z,dry_run,MCHP,11:20,56.795,-0.1959,-0.4513,30.07,22.51,23.74,52.62,50,False,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:29:15Z,dry_run,TER,11:20,212.0175,-1.2246,-2.256,31.86,19.81,22.49,49.48,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:29:15Z,dry_run,COIN,11:20,103.35,-0.4923,-0.7053,36.1,18.74,28.86,45.23,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:34:15Z,dry_run,TTWO,11:25,223.41,1.592,1.6628,26.83,29.33,17.2,64.36,60,False,True,none,holding,,,,,13.95
+2026-11-24T17:34:15Z,dry_run,KDP,11:25,36.065,0.0513,0.0602,22.88,24.72,20.25,54.32,50,False,False,none,no trend entry (score 50),,,,,13.95
+2026-11-24T17:34:15Z,dry_run,MCHP,11:25,56.965,-0.136,-0.3883,28.28,25.23,22.83,54.96,80,True,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:34:15Z,dry_run,TER,11:25,214.3525,-0.8493,-1.9747,30.15,24.22,20.66,56.28,80,True,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:34:15Z,dry_run,COIN,11:25,103.65,-0.4296,-0.6502,34.67,20.15,27.82,48.13,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:39:14Z,dry_run,TTWO,11:30,224.06,1.5895,1.6481,27.01,30.09,16.41,66.83,60,False,True,none,holding,,,,,13.95
+2026-11-24T17:39:14Z,dry_run,KDP,11:30,36.145,0.0539,0.0589,22.26,24.94,18.75,59.25,50,False,False,none,no trend entry (score 50),,,,,13.95
+2026-11-24T17:39:14Z,dry_run,MCHP,11:30,57.12,-0.0751,-0.3256,27.16,27.91,21.69,57.05,80,True,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:39:14Z,dry_run,TER,11:30,215.131,-0.4834,-1.6764,29.11,26.93,19.67,58.3,80,True,False,none,trend up but close not above opening-range high,,,,,13.95
+2026-11-24T17:39:14Z,dry_run,COIN,11:30,104.035,-0.3448,-0.5891,32.31,25.17,26.03,51.67,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:44:14Z,dry_run,TTWO,11:35,225.68,1.6987,1.6583,28.22,37.31,14.53,72.04,90,True,True,none,holding,,,,,13.95
+2026-11-24T17:44:14Z,dry_run,KDP,11:35,36.175,0.0578,0.0587,21.97,25.89,17.88,60.95,50,False,False,none,no trend entry (score 50),,,,,13.95
+2026-11-24T17:44:14Z,dry_run,MCHP,11:35,57.045,-0.0325,-0.267,25.9,26.6,21.94,55.7,80,True,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:44:14Z,dry_run,TER,11:35,215.255,-0.1814,-1.3774,28.21,26.33,18.86,58.63,80,True,False,none,trend up but close not above opening-range high,,,,,13.95
+2026-11-24T17:44:14Z,dry_run,COIN,11:35,103.93,-0.2829,-0.5279,30.18,23.87,25.1,50.66,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:49:16Z,dry_run,TTWO,11:40,225.3,1.7346,1.6735,29.53,37.23,13.6,69.29,90,True,True,none,holding,,,,,13.95
+2026-11-24T17:49:16Z,dry_run,KDP,11:40,36.19,0.0613,0.0592,22.0,27.06,17.18,61.8,80,True,True,buy,trend entry (score 80); ranked #1,55,36.19,limit,36.21,13.95
+2026-11-24T17:49:16Z,dry_run,MCHP,11:40,57.25,0.0175,-0.2101,25.1,28.12,20.91,58.58,90,True,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:49:16Z,dry_run,TER,11:40,216.45,0.1527,-1.0714,28.04,29.91,17.63,61.74,90,True,False,none,trend up but close not above opening-range high,,,,,13.95
+2026-11-24T17:49:16Z,dry_run,COIN,11:40,104.14,-0.2143,-0.4652,28.16,24.97,24.04,52.66,80,True,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:54:17Z,dry_run,TTWO,11:45,224.811,1.7039,1.6796,29.75,34.2,17.38,65.81,90,True,True,none,holding,,,,,13.95
+2026-11-24T17:54:17Z,dry_run,KDP,11:45,36.1787,0.0625,0.0599,21.67,25.61,18.04,60.72,80,True,True,none,holding,,,,,13.95
+2026-11-24T17:54:17Z,dry_run,MCHP,11:45,57.215,0.0538,-0.1573,24.04,26.05,21.21,57.89,80,True,False,none,no buy: trend fade,,,,,13.95
+2026-11-24T17:54:17Z,dry_run,TER,11:45,215.89,0.368,-0.7835,27.64,27.81,17.59,59.48,90,True,False,none,trend up but close not above opening-range high,,,,,13.95
+2026-11-24T17:54:17Z,dry_run,COIN,11:45,103.585,-0.2025,-0.4126,26.69,22.74,26.47,47.2,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T17:59:15Z,dry_run,TTWO,11:50,225.035,1.6783,1.6793,29.95,32.58,16.55,66.64,60,False,True,none,holding,,,,,13.95
+2026-11-24T17:59:15Z,dry_run,KDP,11:50,36.1897,0.0636,0.0606,21.36,24.67,17.38,61.43,80,True,True,none,holding,,,,,13.95
+2026-11-24T17:59:15Z,dry_run,MCHP,11:50,57.125,0.0744,-0.111,23.06,24.87,20.25,56.06,80,True,False,none,no buy: trend fade,,,,,13.95
+2026-11-24T17:59:15Z,dry_run,TER,11:50,213.495,0.3414,-0.5585,26.01,24.96,22.71,50.9,90,True,False,none,no buy: below opening range,,,,,13.95
+2026-11-24T17:59:15Z,dry_run,COIN,11:50,103.46,-0.2009,-0.3703,25.64,21.54,27.42,46.05,50,False,False,none,no buy: below VWAP,,,,,13.95
+2026-11-24T18:04:15Z,dry_run,TTWO,11:55,225.04,1.6395,1.6714,30.24,32.26,15.88,66.66,60,False,True,none,holding,,,,,13.95
+2026-11-24T18:04:15Z,dry_run,KDP,11:55,36.15,0.0606,0.0606,20.88,23.5,17.5,57.41,50,False,True,none,holding,,,,,13.95
+2026-11-24T18:04:15Z,dry_run,MCHP,11:55,57.415,0.1128,-0.0662,22.79,27.55,18.62,60.4,80,True,False,none,no buy: trend fade,,,,,13.95
+2026-11-24T18:04:15Z,dry_run,TER,11:55,214.39,0.3881,-0.3692,24.49,23.33,21.22,53.59,80,True,False,none,no buy: trend fade,,,,,13.95
+2026-11-24T18:04:15Z,dry_run,COIN,11:55,103.38,-0.2037,-0.337,24.67,20.8,26.47,45.28,40,False,False,none,no buy: trend fade,,,,,13.95
+2026-11-24T18:09:14Z,dry_run,TTWO,12:00,224.15,1.5195,1.641,29.67,30.25,19.27,59.99,60,False,True,none,holding,,,,,10.92
+2026-11-24T18:09:14Z,dry_run,KDP,12:00,36.135,0.0563,0.0597,20.14,22.81,18.46,55.92,50,False,False,sell,trend fade,55,36.135,limit,36.09,10.92
+2026-11-24T18:09:14Z,dry_run,MCHP,12:00,57.15,0.1205,-0.0289,22.59,25.82,17.2,55.05,80,True,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:09:14Z,dry_run,TER,12:00,213.3841,0.34,-0.2274,22.9,22.09,21.08,50.25,80,True,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:09:14Z,dry_run,COIN,12:00,103.49,-0.1948,-0.3085,23.42,21.59,24.97,46.6,40,False,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:14:14Z,dry_run,TTWO,12:05,223.485,1.3551,1.5838,28.15,28.14,23.77,55.51,60,False,True,none,holding,,,,,10.92
+2026-11-24T18:14:14Z,dry_run,KDP,12:05,36.1,0.0495,0.0577,18.88,21.55,20.46,52.49,40,False,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:14:14Z,dry_run,MCHP,12:05,57.08,0.1196,0.0008,22.29,24.26,16.73,53.69,80,True,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:14:14Z,dry_run,TER,12:05,213.71,0.3244,-0.117,21.43,21.15,20.19,51.31,80,True,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:14:14Z,dry_run,COIN,12:05,103.31,-0.2,-0.2868,22.43,20.58,24.94,44.7,40,False,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:19:15Z,dry_run,TTWO,12:10,223.77,1.2335,1.5138,26.74,26.9,22.72,56.99,60,False,True,none,holding,,,,,10.92
+2026-11-24T18:19:15Z,dry_run,KDP,12:10,36.055,0.04,0.0542,18.33,20.13,25.18,48.39,10,False,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:19:15Z,dry_run,MCHP,12:10,57.07,0.1167,0.024,21.85,23.62,17.07,53.49,80,True,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:19:15Z,dry_run,TER,12:10,213.72,0.3094,-0.0317,19.92,20.36,20.46,51.35,40,False,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:19:15Z,dry_run,COIN,12:10,103.3,-0.2026,-0.27,21.81,19.8,26.09,44.6,40,False,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:24:15Z,dry_run,TTWO,12:15,223.53,1.1051,1.432,25.4,26.02,22.18,55.32,60,False,True,none,holding,,,,,10.92
+2026-11-24T18:24:15Z,dry_run,KDP,12:15,36.045,0.0314,0.0496,17.82,19.29,24.13,47.5,10,False,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:24:15Z,dry_run,MCHP,12:15,57.24,0.1266,0.0445,21.87,25.0,15.92,56.49,80,True,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:24:15Z,dry_run,TER,12:15,214.295,0.3399,0.0426,19.17,23.22,19.2,53.37,70,False,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:24:15Z,dry_run,COIN,12:15,103.39,-0.1951,-0.255,21.02,20.1,24.98,45.87,40,False,False,none,no buy: trend fade,,,,,10.92
+2026-11-24T18:29:14Z,dry_run,TTWO,12:20,223.65,1.0015,1.3459,24.35,26.37,21.26,56.02,50,False,False,sell,trend fade,8,223.65,limit,223.42,20.08
+2026-11-24T18:29:14Z,dry_run,KDP,12:20,36.07,0.0262,0.0449,17.24,19.0,23.09,49.98,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:29:14Z,dry_run,MCHP,12:20,57.37,0.1434,0.0643,22.13,25.45,15.11,58.69,80,True,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:29:14Z,dry_run,TER,12:20,215.045,0.4198,0.118,18.62,22.79,18.11,55.95,70,False,False,none,no trend entry (score 70),,,,,20.08
+2026-11-24T18:29:14Z,dry_run,COIN,12:20,103.466,-0.181,-0.2402,19.73,22.01,23.3,46.97,30,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:34:14Z,dry_run,TTWO,12:25,223.57,0.9025,1.2572,23.38,25.62,20.65,55.4,50,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:34:14Z,dry_run,KDP,12:25,36.065,0.0215,0.0402,16.96,18.15,23.73,49.47,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:34:14Z,dry_run,MCHP,12:25,57.375,0.1552,0.0825,22.54,25.91,14.63,58.78,80,True,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:34:14Z,dry_run,TER,12:25,215.6,0.5218,0.1988,18.45,24.29,17.5,57.81,70,False,False,none,no trend entry (score 70),,,,,20.08
+2026-11-24T18:34:14Z,dry_run,COIN,12:25,103.74,-0.146,-0.2213,18.4,22.65,22.13,50.87,60,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T18:39:15Z,dry_run,TTWO,12:30,223.6075,0.8176,1.1693,21.78,24.22,23.74,55.65,50,False,False,none,no trend entry (score 50),,,,,20.08
+2026-11-24T18:39:15Z,dry_run,KDP,12:30,36.0,0.0123,0.0347,17.19,16.66,25.07,43.38,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:39:15Z,dry_run,MCHP,12:30,57.52,0.1743,0.1008,23.21,27.11,13.97,61.3,80,True,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T18:39:15Z,dry_run,TER,12:30,216.605,0.676,0.2942,19.0,28.08,16.43,61.02,70,False,False,none,no trend entry (score 70),,,,,20.08
+2026-11-24T18:39:15Z,dry_run,COIN,12:30,103.7205,-0.1184,-0.2008,17.42,22.73,20.71,50.59,60,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T18:44:15Z,dry_run,TTWO,12:35,223.49,0.7325,1.0819,20.3,23.25,22.79,54.63,50,False,False,none,no trend entry (score 50),,,,,20.08
+2026-11-24T18:44:15Z,dry_run,KDP,12:35,35.945,0.0007,0.0279,18.34,15.39,30.78,39.0,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:44:15Z,dry_run,MCHP,12:35,57.58,0.1921,0.1191,23.84,25.73,13.25,62.32,80,True,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T18:44:15Z,dry_run,TER,12:35,216.83,0.8071,0.3968,19.55,27.29,15.79,61.72,70,False,False,none,no trend entry (score 70),,,,,20.08
+2026-11-24T18:44:15Z,dry_run,COIN,12:35,104.01,-0.0724,-0.1751,16.91,23.81,19.38,54.65,60,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T18:49:15Z,dry_run,TTWO,12:40,223.36,0.647,0.995,19.05,23.17,21.91,53.46,40,False,False,none,no trend entry (score 40),,,,,20.08
+2026-11-24T18:49:15Z,dry_run,KDP,12:40,35.875,-0.0141,0.0195,19.99,14.23,34.41,34.25,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:49:15Z,dry_run,MCHP,12:40,57.49,0.1967,0.1346,24.78,27.4,12.59,59.76,80,True,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:49:15Z,dry_run,TER,12:40,216.21,0.8511,0.4877,20.23,27.16,14.94,58.59,80,True,False,none,trend up but close not above opening-range high,,,,,20.08
+2026-11-24T18:49:15Z,dry_run,COIN,12:40,103.71,-0.0595,-0.152,16.48,22.51,18.09,50.06,60,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T18:54:15Z,dry_run,TTWO,12:45,223.17,0.5575,0.9075,17.8,22.29,23.03,51.72,10,False,False,none,no trend entry (score 10),,,,,20.08
+2026-11-24T18:54:15Z,dry_run,KDP,12:45,35.96,-0.0187,0.0118,21.07,14.99,31.13,43.27,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T18:54:15Z,dry_run,MCHP,12:45,57.35,0.1868,0.1451,24.84,26.12,15.5,55.91,80,True,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:54:15Z,dry_run,TER,12:45,216.11,0.8679,0.5637,20.63,25.97,15.3,58.08,80,True,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:54:15Z,dry_run,COIN,12:45,103.6754,-0.0514,-0.1319,15.87,21.34,18.17,49.54,60,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:59:14Z,dry_run,TTWO,12:50,222.665,0.4408,0.8141,17.2,20.75,25.02,47.31,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:59:14Z,dry_run,KDP,12:50,35.92,-0.0253,0.0044,22.06,14.26,29.62,40.46,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T18:59:14Z,dry_run,MCHP,12:50,57.18,0.1634,0.1487,23.96,24.87,19.3,51.57,80,True,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:59:14Z,dry_run,TER,12:50,215.33,0.809,0.6128,20.35,24.92,17.78,54.11,80,True,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T18:59:14Z,dry_run,COIN,12:50,103.48,-0.0601,-0.1175,14.83,20.46,19.96,46.61,60,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:04:15Z,dry_run,TTWO,12:55,221.67,0.2649,0.7043,17.64,18.94,30.54,40.07,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:04:15Z,dry_run,KDP,12:55,35.915,-0.0306,-0.0026,23.28,13.55,30.91,40.11,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:04:15Z,dry_run,MCHP,12:55,57.1,0.1368,0.1463,22.71,24.01,21.11,49.61,50,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:04:15Z,dry_run,TER,12:55,215.205,0.7436,0.6389,19.77,24.22,18.93,53.48,70,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:04:15Z,dry_run,COIN,12:55,103.2,-0.0886,-0.1117,14.21,19.51,22.1,42.71,30,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:09:15Z,dry_run,TTWO,13:00,222.16,0.1632,0.5961,18.12,17.6,28.89,44.57,10,False,False,none,no trend entry (score 10),,,,,20.08
+2026-11-24T19:09:15Z,dry_run,KDP,13:00,35.87,-0.038,-0.0097,24.68,12.5,31.28,37.0,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:09:15Z,dry_run,MCHP,13:00,57.0495,0.1104,0.1392,21.74,24.06,20.04,48.37,50,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:09:15Z,dry_run,TER,13:00,214.56,0.6324,0.6376,18.88,22.93,19.8,50.23,40,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:09:15Z,dry_run,COIN,13:00,103.234,-0.1071,-0.1108,13.85,18.48,22.18,43.33,30,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:14:18Z,dry_run,TTWO,13:05,222.23,0.0873,0.4943,17.93,19.72,26.91,45.2,10,False,False,none,no trend entry (score 10),,,,,20.08
+2026-11-24T19:14:18Z,dry_run,KDP,13:05,35.855,-0.0445,-0.0166,26.14,11.87,31.38,36.0,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:14:18Z,dry_run,MCHP,13:05,57.135,0.0953,0.1304,20.44,22.93,21.32,50.63,50,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:14:18Z,dry_run,TER,13:05,215.095,0.5808,0.6263,17.69,21.53,20.6,52.79,40,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:14:18Z,dry_run,COIN,13:05,103.34,-0.112,-0.1111,13.38,17.94,20.75,45.32,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:19:17Z,dry_run,TTWO,13:10,222.8,0.0722,0.4099,17.59,19.48,25.37,50.19,10,False,False,none,no trend entry (score 10),,,,,20.08
+2026-11-24T19:19:17Z,dry_run,KDP,13:10,35.925,-0.0435,-0.022,26.82,13.73,28.93,43.67,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:19:17Z,dry_run,MCHP,13:10,57.15,0.0835,0.121,19.37,23.03,20.65,51.03,40,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:19:17Z,dry_run,TER,13:10,215.71,0.5828,0.6176,17.01,23.0,19.55,55.62,40,False,False,none,no trend entry (score 40),,,,,20.08
+2026-11-24T19:19:17Z,dry_run,COIN,13:10,103.44,-0.1066,-0.1102,12.71,18.21,19.74,47.2,30,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:25:46Z,dry_run,TTWO,13:20,223.2899,0.0968,0.293,15.26,22.17,22.5,54.26,10,False,False,none,no trend entry (score 10),,,,,20.08
+2026-11-24T19:25:46Z,dry_run,KDP,13:20,35.935,-0.0394,-0.0286,26.88,15.55,27.5,44.68,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:25:46Z,dry_run,MCHP,13:20,57.38,0.0922,0.1095,19.04,25.63,18.02,57.01,40,False,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T19:25:46Z,dry_run,TER,13:20,216.115,0.6507,0.6284,17.2,25.21,17.08,56.68,70,False,False,none,no trend entry (score 70),,,,,20.08
+2026-11-24T19:25:46Z,dry_run,COIN,13:20,103.6824,-0.0622,-0.0962,12.24,20.79,17.26,51.56,60,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:32:36Z,dry_run,TTWO,13:25,223.23,0.1112,0.2567,14.22,21.81,22.08,53.67,10,False,False,none,no trend entry (score 10),,,,,20.08
+2026-11-24T19:32:36Z,dry_run,KDP,13:25,35.92,-0.0385,-0.0306,26.94,15.07,26.64,43.32,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:32:36Z,dry_run,MCHP,13:25,57.4,0.0981,0.1073,19.24,26.99,17.28,57.52,40,False,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T19:32:36Z,dry_run,TER,13:25,215.73,0.6177,0.6263,17.27,24.32,16.87,54.43,40,False,False,none,no trend entry (score 40),,,,,20.08
+2026-11-24T19:32:36Z,dry_run,COIN,13:25,103.55,-0.0559,-0.0881,12.03,19.99,16.6,49.01,60,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:37:36Z,dry_run,TTWO,13:30,222.295,0.0467,0.2147,14.35,19.94,27.59,45.39,10,False,False,none,no trend entry (score 10),,,,,20.08
+2026-11-24T19:37:36Z,dry_run,KDP,13:30,35.885,-0.0402,-0.0325,27.45,14.11,28.75,40.23,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:37:36Z,dry_run,MCHP,13:30,57.32,0.0952,0.1048,19.6,26.58,16.19,54.73,40,False,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T19:37:36Z,dry_run,TER,13:30,215.425,0.5606,0.6131,16.87,22.94,18.13,52.65,40,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:37:36Z,dry_run,COIN,13:30,103.45,-0.0583,-0.0822,11.39,19.25,18.09,47.11,60,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:42:35Z,dry_run,TTWO,13:35,221.72,-0.0502,0.1617,15.11,18.73,31.22,41.18,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:42:35Z,dry_run,KDP,13:35,35.875,-0.0418,-0.0344,28.21,13.65,30.44,39.37,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:42:35Z,dry_run,MCHP,13:35,57.19,0.0815,0.1002,18.97,24.64,19.87,50.44,40,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:42:35Z,dry_run,TER,13:35,214.85,0.4636,0.5832,15.76,21.28,20.72,49.36,40,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:42:35Z,dry_run,COIN,13:35,103.21,-0.0787,-0.0815,11.38,17.61,22.1,42.82,30,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:47:37Z,dry_run,TTWO,13:40,221.855,-0.1148,0.1064,16.23,17.41,32.82,42.53,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:47:37Z,dry_run,KDP,13:40,35.86,-0.0438,-0.0363,29.06,13.18,30.77,38.05,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:47:37Z,dry_run,MCHP,13:40,57.28,0.077,0.0955,18.38,23.65,19.08,53.18,40,False,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T19:47:37Z,dry_run,TER,13:40,215.05,0.3982,0.5462,14.73,20.61,20.07,50.52,40,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:47:37Z,dry_run,COIN,13:40,103.34,-0.0834,-0.0819,11.38,16.86,21.16,45.7,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:52:35Z,dry_run,TTWO,13:45,221.33,-0.206,0.0439,17.53,15.96,32.74,38.8,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:52:35Z,dry_run,KDP,13:45,35.8,-0.0497,-0.039,30.46,11.86,34.35,33.26,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:52:35Z,dry_run,MCHP,13:45,57.195,0.0658,0.0896,17.99,23.78,18.32,50.35,40,False,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T19:52:35Z,dry_run,TER,13:45,214.795,0.3221,0.5014,13.87,20.37,19.31,48.98,40,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:52:35Z,dry_run,COIN,13:45,103.21,-0.0965,-0.0848,11.25,16.79,20.37,43.35,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:57:36Z,dry_run,TTWO,13:50,220.73,-0.323,-0.0295,19.1,14.9,34.39,35.03,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:57:36Z,dry_run,KDP,13:50,35.755,-0.0573,-0.0426,32.21,10.92,37.57,30.18,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T19:57:36Z,dry_run,MCHP,13:50,56.88,0.0312,0.0779,17.36,21.51,25.82,41.54,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:57:36Z,dry_run,TER,13:50,213.88,0.1858,0.4383,13.46,19.06,22.47,43.84,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T19:57:36Z,dry_run,COIN,13:50,103.15,-0.1104,-0.0899,11.56,16.11,22.04,42.27,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:03:05Z,dry_run,TTWO,13:55,219.54,-0.5059,-0.1248,21.32,13.33,40.17,29.0,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:03:05Z,dry_run,KDP,13:55,35.74,-0.0638,-0.0469,34.05,10.48,39.44,29.21,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:03:05Z,dry_run,MCHP,13:55,56.6,-0.0186,0.0586,17.98,19.4,33.12,35.58,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:03:05Z,dry_run,TER,13:55,212.94,0.002,0.351,13.95,17.93,27.08,39.27,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:03:05Z,dry_run,COIN,13:55,103.035,-0.1293,-0.0978,12.0,15.47,22.16,40.2,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:07:35Z,dry_run,TTWO,14:00,219.38,-0.6562,-0.231,23.59,12.79,41.76,28.3,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:07:35Z,dry_run,KDP,14:00,35.765,-0.0662,-0.0507,34.71,14.16,35.77,33.07,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:07:35Z,dry_run,MCHP,14:00,56.36,-0.0766,0.0316,19.34,17.44,37.9,31.42,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:07:35Z,dry_run,TER,14:00,212.3,-0.1932,0.2422,15.23,16.34,31.6,36.49,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:07:35Z,dry_run,COIN,14:00,103.03,-0.143,-0.1068,12.82,14.54,23.43,40.1,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:12:34Z,dry_run,TTWO,14:05,219.57,-0.7513,-0.3351,25.83,12.05,41.47,30.46,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:12:34Z,dry_run,KDP,14:05,35.77,-0.0669,-0.054,35.32,13.58,34.29,33.85,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:12:34Z,dry_run,MCHP,14:05,56.31,-0.1252,0.0002,20.6,16.54,35.95,30.62,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:12:34Z,dry_run,TER,14:05,212.18,-0.3534,0.1231,16.42,15.43,29.84,35.97,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:12:34Z,dry_run,COIN,14:05,103.05,-0.1505,-0.1156,13.57,14.0,22.56,40.69,0,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:17:34Z,dry_run,TTWO,14:10,219.86,-0.7941,-0.4269,27.23,14.89,39.61,33.74,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:17:34Z,dry_run,KDP,14:10,35.825,-0.0623,-0.0556,34.52,19.13,31.28,41.84,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:17:34Z,dry_run,MCHP,14:10,56.63,-0.1362,-0.0271,20.86,19.88,32.59,41.01,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:17:34Z,dry_run,TER,14:10,213.12,-0.4,0.0185,17.22,15.59,27.48,42.79,0,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:17:34Z,dry_run,COIN,14:10,103.21,-0.1419,-0.1208,13.4,16.9,21.14,45.29,0,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:22:35Z,dry_run,TTWO,14:15,219.32,-0.8617,-0.5139,27.97,16.42,36.19,30.82,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:22:35Z,dry_run,KDP,14:15,35.655,-0.0716,-0.0588,35.17,15.34,39.07,29.84,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:22:35Z,dry_run,MCHP,14:15,56.235,-0.1749,-0.0566,21.36,17.33,30.76,34.2,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:22:35Z,dry_run,TER,14:15,212.64,-0.4701,-0.0793,17.45,17.08,25.9,40.42,0,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:22:35Z,dry_run,COIN,14:15,103.05,-0.1463,-0.1259,13.24,15.89,19.88,41.8,0,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:27:34Z,dry_run,TTWO,14:20,219.775,-0.8685,-0.5848,28.65,15.14,33.37,35.86,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:27:34Z,dry_run,KDP,14:20,35.6,-0.0824,-0.0635,36.59,13.41,46.21,27.13,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:27:34Z,dry_run,MCHP,14:20,56.25,-0.2019,-0.0857,21.88,16.47,29.63,34.64,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:27:34Z,dry_run,TER,14:20,212.16,-0.5581,-0.175,18.16,15.95,27.96,38.15,0,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:27:34Z,dry_run,COIN,14:20,103.09,-0.1449,-0.1297,13.13,15.03,19.02,42.98,0,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:32:34Z,dry_run,TTWO,14:25,220.6,-0.7982,-0.6275,27.78,21.25,29.63,43.84,20,False,False,none,no trend entry (score 20),,,,,20.08
+2026-11-24T20:32:34Z,dry_run,KDP,14:25,35.575,-0.0919,-0.0692,37.94,12.52,43.7,25.97,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:32:34Z,dry_run,MCHP,14:25,56.09,-0.2336,-0.1153,22.86,15.38,32.4,32.15,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:32:34Z,dry_run,TER,14:25,210.82,-0.7275,-0.2855,19.62,14.5,32.78,32.64,0,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:32:34Z,dry_run,COIN,14:25,102.46,-0.1924,-0.1422,14.8,12.9,27.73,31.96,0,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:37:34Z,dry_run,TTWO,14:30,220.34,-0.7547,-0.6529,26.97,19.99,27.87,42.06,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:37:34Z,dry_run,KDP,14:30,35.56,-0.0995,-0.0753,39.41,11.25,43.01,25.28,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:37:34Z,dry_run,MCHP,14:30,56.16,-0.2502,-0.1423,23.51,15.56,30.2,34.38,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:37:34Z,dry_run,TER,14:30,211.725,-0.7798,-0.3844,20.98,13.29,30.04,39.04,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:37:34Z,dry_run,COIN,14:30,102.21,-0.2473,-0.1633,16.96,11.68,30.76,28.8,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:42:35Z,dry_run,TTWO,14:35,220.52,-0.6977,-0.6619,26.42,18.79,27.76,43.76,20,False,False,none,no trend entry (score 20),,,,,20.08
+2026-11-24T20:42:35Z,dry_run,KDP,14:35,35.64,-0.098,-0.0798,39.69,15.32,38.77,35.24,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:42:35Z,dry_run,MCHP,14:35,56.175,-0.2591,-0.1656,24.34,14.5,30.19,34.87,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:42:35Z,dry_run,TER,14:35,212.22,-0.7723,-0.462,22.13,12.81,27.87,42.28,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:42:35Z,dry_run,COIN,14:35,102.24,-0.2852,-0.1876,19.33,10.92,32.89,29.7,0,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:47:36Z,dry_run,TTWO,14:40,220.35,-0.6586,-0.6612,25.75,18.4,25.9,42.49,50,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:47:36Z,dry_run,KDP,14:40,35.615,-0.0977,-0.0834,39.95,14.75,37.31,33.72,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:47:36Z,dry_run,MCHP,14:40,56.33,-0.2508,-0.1827,24.6,15.98,28.4,39.89,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:47:36Z,dry_run,TER,14:40,212.24,-0.7561,-0.5208,22.2,16.04,25.74,42.41,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:47:36Z,dry_run,COIN,14:40,102.105,-0.3224,-0.2146,21.39,10.86,31.14,27.99,10,False,False,none,no buy: trend fade,,,,,20.08
+2026-11-24T20:52:34Z,dry_run,TTWO,14:45,220.62,-0.5989,-0.6487,25.41,16.84,25.78,45.21,50,False,False,none,no trend entry (score 50),,,,,20.08
+2026-11-24T20:52:34Z,dry_run,KDP,14:45,35.675,-0.0915,-0.085,38.99,19.64,33.8,40.34,20,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:52:34Z,dry_run,MCHP,14:45,56.7,-0.2119,-0.1885,22.85,25.29,25.26,49.83,40,False,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T20:52:34Z,dry_run,TER,14:45,213.59,-0.6271,-0.542,21.32,19.17,23.33,50.67,10,False,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T20:52:34Z,dry_run,COIN,14:45,102.515,-0.3151,-0.2347,21.97,15.42,28.28,39.4,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:57:36Z,dry_run,TTWO,14:50,220.91,-0.5222,-0.6234,23.87,21.66,23.41,48.04,40,False,False,none,no trend entry (score 40),,,,,20.08
+2026-11-24T20:57:36Z,dry_run,KDP,14:50,35.71,-0.0828,-0.0846,37.31,22.79,31.16,43.87,50,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:57:36Z,dry_run,MCHP,14:50,56.61,-0.1862,-0.1881,22.19,29.26,22.22,47.76,70,True,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T20:57:36Z,dry_run,TER,14:50,213.58,-0.5197,-0.5376,20.01,22.39,21.07,50.61,70,True,False,none,no buy: below opening range,,,,,20.08
+2026-11-24T20:57:36Z,dry_run,COIN,14:50,102.33,-0.3206,-0.2519,21.36,19.45,25.53,36.58,10,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T21:02:36Z,dry_run,TTWO,14:55,220.35,-0.5009,-0.5989,23.27,19.19,26.23,43.37,40,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T21:02:36Z,dry_run,KDP,14:55,35.79,-0.0687,-0.0814,34.84,28.84,27.33,50.99,80,True,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T21:02:36Z,dry_run,MCHP,14:55,56.42,-0.1791,-0.1863,20.84,26.45,28.24,43.64,40,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T21:02:36Z,dry_run,TER,14:55,213.29,-0.4527,-0.5206,19.07,20.61,23.61,48.87,30,False,False,none,no buy: below VWAP,,,,,20.08
+2026-11-24T21:02:36Z,dry_run,COIN,14:55,102.38,-0.3173,-0.265,21.39,18.04,28.06,37.87,10,False,False,none,no buy: below VWAP,,,,,20.08

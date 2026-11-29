@@ -1,0 +1,9 @@
+setup,version,trades,win_rate,total,mar_jun,jul_oct,max_drawdown,qqq_exit_sells,qqq_exit_pnl,avg_hold_note
+"2 x $2,000",no filter (now),934,38.1,3754,2180,1574,-641,0,0,
+"2 x $2,000",pause buys only,767,39.1,3995,2492,1504,-446,0,0,
+"2 x $2,000",pause buys + sell ALL open positions,947,37.5,2494,1668,826,-795,427,973,
+"2 x $2,000",pause buys + sell LOSING positions,866,31.1,3122,2194,928,-559,267,-3094,
+"6 x $2,000",no filter (now),1469,38.1,6904,4947,1957,-842,0,0,
+"6 x $2,000",pause buys only,1280,38.6,6547,4789,1758,-777,0,0,
+"6 x $2,000",pause buys + sell ALL open positions,1475,38.6,4857,3689,1168,-935,574,2748,
+"6 x $2,000",pause buys + sell LOSING positions,1373,32.8,5530,4210,1320,-701,326,-4277,

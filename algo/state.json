@@ -1,0 +1,342 @@
+{
+ "day": "2026-11-04",
+ "positions": {},
+ "last_bar": {
+  "NVDA": "2026-10-27T19:55:00Z",
+  "AAPL": "2026-10-27T19:55:00Z",
+  "GOOGL": "2026-10-27T19:55:00Z",
+  "MSFT": "2026-10-27T19:55:00Z",
+  "AMZN": "2026-11-03T20:55:00Z",
+  "META": "2026-10-27T19:55:00Z",
+  "AVGO": "2026-10-27T19:55:00Z",
+  "TSLA": "2026-10-30T19:55:00Z",
+  "MU": "2026-10-30T19:55:00Z",
+  "AMD": "2026-10-30T19:55:00Z",
+  "ASML": "2026-10-27T19:55:00Z",
+  "INTC": "2026-10-27T19:55:00Z",
+  "PLTR": "2026-10-27T19:55:00Z",
+  "CSCO": "2026-10-30T19:55:00Z",
+  "COST": "2026-10-27T19:55:00Z",
+  "AMAT": "2026-10-27T19:55:00Z",
+  "LRCX": "2026-10-27T19:55:00Z",
+  "PANW": "2026-10-30T19:55:00Z",
+  "NFLX": "2026-10-27T19:55:00Z",
+  "ARM": "2026-10-30T19:55:00Z",
+  "CRWD": "2026-10-27T19:55:00Z",
+  "TXN": "2026-10-27T19:55:00Z",
+  "KLAC": "2026-10-27T19:55:00Z",
+  "AZN": "2026-10-27T19:55:00Z",
+  "MRVL": "2026-10-30T19:55:00Z",
+  "SNDK": "2026-10-30T19:55:00Z",
+  "AMGN": "2026-10-27T19:55:00Z",
+  "LIN": "2026-10-27T19:55:00Z",
+  "SHOP": "2026-10-27T19:55:00Z",
+  "ADI": "2026-10-27T19:55:00Z",
+  "IREN": "2026-10-27T19:55:00Z",
+  "SMCI": "2026-10-27T19:55:00Z",
+  "NBIS": "2026-10-30T19:55:00Z",
+  "GEHC": "2026-11-04T20:55:00Z",
+  "ADP": "2026-11-03T20:55:00Z",
+  "PAYX": "2026-11-04T20:55:00Z",
+  "EXC": "2026-11-04T20:55:00Z",
+  "MDLZ": "2026-11-03T20:55:00Z",
+  "CSGP": "2026-11-03T20:55:00Z",
+  "CEG": "2026-11-03T20:55:00Z",
+  "BKR": "2026-11-02T19:00:00Z",
+  "TMUS": "2026-11-03T20:55:00Z",
+  "BKNG": "2026-11-03T20:55:00Z",
+  "CCI": "2026-11-04T20:55:00Z",
+  "KR": "2026-11-04T20:55:00Z",
+  "ACGL": "2026-11-04T20:55:00Z",
+  "WEC": "2026-11-04T20:55:00Z",
+  "KHC": "2026-11-04T20:55:00Z",
+  "ED": "2026-11-04T20:55:00Z",
+  "CCL": "2026-11-04T20:55:00Z"
+ },
+ "realized": 12.519600000000466,
+ "halted": null,
+ "trades": [
+  {
+   "symbol": "CCI",
+   "buy_time": "11-04 8:55",
+   "buy_price": 91.2199,
+   "sell_time": "11-04 9:16",
+   "sell_price": 90.13,
+   "qty": 21.0,
+   "return_pct": -1.1948,
+   "pnl": -22.89,
+   "sold_by": "stop order",
+   "position": {
+    "qty": 21.0,
+    "price": 91.2199,
+    "bought": "11-04 8:55",
+    "peak": 91.2199,
+    "stop": 90.19329636011476,
+    "limit": 91.3,
+    "filled": true,
+    "order_id": "6aeb47af-9472-4f34-be30-4ddce5ddd885"
+   },
+   "order_id": "6aeb47c3-67dd-4ec6-87ac-b43a8cefa649"
+  },
+  {
+   "symbol": "KHC",
+   "buy_time": "11-04 9:00",
+   "buy_price": 25.9499,
+   "sell_time": "11-04 9:21",
+   "sell_price": 25.63,
+   "qty": 77.0,
+   "return_pct": -1.2328,
+   "pnl": -24.63,
+   "sold_by": "stop order",
+   "position": {
+    "qty": 77.0,
+    "price": 25.9499,
+    "bought": "11-04 9:00",
+    "peak": 25.9499,
+    "stop": 25.636125947388404,
+    "limit": 25.98,
+    "filled": true,
+    "order_id": "6aeb48d7-f501-4390-9ed6-b78708c4ddb2"
+   },
+   "order_id": "6aeb48e6-88a8-491e-a5c8-e0c5a55280ed"
+  },
+  {
+   "symbol": "PAYX",
+   "buy_time": "11-04 9:15",
+   "buy_price": 118.3299,
+   "sell_time": "11-04 10:11",
+   "sell_price": 118.81,
+   "qty": 16.0,
+   "return_pct": 0.4057,
+   "pnl": 7.68,
+   "sold_by": "stop order",
+   "position": {
+    "qty": 16.0,
+    "price": 118.3299,
+    "bought": "11-04 9:15",
+    "peak": 119.825,
+    "stop": 118.93,
+    "limit": 118.47,
+    "filled": true,
+    "order_id": "6aeb4c60-9da5-4a6d-a2f5-9b86a52b91ea",
+    "stop_gap": 0.8478900640989622,
+    "stop_moves": [
+     [
+      "2026-11-04T15:51:36Z",
+      117.48,
+      118.93
+     ]
+    ]
+   },
+   "order_id": "6aeb54a0-d269-421d-9b51-61b41d34a0be"
+  },
+  {
+   "symbol": "ED",
+   "buy_time": "11-04 9:20",
+   "buy_price": 118.4606,
+   "sell_time": "11-04 10:56",
+   "sell_price": 120.06,
+   "qty": 16.0,
+   "return_pct": 1.3502,
+   "pnl": 25.59,
+   "sold_by": "stop order",
+   "position": {
+    "qty": 16.0,
+    "price": 118.4606,
+    "bought": "11-04 9:20",
+    "peak": 120.76,
+    "stop": 120.07,
+    "limit": 118.55,
+    "filled": true,
+    "order_id": "6aeb4d8e-38f3-4475-99a9-2e420826956a",
+    "stop_gap": 0.6819582180131079,
+    "stop_moves": [
+     [
+      "2026-11-04T15:56:40Z",
+      117.77,
+      119.14
+     ],
+     [
+      "2026-11-04T16:01:36Z",
+      119.14,
+      119.8
+     ],
+     [
+      "2026-11-04T16:06:37Z",
+      119.8,
+      120.07
+     ]
+    ]
+   },
+   "order_id": "6aeb581d-9fed-4591-b07f-1dfd5673b977"
+  },
+  {
+   "symbol": "GEHC",
+   "buy_time": "11-04 10:10",
+   "buy_price": 85.9699,
+   "sell_time": "11-04 13:35",
+   "sell_price": 87.0401,
+   "qty": 23.0,
+   "return_pct": 1.2449,
+   "pnl": 24.61,
+   "sold_by": "profit protect",
+   "position": {
+    "qty": 23.0,
+    "price": 85.9699,
+    "bought": "11-04 10:10",
+    "peak": 87.53,
+    "stop": 86.62,
+    "limit": 86.02,
+    "filled": true,
+    "order_id": "6aeb5945-2ad6-4191-80dd-cf7c3e3ed346",
+    "stop_gap": 0.8744102008616608,
+    "stop_moves": [
+     [
+      "2026-11-04T18:01:35Z",
+      85.09,
+      86.1
+     ],
+     [
+      "2026-11-04T18:06:38Z",
+      86.1,
+      86.42
+     ],
+     [
+      "2026-11-04T18:11:36Z",
+      86.42,
+      86.52
+     ],
+     [
+      "2026-11-04T18:46:37Z",
+      86.52,
+      86.62
+     ]
+    ]
+   },
+   "order_id": "6aeb8967-a6fd-4fcd-9f13-ac8b11ea6e69"
+  },
+  {
+   "symbol": "EXC",
+   "buy_time": "11-04 10:55",
+   "buy_price": 46.2299,
+   "sell_time": "11-04 14:00",
+   "sell_price": 46.4401,
+   "qty": 43.0,
+   "return_pct": 0.4547,
+   "pnl": 9.04,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 43.0,
+    "price": 46.2299,
+    "bought": "11-04 10:55",
+    "peak": 46.545,
+    "stop": 45.94141175161073,
+    "limit": 46.27,
+    "filled": true,
+    "order_id": "6aeb63d2-4845-4c48-a108-55cb12e3d48d"
+   },
+   "order_id": "6aeb8f3b-13c8-4ce4-abd9-0041a5779e56"
+  },
+  {
+   "symbol": "KR",
+   "buy_time": "11-04 14:05",
+   "buy_price": 69.185,
+   "sell_time": "11-04 14:15",
+   "sell_price": 69.2048,
+   "qty": 28.0,
+   "return_pct": 0.0286,
+   "pnl": 0.55,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 28.0,
+    "price": 69.185,
+    "bought": "11-04 14:05",
+    "peak": 69.22,
+    "stop": 68.9336,
+    "limit": 69.32,
+    "filled": true,
+    "order_id": "6aeb9059-7c27-4448-a3b1-7ec76aee5df8"
+   },
+   "order_id": "6aeb92bd-0cdc-475e-83e0-cf2a5c77bb16"
+  },
+  {
+   "symbol": "CCI",
+   "buy_time": "11-04 14:00",
+   "buy_price": 91.9999,
+   "sell_time": "11-04 14:20",
+   "sell_price": 91.6293,
+   "qty": 21.0,
+   "return_pct": -0.4028,
+   "pnl": -7.78,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 21.0,
+    "price": 91.9999,
+    "bought": "11-04 14:00",
+    "peak": 92.11,
+    "stop": 91.55489375738452,
+    "limit": 92.13,
+    "filled": true,
+    "order_id": "6aeb8f43-10a1-4484-a3d5-748840d8b9b1"
+   },
+   "order_id": "6aeb93ec-c6dd-44dc-9281-8fd34d439019"
+  },
+  {
+   "symbol": "KR",
+   "buy_time": "11-04 14:35",
+   "buy_price": 69.3599,
+   "sell_time": "11-04 14:50",
+   "sell_price": 69.34,
+   "qty": 28.0,
+   "return_pct": -0.0287,
+   "pnl": -0.56,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 28.0,
+    "price": 69.3599,
+    "bought": "11-04 14:35",
+    "peak": 69.41,
+    "stop": 69.038075,
+    "limit": 69.42,
+    "filled": true,
+    "order_id": "6aeb975f-63a8-4955-9ea4-780c35479be2"
+   },
+   "order_id": "6aeb9aef-0ac2-46d7-a7b0-00690447c709"
+  },
+  {
+   "symbol": "ACGL",
+   "buy_time": "11-04 14:40",
+   "buy_price": 110.61,
+   "sell_time": "11-04 14:55",
+   "sell_price": 110.66,
+   "qty": 18.0,
+   "return_pct": 0.0452,
+   "pnl": 0.9,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 18.0,
+    "price": 110.61,
+    "bought": "11-04 14:40",
+    "peak": 110.61,
+    "stop": 109.99725,
+    "limit": 110.61,
+    "filled": true,
+    "order_id": "6aeb988a-3c3f-431c-b48c-f4236b40ad0f"
+   },
+   "order_id": "6aeb9c21-7ecd-4716-84e7-1a8a4d875e60"
+  }
+ ],
+ "baseline": {
+  "CCI": 0.0,
+  "GEHC": 0.0,
+  "PAYX": 0.0,
+  "KR": 0.0,
+  "ACGL": 0.0,
+  "WEC": 0.0,
+  "KHC": 0.0,
+  "ED": 0.0,
+  "CCL": 0.0,
+  "EXC": 0.0
+ },
+ "manual": []
+}

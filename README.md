@@ -45,3 +45,13 @@ are also supported.
 ```bash
 python -m http.server 8000   # then open http://localhost:8000
 ```
+
+## What else is in this repo
+
+- `algo/`: a copy of the trading bot itself (rule code, live and dry-run scripts, configs, schedule prompts, picker,
+  options scripts, backtests and their reports, states and logs). Start with `algo/README.md`, which describes the
+  current rules and daily schedule. The working copy lives in the project folder. `algo/sync_github.py` refreshes this
+  copy, with account numbers masked.
+- `data/bars_5min/`: every 5-minute bar downloaded (see `data/README.md`). `data/options_daily/` holds the options snapshots.
+- `backtest/`: the backtest results pages.
+- `logs/`: the daily trade logs, stock lists and options data the website shows.

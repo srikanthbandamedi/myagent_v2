@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>T-V3 Trading Hours</title><style>
+:root{--bg:#fbfaf8;--panel:#ffffff;--text:#1f1d1a;--muted:#6b665e;--line:#e6e2db;--pos:#1f7a4d;--neg:#b42318;--accent:#2f5bd3;--bar-pos:#3a9a6a;--bar-neg:#d0584a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161513;--panel:#1f1e1b;--text:#ece9e3;--muted:#a39d92;--line:#34322d;--pos:#5cc98f;--neg:#f07a6c;--accent:#8aa8ff;--bar-pos:#4fb07f;--bar-neg:#e06a5c}}
+:root[data-theme="dark"]{--bg:#161513;--panel:#1f1e1b;--text:#ece9e3;--muted:#a39d92;--line:#34322d;--pos:#5cc98f;--neg:#f07a6c;--accent:#8aa8ff;--bar-pos:#4fb07f;--bar-neg:#e06a5c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 48px}h1{font-size:24px;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:15px;margin:20px 0 6px;color:var(--muted);font-weight:600}p{margin:6px 0}.muted{color:var(--muted)}a{color:var(--accent)}
+.rule{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:12px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:10px 0}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px}.tile .k{font-size:12px;color:var(--muted)}.tile .v{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.tile .d{font-size:12px;color:var(--muted)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:13.5px}th,td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:600;font-size:12.5px}tr:last-child td{border-bottom:0}
+.pos{color:var(--pos)}.neg{color:var(--neg)}tr.hl td{font-weight:600}
+svg text{fill:var(--muted);font-size:10px}
+nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0 0;font-size:13.5px}
+</style></head><body><main><h1>T-V3 Trading Hours</h1><p class="muted">The same T-V3 rule (trend entry + VWAP + 8:30-8:45 opening range), four trading-hour setups, $2,000 per buy, 33 stocks. Each month shown separately. Open a setup for the full report.</p>
+<h2>July 2026</h2><div class="tbl"><table><tr><th>Setup</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Profit / loss</th><th>Overnight trades</th><th>Days up</th><th>Worst day</th></tr>
+<tr class="hl"><td><a href="0_extended.html">Requested hours (live dry-run now)</a></td><td>1328</td><td>30.5%</td><td><span class="neg">-0.012%</span></td><td><span class="neg">-$331.63</span></td><td>56</td><td>6 of 22</td><td><span class="neg">-$880.32</span></td></tr>
+<tr><td><a href="1_regular_closeout.html">Rule until today</a></td><td>504</td><td>37.3%</td><td><span class="neg">-0.033%</span></td><td><span class="neg">-$328.84</span></td><td>0</td><td>9 of 22</td><td><span class="neg">-$295.86</span></td></tr>
+<tr><td><a href="2_extended_closeout.html">Requested hours, sold at 6:55 PM</a></td><td>1333</td><td>30.8%</td><td><span class="neg">-0.012%</span></td><td><span class="neg">-$306.79</span></td><td>0</td><td>7 of 22</td><td><span class="neg">-$972.64</span></td></tr>
+<tr><td><a href="3_regular_hold.html">Regular hours, held overnight</a></td><td>520</td><td>36.5%</td><td><span class="neg">-0.003%</span></td><td><span class="neg">-$28.99</span></td><td>69</td><td>12 of 22</td><td><span class="neg">-$450.38</span></td></tr>
+</table></div>
+<h2>August 2026</h2><div class="tbl"><table><tr><th>Setup</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Profit / loss</th><th>Overnight trades</th><th>Days up</th><th>Worst day</th></tr>
+<tr class="hl"><td><a href="0_extended.html">Requested hours (live dry-run now)</a></td><td>1340</td><td>28.6%</td><td><span class="pos">+0.016%</span></td><td><span class="pos">+$424.16</span></td><td>66</td><td>8 of 21</td><td><span class="neg">-$406.10</span></td></tr>
+<tr><td><a href="1_regular_closeout.html">Rule until today</a></td><td>528</td><td>35.4%</td><td><span class="pos">+0.021%</span></td><td><span class="pos">+$219.49</span></td><td>0</td><td>7 of 21</td><td><span class="neg">-$183.47</span></td></tr>
+<tr><td><a href="2_extended_closeout.html">Requested hours, sold at 6:55 PM</a></td><td>1356</td><td>29.1%</td><td><span class="neg">-0.017%</span></td><td><span class="neg">-$457.82</span></td><td>0</td><td>6 of 21</td><td><span class="neg">-$363.97</span></td></tr>
+<tr><td><a href="3_regular_hold.html">Regular hours, held overnight</a></td><td>532</td><td>34.6%</td><td><span class="pos">+0.214%</span></td><td><span class="pos">+$2276.67</span></td><td>88</td><td>11 of 21</td><td><span class="neg">-$190.51</span></td></tr>
+</table></div>
+<h2>September 2026</h2><div class="tbl"><table><tr><th>Setup</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Profit / loss</th><th>Overnight trades</th><th>Days up</th><th>Worst day</th></tr>
+<tr class="hl"><td><a href="0_extended.html">Requested hours (live dry-run now)</a></td><td>1439</td><td>27.6%</td><td><span class="neg">-0.047%</span></td><td><span class="neg">-$1355.22</span></td><td>75</td><td>6 of 21</td><td><span class="neg">-$446.09</span></td></tr>
+<tr><td><a href="1_regular_closeout.html">Rule until today</a></td><td>571</td><td>37.5%</td><td><span class="pos">+0.013%</span></td><td><span class="pos">+$153.07</span></td><td>0</td><td>10 of 21</td><td><span class="neg">-$210.01</span></td></tr>
+<tr><td><a href="2_extended_closeout.html">Requested hours, sold at 6:55 PM</a></td><td>1451</td><td>28.4%</td><td><span class="neg">-0.053%</span></td><td><span class="neg">-$1546.07</span></td><td>0</td><td>4 of 21</td><td><span class="neg">-$273.71</span></td></tr>
+<tr><td><a href="3_regular_hold.html">Regular hours, held overnight</a></td><td>577</td><td>35.2%</td><td><span class="pos">+0.103%</span></td><td><span class="pos">+$1190.69</span></td><td>115</td><td>8 of 21</td><td><span class="neg">-$270.19</span></td></tr>
+</table></div>
+<h2>October 2026 (Oct 1-20)</h2><div class="tbl"><table><tr><th>Setup</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Profit / loss</th><th>Overnight trades</th><th>Days up</th><th>Worst day</th></tr>
+<tr class="hl"><td><a href="0_extended.html">Requested hours (live dry-run now)</a></td><td>845</td><td>29.6%</td><td><span class="neg">-0.045%</span></td><td><span class="neg">-$760.10</span></td><td>26</td><td>5 of 14</td><td><span class="neg">-$398.92</span></td></tr>
+<tr><td><a href="1_regular_closeout.html">Rule until today</a></td><td>322</td><td>37.0%</td><td><span class="pos">+0.004%</span></td><td><span class="pos">+$28.88</span></td><td>0</td><td>7 of 14</td><td><span class="neg">-$201.74</span></td></tr>
+<tr><td><a href="2_extended_closeout.html">Requested hours, sold at 6:55 PM</a></td><td>848</td><td>29.7%</td><td><span class="neg">-0.036%</span></td><td><span class="neg">-$605.07</span></td><td>0</td><td>5 of 14</td><td><span class="neg">-$277.03</span></td></tr>
+<tr><td><a href="3_regular_hold.html">Regular hours, held overnight</a></td><td>323</td><td>32.8%</td><td><span class="neg">-0.130%</span></td><td><span class="neg">-$841.07</span></td><td>56</td><td>6 of 14</td><td><span class="neg">-$683.05</span></td></tr>
+</table></div>
+<h2>All four months (Jul 1-Oct 20)</h2><div class="tbl"><table><tr><th>Setup</th><th>Trades</th><th>Win rate</th><th>Avg / trade</th><th>Profit / loss</th><th>Overnight trades</th><th>Days up</th><th>Worst day</th></tr>
+<tr class="hl"><td><a href="0_extended.html">Requested hours (live dry-run now)</a></td><td>4952</td><td>29.0%</td><td><span class="neg">-0.020%</span></td><td><span class="neg">-$2022.79</span></td><td>223</td><td>25 of 78</td><td><span class="neg">-$880.32</span></td></tr>
+<tr><td><a href="1_regular_closeout.html">Rule until today</a></td><td>1925</td><td>36.8%</td><td><span class="pos">+0.002%</span></td><td><span class="pos">+$72.60</span></td><td>0</td><td>33 of 78</td><td><span class="neg">-$295.86</span></td></tr>
+<tr><td><a href="2_extended_closeout.html">Requested hours, sold at 6:55 PM</a></td><td>4988</td><td>29.5%</td><td><span class="neg">-0.029%</span></td><td><span class="neg">-$2915.75</span></td><td>0</td><td>22 of 78</td><td><span class="neg">-$972.64</span></td></tr>
+<tr><td><a href="3_regular_hold.html">Regular hours, held overnight</a></td><td>1952</td><td>35.0%</td><td><span class="pos">+0.067%</span></td><td><span class="pos">+$2597.30</span></td><td>328</td><td>37 of 78</td><td><span class="neg">-$683.05</span></td></tr>
+</table></div>
+<h2>How this was tested</h2><p>5-minute bars from Robinhood, 6:00 AM-7:00 PM Central, 33 stocks, Jul 1-Oct 20, 2026 (Jun 30 only warms up the indicators). Gap-filled bars with no trades were dropped. Fills at the bar close, $2,000 per buy (fractional), no costs, no $12,000 money cap, no $100 loss limit. A trade is counted in the month and day it was sold; positions still open on Oct 20 are valued at the last close. Extended-hours prices are thin: real orders there fill worse than the bar close (wider spreads), so the extended-hours results here are on the kind side. A backtest shows these days only; it does not predict future results.</p></main></body></html>

@@ -1,0 +1,26 @@
+{
+ "symbols": [
+  "TTWO",
+  "KDP",
+  "MCHP",
+  "TER",
+  "COIN"
+ ],
+ "mode": "dry_run",
+ "buy_usd": 2000,
+ "daily_loss_limit": 100,
+ "money_cap": 4050,
+ "buy_cushion_pct": 0.05,
+ "sell_cushion_pct": 0.1,
+ "min_cushion": 0.02,
+ "account": "Agentic (5185)",
+ "account_number": "<ACCOUNT_NUMBER>",
+ "last_buy_ct": "14:55",
+ "market_filter": false,
+ "market_filter_symbol": "QQQ",
+ "trail_start_pct": 1.0,
+ "profile": "S&P 201-300",
+ "universe": "sp201_300",
+ "symbols_source": "ADX then momentum, sp201_300 universe, for 2026-11-27 (data through 2026-11-25)",
+ "paused": false
+}

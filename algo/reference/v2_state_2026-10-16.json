@@ -1,0 +1,274 @@
+{
+ "day": "2026-10-16",
+ "positions": {
+  "ASML": {
+   "qty": 1.0,
+   "price": 1676.88,
+   "j": 3,
+   "peak": 1679.46,
+   "limit": 1677.72,
+   "filled": true
+  },
+  "LIN": {
+   "qty": 1.0,
+   "price": 499.54,
+   "j": 3,
+   "peak": 501.715,
+   "limit": 499.79,
+   "filled": true
+  },
+  "SHOP": {
+   "qty": 1.0,
+   "price": 179.68,
+   "j": 4,
+   "peak": 179.68,
+   "limit": 179.77,
+   "filled": true
+  },
+  "AAPL": {
+   "qty": 1.0,
+   "price": 344.96,
+   "j": 15,
+   "peak": 346.105,
+   "limit": 345.14,
+   "filled": true
+  },
+  "AMGN": {
+   "qty": 1.0,
+   "price": 438.5,
+   "j": 18,
+   "peak": 438.5,
+   "limit": 438.72,
+   "filled": true
+  }
+ },
+ "last_j": {
+  "NVDA": 21,
+  "AAPL": 21,
+  "GOOGL": 21,
+  "MSFT": 21,
+  "AMZN": 21,
+  "META": 21,
+  "AVGO": 21,
+  "TSLA": 21,
+  "MU": 21,
+  "AMD": 21,
+  "ASML": 21,
+  "INTC": 21,
+  "PLTR": 21,
+  "CSCO": 21,
+  "COST": 21,
+  "AMAT": 21,
+  "LRCX": 21,
+  "PANW": 21,
+  "NFLX": 21,
+  "ARM": 21,
+  "CRWD": 21,
+  "TXN": 21,
+  "KLAC": 21,
+  "AZN": 21,
+  "MRVL": 21,
+  "SNDK": 21,
+  "AMGN": 21,
+  "LIN": 21,
+  "SHOP": 21,
+  "ADI": 21,
+  "IREN": 21,
+  "SMCI": 21,
+  "NBIS": 21
+ },
+ "realized": -30.012499999999932,
+ "halted": null,
+ "trades": [
+  {
+   "symbol": "COST",
+   "buy_time": "8:50",
+   "buy_price": 986.9425,
+   "sell_time": "9:25",
+   "sell_price": 987.34,
+   "qty": 1.0,
+   "return_pct": 0.0403,
+   "pnl": 0.4,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 986.9425,
+    "j": 3,
+    "peak": 987.54,
+    "limit": 987.44,
+    "filled": true
+   }
+  },
+  {
+   "symbol": "AAPL",
+   "buy_time": "8:50",
+   "buy_price": 343.74,
+   "sell_time": "9:30",
+   "sell_price": 344.3,
+   "qty": 1.0,
+   "return_pct": 0.1629,
+   "pnl": 0.56,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 343.74,
+    "j": 3,
+    "peak": 345.21,
+    "limit": 343.92,
+    "filled": true
+   }
+  },
+  {
+   "symbol": "TSLA",
+   "buy_time": "8:50",
+   "buy_price": 367.03,
+   "sell_time": "9:40",
+   "sell_price": 364.62,
+   "qty": 1.0,
+   "return_pct": -0.6566,
+   "pnl": -2.41,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 367.03,
+    "j": 3,
+    "peak": 368.68,
+    "limit": 367.22,
+    "filled": true
+   }
+  },
+  {
+   "symbol": "TXN",
+   "buy_time": "9:40",
+   "buy_price": 284.14,
+   "sell_time": "9:50",
+   "sell_price": 283.97,
+   "qty": 1.0,
+   "return_pct": -0.0598,
+   "pnl": -0.17,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 284.14,
+    "j": 13,
+    "peak": 284.14,
+    "limit": 284.29,
+    "filled": true
+   }
+  },
+  {
+   "symbol": "ADI",
+   "buy_time": "9:45",
+   "buy_price": 408.405,
+   "sell_time": "9:50",
+   "sell_price": 409.185,
+   "qty": 1.0,
+   "return_pct": 0.191,
+   "pnl": 0.78,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 408.405,
+    "j": 14,
+    "peak": 408.405,
+    "limit": 408.61,
+    "filled": true
+   }
+  },
+  {
+   "symbol": "NVDA",
+   "buy_time": "9:35",
+   "buy_price": 217.885,
+   "sell_time": "9:55",
+   "sell_price": 217.49,
+   "qty": 1.0,
+   "return_pct": -0.1813,
+   "pnl": -0.39,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 217.885,
+    "j": 12,
+    "peak": 218.445,
+    "limit": 218.0,
+    "filled": true
+   }
+  },
+  {
+   "symbol": "TXN",
+   "buy_time": "10:00",
+   "buy_price": 283.17,
+   "sell_time": "10:05",
+   "sell_price": 281.17,
+   "qty": 1.0,
+   "return_pct": -0.7063,
+   "pnl": -2.0,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 283.17,
+    "j": 17,
+    "peak": 283.17,
+    "limit": 283.32,
+    "filled": true
+   }
+  },
+  {
+   "symbol": "AMZN",
+   "buy_time": "9:45",
+   "buy_price": 254.31,
+   "sell_time": "10:10",
+   "sell_price": 254.13,
+   "qty": 1.0,
+   "return_pct": -0.0708,
+   "pnl": -0.18,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 254.31,
+    "j": 14,
+    "peak": 254.9,
+    "limit": 254.44,
+    "filled": true
+   }
+  },
+  {
+   "symbol": "MRVL",
+   "buy_time": "9:45",
+   "buy_price": 237.07,
+   "sell_time": "10:10",
+   "sell_price": 232.635,
+   "qty": 1.0,
+   "return_pct": -1.8708,
+   "pnl": -4.44,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 237.07,
+    "j": 14,
+    "peak": 237.125,
+    "limit": 237.19,
+    "filled": true
+   }
+  },
+  {
+   "symbol": "SNDK",
+   "buy_time": "9:45",
+   "buy_price": 1351.21,
+   "sell_time": "10:10",
+   "sell_price": 1329.05,
+   "qty": 1.0,
+   "return_pct": -1.64,
+   "pnl": -22.16,
+   "sold_by": "trend fade",
+   "position": {
+    "qty": 1.0,
+    "price": 1351.21,
+    "j": 14,
+    "peak": 1351.21,
+    "limit": 1351.89,
+    "filled": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,1255 @@
+logged_at,mode,symbol,bar,close,macd,signal,adx,pdi,mdi,rsi,score,entry,holding,action,reason,qty,price,order_type,limit_price,pnl_day
+2026-10-27T16:57:56Z,live,NVDA,11:50,217.975,0.1842,0.3446,19.24,19.86,26.15,49.85,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T16:57:56Z,live,AAPL,11:50,346.22,0.1089,0.2628,23.96,24.97,20.74,50.32,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T16:57:56Z,live,GOOGL,11:50,321.26,0.5535,0.6399,37.52,32.23,14.16,59.0,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,MSFT,11:50,531.92,0.0291,0.3461,21.03,18.38,31.58,38.86,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T16:57:56Z,live,AMZN,11:50,253.745,0.7532,0.7442,49.22,32.38,7.91,73.3,90,True,True,buy,trend entry (score 90); ranked #2,7,253.745,limit,253.88,0.0
+2026-10-27T16:57:56Z,live,META,11:50,623.8201,-0.5297,-0.4872,12.62,15.48,23.91,40.44,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T16:57:56Z,live,AVGO,11:50,342.195,0.9463,1.1134,31.7,29.57,17.69,57.75,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,TSLA,11:50,405.955,1.0096,1.3142,42.83,25.93,11.55,61.43,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,MU,11:50,930.08,2.1496,2.8241,33.5,21.99,17.01,57.18,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,AMD,11:50,558.77,2.2133,2.8998,24.92,20.76,20.53,61.22,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T16:57:56Z,live,ASML,11:50,1632.27,4.2374,5.8731,42.23,22.54,17.74,55.93,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,INTC,11:50,93.7,0.2385,0.3158,31.18,28.82,19.06,55.53,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,PLTR,11:50,199.855,0.1832,0.3688,30.49,26.37,27.0,49.26,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T16:57:56Z,live,CSCO,11:50,112.09,0.2488,0.3462,47.89,28.41,18.12,55.95,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,COST,11:50,992.99,-1.3352,-1.5144,32.18,14.46,28.51,42.67,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T16:57:56Z,live,AMAT,11:50,395.21,1.2691,1.6849,34.71,25.0,20.94,53.46,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,LRCX,11:50,239.44,0.4042,0.5583,22.22,20.84,20.97,48.91,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T16:57:56Z,live,PANW,11:50,403.03,2.0837,2.0512,48.65,35.92,12.08,67.92,90,True,True,buy,trend entry (score 90); ranked #1,4,403.03,limit,403.24,0.0
+2026-10-27T16:57:56Z,live,NFLX,11:50,62.765,-0.0995,-0.1095,41.94,10.95,25.93,41.79,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T16:57:56Z,live,ARM,11:50,225.89,0.3225,0.5026,17.69,18.68,23.3,48.92,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T16:57:56Z,live,CRWD,11:50,267.85,0.7079,0.8033,32.58,29.85,15.73,57.85,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,TXN,11:50,306.745,0.9771,1.0815,35.32,32.72,13.37,66.13,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,KLAC,11:50,152.75,0.4395,0.5797,33.22,27.61,21.4,56.22,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,AZN,11:50,170.18,-0.1966,-0.0929,20.53,11.82,29.79,33.22,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T16:57:56Z,live,MRVL,11:50,241.81,0.5218,0.8437,30.86,29.22,21.33,50.08,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,SNDK,11:50,1305.5,4.8055,5.4783,31.32,22.43,15.73,55.75,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,AMGN,11:50,447.48,0.5166,0.6311,34.82,24.64,11.45,56.7,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,LIN,11:50,506.145,-0.2765,-0.1859,12.58,18.29,24.65,38.44,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T16:57:56Z,live,SHOP,11:50,166.23,0.0385,0.0079,10.46,17.76,18.26,49.16,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T16:57:56Z,live,ADI,11:50,418.931,0.838,1.0517,29.36,28.78,18.17,57.12,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,IREN,11:50,27.235,0.0698,0.0859,20.99,28.66,19.42,55.55,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T16:57:56Z,live,SMCI,11:50,35.1,0.1854,0.2417,55.15,27.39,10.92,65.62,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T16:57:56Z,live,NBIS,11:50,169.79,0.9541,1.1304,38.51,25.62,13.16,61.51,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,AMZN,11:55,253.65,0.7271,0.7407,49.69,30.81,8.74,70.83,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:02:09Z,live,NVDA,11:55,218.0407,0.1588,0.3075,18.84,19.19,25.26,50.89,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:02:09Z,live,AAPL,11:55,346.2,0.0907,0.2283,23.08,25.35,20.05,50.04,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:02:09Z,live,GOOGL,11:55,321.26,0.509,0.6137,37.76,31.88,13.36,59.0,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,MSFT,11:55,531.67,-0.0768,0.2616,21.56,17.65,31.61,36.82,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:02:09Z,live,META,11:55,624.32,-0.5225,-0.4942,12.74,16.83,22.49,44.05,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:02:09Z,live,AVGO,11:55,343.03,0.9526,1.0812,31.82,32.97,16.49,62.03,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,TSLA,11:55,406.355,0.9846,1.2483,42.98,28.56,10.87,63.92,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,MU,11:55,932.34,2.1935,2.698,32.8,25.78,15.91,61.9,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,AMD,11:55,559.53,2.1308,2.746,23.79,23.23,19.38,63.54,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:02:09Z,live,ASML,11:55,1634.47,3.9165,5.4818,40.36,22.86,16.56,60.39,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,INTC,11:55,93.9701,0.2416,0.301,31.05,32.46,17.77,60.29,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,PLTR,11:55,200.06,0.1649,0.328,28.4,25.37,25.98,51.58,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:02:09Z,live,CSCO,11:55,112.17,0.2274,0.3224,46.25,28.65,17.25,58.54,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,COST,11:55,992.45,-1.2689,-1.4653,32.22,13.63,26.87,40.21,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:02:09Z,live,AMAT,11:55,396.27,1.1949,1.5869,33.83,30.41,19.28,58.95,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,LRCX,11:55,240.11,0.3844,0.5235,21.44,24.68,19.7,54.82,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:02:09Z,live,PANW,11:55,403.535,2.0226,2.0455,48.44,33.5,12.47,69.82,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,NFLX,11:55,62.62,-0.1026,-0.1081,42.38,9.69,27.68,33.21,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:02:09Z,live,ARM,11:55,226.225,0.2871,0.4595,16.76,20.43,22.43,51.69,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:02:09Z,live,CRWD,11:55,268.33,0.6962,0.7819,32.55,29.07,14.93,61.52,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,TXN,11:55,307.59,1.021,1.0694,36.32,35.84,12.18,70.89,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,KLAC,11:55,153.12,0.4295,0.5497,32.48,31.87,20.0,60.88,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,AZN,11:55,170.26,-0.2199,-0.1183,22.14,11.44,28.84,35.5,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:02:09Z,live,MRVL,11:55,242.31,0.4777,0.7705,30.12,31.0,20.41,53.82,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,SNDK,11:55,1307.999,4.587,5.3,30.44,22.37,15.22,58.48,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,AMGN,11:55,447.39,0.4813,0.6011,34.57,23.54,12.34,55.72,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,LIN,11:55,506.185,-0.2963,-0.208,13.34,17.2,27.62,39.11,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:02:09Z,live,SHOP,11:55,166.09,0.0181,0.0099,10.38,16.67,20.12,46.82,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:02:09Z,live,ADI,11:55,420.095,0.8743,1.0162,29.46,31.45,16.66,63.31,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,IREN,11:55,27.285,0.0728,0.0833,21.05,29.07,18.64,57.37,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:02:09Z,live,SMCI,11:55,35.16,0.1813,0.2296,54.64,29.76,10.48,67.91,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:02:09Z,live,NBIS,11:55,170.5,0.9614,1.0966,38.64,29.1,12.37,65.81,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,AMZN,12:00,253.4,0.6784,0.7283,48.89,29.0,12.87,64.65,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:06:31Z,live,NVDA,12:00,217.8901,0.1251,0.271,18.61,18.17,24.88,48.42,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:06:31Z,live,AAPL,12:00,345.795,0.0432,0.1913,21.61,23.04,24.2,44.53,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T17:06:31Z,live,GOOGL,12:00,320.81,0.4325,0.5775,36.94,29.72,17.38,50.92,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,MSFT,12:00,531.7,-0.1566,0.1779,22.32,16.86,32.94,37.25,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:06:31Z,live,META,12:00,623.5,-0.5764,-0.5107,12.95,15.99,21.9,39.79,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:06:31Z,live,AVGO,12:00,343.29,0.9673,1.0584,32.02,32.25,15.68,63.27,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,TSLA,12:00,406.67,0.9789,1.1944,43.18,28.29,10.5,65.79,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,MU,12:00,932.23,2.1941,2.5972,32.46,26.49,14.9,61.54,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,AMD,12:00,559.2,2.0157,2.5999,22.73,22.33,18.63,61.81,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:06:31Z,live,ASML,12:00,1631.6901,3.3987,5.0652,37.88,21.18,18.88,53.08,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,INTC,12:00,93.87,0.2333,0.2875,30.92,30.46,16.67,57.82,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,PLTR,12:00,199.735,0.1228,0.287,26.79,23.81,26.82,47.84,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:06:31Z,live,CSCO,12:00,112.015,0.1957,0.2971,43.88,26.25,20.19,52.15,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,COST,12:00,991.59,-1.2712,-1.4265,32.94,12.38,30.52,36.6,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:06:31Z,live,AMAT,12:00,395.435,1.0566,1.4808,32.95,27.94,18.06,53.58,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,LRCX,12:00,240.06,0.3606,0.4909,20.87,24.34,18.52,54.32,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:06:31Z,live,PANW,12:00,403.49,1.948,2.026,48.25,32.02,11.9,69.43,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,NFLX,12:00,62.565,-0.1082,-0.1081,43.06,9.16,28.91,30.65,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:06:31Z,live,ARM,12:00,225.93,0.2325,0.4141,16.54,19.09,25.09,49.16,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:06:31Z,live,CRWD,12:00,268.13,0.6632,0.7582,32.53,28.12,14.39,59.21,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,TXN,12:00,307.685,1.0513,1.0658,37.3,35.14,11.7,71.38,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,KLAC,12:00,153.03,0.4097,0.5217,31.8,30.26,18.99,59.23,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,AZN,12:00,170.21,-0.2397,-0.1426,23.65,11.15,28.1,34.7,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:06:31Z,live,MRVL,12:00,241.8499,0.4011,0.6967,29.15,29.27,21.0,50.1,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,SNDK,12:00,1303.79,4.0278,5.0456,28.91,20.89,17.43,52.6,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,AMGN,12:00,447.68,0.4712,0.5752,33.9,22.25,13.28,58.21,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,LIN,12:00,506.53,-0.2809,-0.2226,13.12,20.58,25.25,44.71,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:06:31Z,live,SHOP,12:00,166.16,0.0075,0.0094,10.56,15.8,20.46,48.15,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:06:31Z,live,ADI,12:00,420.265,0.9063,0.9942,29.81,32.43,15.85,64.12,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,IREN,12:00,27.1899,0.0668,0.08,20.28,26.93,21.95,52.92,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:06:31Z,live,SMCI,12:00,35.115,0.1724,0.2182,53.76,28.09,11.37,64.45,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:06:31Z,live,NBIS,12:00,170.4,0.9482,1.0669,38.82,27.94,11.62,64.71,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,AMZN,12:05,253.57,0.6461,0.7118,47.73,27.29,13.84,66.78,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:11:32Z,live,NVDA,12:05,218.18,0.1203,0.2409,17.77,19.76,22.65,53.14,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:11:32Z,live,AAPL,12:05,345.45,-0.0221,0.1486,21.15,21.08,28.64,40.45,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:11:32Z,live,GOOGL,12:05,320.82,0.3685,0.5357,35.95,28.8,18.0,51.08,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,MSFT,12:05,532.145,-0.1818,0.106,21.92,21.9,30.64,43.35,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:11:32Z,live,META,12:05,623.585,-0.6052,-0.5296,13.13,15.27,20.91,40.44,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:11:32Z,live,AVGO,12:05,343.05,0.9487,1.0365,32.2,31.0,15.07,61.27,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,TSLA,12:05,406.77,0.9712,1.1498,43.54,29.08,10.16,66.38,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,MU,12:05,932.48,2.1896,2.5157,31.82,24.46,15.11,62.08,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,AMD,12:05,559.34,1.9136,2.4627,21.25,20.95,20.16,62.28,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:11:32Z,live,ASML,12:05,1633.22,3.0763,4.6674,35.22,19.65,19.44,56.22,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,INTC,12:05,93.93,0.2289,0.2758,30.88,29.19,15.58,58.9,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,PLTR,12:05,199.63,0.08,0.2456,25.71,22.44,28.34,46.66,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:11:32Z,live,CSCO,12:05,112.015,0.1686,0.2714,41.67,25.07,19.28,52.15,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,COST,12:05,992.515,-1.1846,-1.3781,33.6,11.58,28.55,42.58,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:11:32Z,live,AMAT,12:05,395.97,0.9788,1.3804,31.79,25.6,18.25,56.33,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,LRCX,12:05,240.27,0.3546,0.4636,20.03,22.3,18.58,56.14,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:11:32Z,live,PANW,12:05,402.95,1.8243,1.9856,47.5,30.34,13.74,64.7,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,NFLX,12:05,62.655,-0.1042,-0.1073,43.09,10.49,26.64,38.96,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:11:32Z,live,ARM,12:05,226.75,0.2526,0.3818,15.44,22.93,22.42,55.67,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:11:32Z,live,CRWD,12:05,268.17,0.6329,0.7331,32.25,26.99,14.97,59.54,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,TXN,12:05,307.73,1.0666,1.0659,38.37,35.32,11.07,71.62,90,True,True,buy,trend entry (score 90); ranked #1,6,307.73,limit,307.89,0.0
+2026-10-27T17:11:32Z,live,KLAC,12:05,153.06,0.3918,0.4957,30.77,27.86,19.59,59.63,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,AZN,12:05,169.73,-0.2908,-0.1722,25.98,9.64,34.53,28.15,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:11:32Z,live,MRVL,12:05,241.845,0.3361,0.6245,27.95,27.69,21.59,50.06,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,SNDK,12:05,1304.0,3.5606,4.7486,27.0,19.85,19.0,52.86,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,AMGN,12:05,447.31,0.4285,0.5458,33.3,21.15,12.57,54.03,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,LIN,12:05,506.83,-0.2418,-0.2264,12.27,23.44,24.04,49.1,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:11:32Z,live,SHOP,12:05,166.155,-0.0013,0.0073,10.6,15.35,19.2,48.06,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:11:32Z,live,ADI,12:05,420.42,0.9334,0.9821,30.43,33.4,14.84,64.89,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,IREN,12:05,27.2114,0.063,0.0766,19.56,25.44,20.74,53.8,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:11:32Z,live,SMCI,12:05,35.155,0.1667,0.2079,53.05,27.31,10.69,66.1,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:11:32Z,live,NBIS,12:05,170.375,0.9251,1.0386,39.01,26.39,10.94,64.42,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,AMZN,12:10,253.645,0.6194,0.6933,46.97,29.03,13.31,67.7,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:16:37Z,live,TXN,12:10,307.7,1.0641,1.0656,39.4,33.78,10.43,71.19,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:16:37Z,live,NVDA,12:10,218.25,0.1209,0.2169,16.98,19.34,22.16,54.22,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:16:37Z,live,AAPL,12:10,345.473,-0.0712,0.1047,20.83,20.36,28.48,40.84,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:16:37Z,live,GOOGL,12:10,321.135,0.3392,0.4964,35.41,30.43,16.98,55.96,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,MSFT,12:10,532.4299,-0.1768,0.0494,21.09,23.76,29.21,46.91,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:16:37Z,live,META,12:10,623.985,-0.589,-0.5415,13.31,14.7,20.13,43.49,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:16:37Z,live,AVGO,12:10,342.865,0.9086,1.0109,32.58,30.86,14.02,59.71,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,TSLA,12:10,406.47,0.9302,1.1059,43.31,27.97,11.89,62.85,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,MU,12:10,932.462,2.1596,2.4445,31.24,23.6,14.58,62.01,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,AMD,12:10,559.52,1.8262,2.3354,19.97,20.82,19.46,62.91,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:16:37Z,live,ASML,12:10,1632.635,2.742,4.2823,32.74,19.0,18.8,54.71,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,INTC,12:10,93.84,0.2157,0.2638,30.84,27.99,14.94,56.55,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,PLTR,12:10,199.7051,0.0515,0.2067,24.62,22.15,27.33,47.65,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T17:16:37Z,live,CSCO,12:10,112.06,0.149,0.2469,39.43,23.91,19.44,53.84,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,COST,12:10,991.9129,-1.1513,-1.3328,34.22,11.1,27.36,39.94,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:16:37Z,live,AMAT,12:10,396.05,0.9131,1.287,30.72,24.82,17.69,56.74,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,LRCX,12:10,240.32,0.3498,0.4409,19.26,21.51,17.88,56.59,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:16:37Z,live,PANW,12:10,403.6,1.7585,1.9402,46.91,29.97,13.09,67.56,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,NFLX,12:10,62.6599,-0.0995,-0.1058,42.37,12.77,25.34,39.39,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:16:37Z,live,ARM,12:10,226.39,0.2367,0.3528,14.42,21.41,20.93,52.49,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:16:37Z,live,CRWD,12:10,268.545,0.6319,0.7129,32.38,29.22,14.35,62.57,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,KLAC,12:10,153.16,0.3814,0.4728,29.82,26.9,18.91,60.98,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,AZN,12:10,169.855,-0.3175,-0.2013,28.43,8.96,36.15,31.76,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:16:37Z,live,MRVL,12:10,241.885,0.2846,0.5566,26.83,26.91,20.99,50.4,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,SNDK,12:10,1302.885,3.0649,4.4118,25.23,19.17,18.35,51.28,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,AMGN,12:10,448.01,0.4459,0.5258,33.24,22.93,11.66,59.9,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,LIN,12:10,507.1,-0.1868,-0.2185,11.94,26.54,22.75,52.73,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,SHOP,12:10,166.345,0.007,0.0073,10.01,18.83,17.99,51.84,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:16:37Z,live,ADI,12:10,420.85,0.9783,0.9813,31.0,31.94,14.19,66.99,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,IREN,12:10,27.285,0.0652,0.0743,19.11,25.92,19.86,56.75,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:16:37Z,live,SMCI,12:10,35.135,0.1587,0.198,52.38,26.05,10.2,64.49,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:16:37Z,live,NBIS,12:10,170.8771,0.9365,1.0182,39.46,27.47,10.32,67.55,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,AMZN,12:15,253.28,0.5623,0.6671,45.18,26.93,17.25,59.11,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:21:35Z,live,TXN,12:15,307.4575,1.0306,1.0586,40.17,31.38,10.42,67.63,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:21:35Z,live,NVDA,12:15,218.05,0.1039,0.1943,16.55,18.22,22.69,50.61,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:21:35Z,live,AAPL,12:15,345.32,-0.121,0.0595,20.18,21.09,26.76,39.01,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:21:35Z,live,GOOGL,12:15,320.78,0.2841,0.4539,34.93,29.04,16.05,49.91,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,MSFT,12:15,532.205,-0.1887,0.0018,20.42,22.52,28.57,44.53,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:21:35Z,live,META,12:15,623.415,-0.6151,-0.5562,13.79,13.9,20.9,40.32,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:21:35Z,live,AVGO,12:15,342.385,0.8285,0.9744,32.56,29.25,14.98,55.73,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,TSLA,12:15,405.932,0.8446,1.0536,41.93,26.22,16.12,56.98,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,MU,12:15,930.73,1.9734,2.3502,29.92,22.29,17.21,55.8,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,AMD,12:15,558.73,1.6739,2.2031,19.06,21.08,18.23,58.3,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:21:35Z,live,ASML,12:15,1632.33,2.4245,3.9108,30.8,20.11,17.97,53.9,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,INTC,12:15,93.69,0.1909,0.2492,30.18,26.24,16.92,52.77,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,PLTR,12:15,199.59,0.0195,0.1693,23.66,21.37,26.75,46.23,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T17:21:35Z,live,CSCO,12:15,111.975,0.1252,0.2226,37.45,23.27,18.39,50.22,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,COST,12:15,992.16,-1.0925,-1.2847,34.82,10.69,26.59,41.54,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:21:35Z,live,AMAT,12:15,395.51,0.8082,1.1912,30.11,25.85,16.48,53.1,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,LRCX,12:15,239.92,0.3101,0.4147,19.01,22.88,16.67,52.04,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:21:35Z,live,PANW,12:15,402.87,1.6286,1.8779,46.2,28.39,13.06,61.53,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,NFLX,12:15,62.5775,-0.1012,-0.1049,42.28,11.96,28.67,34.97,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:21:35Z,live,ARM,12:15,225.75,0.1704,0.3163,13.85,19.5,22.18,47.32,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:21:35Z,live,CRWD,12:15,268.345,0.608,0.6919,32.64,29.16,13.75,59.99,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,KLAC,12:15,153.02,0.3576,0.4498,29.33,28.29,17.74,58.05,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,AZN,12:15,169.99,-0.324,-0.2258,29.67,12.7,34.14,35.53,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:21:35Z,live,MRVL,12:15,241.5325,0.2128,0.4878,26.05,27.33,19.83,47.3,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,SNDK,12:15,1301.375,2.5213,4.0337,23.54,18.01,18.62,49.15,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:21:35Z,live,AMGN,12:15,447.91,0.4466,0.51,33.61,24.66,11.0,58.75,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,LIN,12:15,507.155,-0.1372,-0.2022,11.72,26.43,22.17,53.46,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,SHOP,12:15,166.215,0.0031,0.0064,9.66,17.72,19.67,49.2,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:21:35Z,live,ADI,12:15,420.295,0.958,0.9766,31.87,32.76,13.02,61.84,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,IREN,12:15,27.1925,0.0588,0.0712,18.51,24.61,19.82,52.23,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:21:35Z,live,SMCI,12:15,35.0667,0.1452,0.1875,50.91,24.51,12.71,59.17,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:21:35Z,live,NBIS,12:15,169.85,0.8528,0.9851,38.9,24.94,12.95,56.58,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,AMZN,12:20,253.285,0.5115,0.636,42.94,25.76,19.54,59.18,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:26:34Z,live,TXN,12:20,307.43,0.9905,1.045,40.34,29.27,11.81,67.22,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:26:34Z,live,NVDA,12:20,217.8801,0.0759,0.1706,16.8,17.35,26.07,47.7,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:26:34Z,live,AAPL,12:20,345.57,-0.1387,0.0199,19.72,19.78,26.04,43.46,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:26:34Z,live,GOOGL,12:20,320.87,0.2448,0.4121,34.16,28.11,17.21,51.35,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,MSFT,12:20,532.42,-0.1788,-0.0343,19.78,21.79,27.39,47.28,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:26:34Z,live,META,12:20,623.3695,-0.6321,-0.5714,14.9,13.08,23.87,40.07,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:26:34Z,live,AVGO,12:20,342.67,0.779,0.9353,32.54,28.28,14.48,57.54,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,TSLA,12:20,406.18,0.7876,1.0004,40.64,25.04,15.39,58.88,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,MU,12:20,931.81,1.8911,2.2584,28.66,21.31,16.69,58.58,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,AMD,12:20,559.64,1.6081,2.0841,18.21,19.99,17.34,61.78,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:26:34Z,live,ASML,12:20,1634.17,2.2949,3.5876,28.97,19.17,17.31,57.95,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,INTC,12:20,93.89,0.1853,0.2364,29.57,24.92,16.06,56.91,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,PLTR,12:20,199.5199,-0.0115,0.1331,22.99,20.6,27.45,45.35,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:26:34Z,live,CSCO,12:20,111.975,0.1052,0.1991,35.1,22.36,20.43,50.22,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,COST,12:20,991.57,-1.0809,-1.2439,35.94,9.83,29.82,38.87,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:26:34Z,live,AMAT,12:20,396.025,0.7578,1.1045,29.54,24.84,15.84,56.0,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,LRCX,12:20,240.46,0.3186,0.3955,18.69,21.54,16.07,57.06,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:26:34Z,live,PANW,12:20,402.775,1.5007,1.8024,44.14,26.48,18.65,60.77,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,NFLX,12:20,62.5801,-0.1012,-0.1041,42.39,11.4,29.13,35.21,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:26:34Z,live,ARM,12:20,225.87,0.1262,0.2783,13.57,18.88,23.06,48.35,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:26:34Z,live,CRWD,12:20,268.155,0.5671,0.6669,31.93,27.71,17.45,57.56,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,KLAC,12:20,153.25,0.3533,0.4305,28.87,26.94,16.89,61.33,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,AZN,12:20,169.9,-0.3326,-0.2472,30.48,13.59,32.52,34.18,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:26:34Z,live,MRVL,12:20,242.01,0.1922,0.4287,25.29,25.95,19.05,51.65,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,SNDK,12:20,1304.28,2.2983,3.6866,22.0,17.11,17.76,53.19,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T17:26:34Z,live,AMGN,12:20,448.045,0.4527,0.4985,33.89,23.69,10.77,59.87,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,LIN,12:20,507.06,-0.1043,-0.1826,11.24,25.26,22.86,51.97,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,SHOP,12:20,166.295,0.0063,0.0064,9.27,17.53,19.04,50.86,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:26:34Z,live,ADI,12:20,420.6,0.9556,0.9724,32.53,31.3,13.04,63.5,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,IREN,12:20,27.285,0.0605,0.0691,18.17,24.52,18.58,56.0,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:26:34Z,live,SMCI,12:20,35.12,0.1372,0.1774,49.9,25.09,11.58,61.81,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:26:34Z,live,NBIS,12:20,170.54,0.8325,0.9546,38.39,23.33,12.12,61.15,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,AMZN,12:25,253.115,0.4524,0.5993,40.93,24.99,18.52,55.39,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:31:32Z,live,TXN,12:25,306.9,0.9054,1.0171,39.6,27.33,14.71,59.71,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:31:32Z,live,NVDA,12:25,217.555,0.0272,0.1419,17.68,15.88,28.85,42.64,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:31:32Z,live,AAPL,12:25,345.49,-0.1574,-0.0156,19.13,19.62,24.73,42.4,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:31:32Z,live,GOOGL,12:25,321.1761,0.2357,0.3768,33.98,31.5,16.33,55.97,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,MSFT,12:25,532.393,-0.1712,-0.0617,18.96,22.03,26.02,46.97,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:31:32Z,live,META,12:25,623.22,-0.6502,-0.5871,15.77,13.14,22.91,39.2,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:31:32Z,live,AVGO,12:25,342.22,0.6955,0.8874,32.26,26.77,14.84,53.8,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,TSLA,12:25,406.14,0.7309,0.9465,39.75,26.08,14.59,58.43,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,MU,12:25,931.35,1.7684,2.1604,27.74,21.91,15.92,56.94,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,AMD,12:25,559.032,1.4897,1.9652,17.55,19.89,16.59,58.28,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:31:32Z,live,ASML,12:25,1634.488,2.1926,3.3086,27.85,21.51,16.43,58.63,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,INTC,12:25,93.785,0.1704,0.2232,29.1,24.74,15.49,54.22,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,PLTR,12:25,199.71,-0.0204,0.1024,22.1,20.96,25.88,48.25,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:31:32Z,live,CSCO,12:25,111.905,0.0827,0.1758,32.81,21.43,20.18,47.19,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,COST,12:25,991.89,-1.034,-1.202,36.97,9.5,28.81,41.08,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:31:32Z,live,AMAT,12:25,395.8851,0.6986,1.0233,29.15,25.2,15.42,55.0,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,LRCX,12:25,240.28,0.3073,0.3779,18.66,22.21,15.34,54.99,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:31:32Z,live,PANW,12:25,402.87,1.391,1.7202,42.35,25.78,17.52,61.29,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,NFLX,12:25,62.545,-0.1029,-0.1039,42.6,10.89,28.94,33.37,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:31:32Z,live,ARM,12:25,225.99,0.0997,0.2426,12.91,20.27,22.12,49.41,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:31:32Z,live,CRWD,12:25,268.3901,0.5474,0.643,31.48,28.3,16.77,59.73,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,KLAC,12:25,153.18,0.3404,0.4125,28.56,26.87,16.31,59.8,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,AZN,12:25,169.93,-0.3332,-0.2644,31.65,12.79,35.38,35.07,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:31:32Z,live,MRVL,12:25,242.575,0.219,0.3868,25.14,28.8,17.96,56.25,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,SNDK,12:25,1304.5063,2.1155,3.3724,20.45,17.53,17.4,53.5,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:31:32Z,live,AMGN,12:25,448.26,0.4696,0.4927,34.64,25.87,9.96,61.66,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,LIN,12:25,507.05,-0.0782,-0.1617,10.79,24.65,22.3,51.8,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,SHOP,12:25,166.51,0.026,0.0103,9.18,21.28,18.11,55.11,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T17:31:32Z,live,ADI,12:25,420.17,0.9085,0.9596,33.06,29.98,12.88,59.57,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,IREN,12:25,27.215,0.0556,0.0664,17.86,23.36,17.71,52.62,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:31:32Z,live,SMCI,12:25,35.1401,0.131,0.1681,48.97,24.06,11.11,62.79,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:31:32Z,live,NBIS,12:25,170.22,0.7817,0.92,37.9,22.63,11.75,58.1,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,AMZN,12:30,253.5,0.4316,0.5658,39.54,26.11,16.88,61.42,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:36:35Z,live,TXN,12:30,307.5,0.8764,0.9889,38.35,24.64,15.72,64.54,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:36:35Z,live,NVDA,12:30,217.82,0.0098,0.1155,18.49,14.91,27.09,47.52,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:36:35Z,live,AAPL,12:30,345.8701,-0.1399,-0.0405,17.81,22.87,22.56,48.82,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:36:35Z,live,GOOGL,12:30,321.3995,0.2437,0.3502,34.17,33.6,15.6,59.03,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,MSFT,12:30,532.58,-0.1483,-0.079,17.62,24.35,24.42,49.48,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:36:35Z,live,META,12:30,623.425,-0.6406,-0.5978,17.21,11.99,25.49,41.08,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:36:35Z,live,AVGO,12:30,342.63,0.6548,0.8409,32.01,25.52,14.14,56.57,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,TSLA,12:30,406.755,0.7271,0.9026,39.38,27.65,13.47,63.1,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,MU,12:30,932.9125,1.7768,2.0837,27.36,23.27,14.76,60.95,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,AMD,12:30,559.465,1.4145,1.8551,16.91,19.17,16.17,60.02,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:36:35Z,live,ASML,12:30,1637.8099,2.3524,3.1174,27.59,24.47,14.96,64.97,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,INTC,12:30,93.785,0.1568,0.2099,28.54,23.79,15.43,54.22,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,PLTR,12:30,199.83,-0.0176,0.0784,20.54,24.44,24.56,50.05,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:36:35Z,live,CSCO,12:30,111.84,0.0589,0.1524,30.89,20.23,22.78,44.51,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:36:35Z,live,COST,12:30,991.835,-0.9899,-1.1596,37.71,9.87,27.63,40.81,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:36:35Z,live,AMAT,12:30,396.32,0.6789,0.9544,29.16,26.63,14.53,57.53,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,LRCX,12:30,240.56,0.3172,0.3657,18.81,22.18,14.56,57.57,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:36:35Z,live,PANW,12:30,402.545,1.2633,1.6288,40.83,25.67,16.74,58.46,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,NFLX,12:30,62.57,-0.101,-0.1033,42.3,11.98,26.9,35.94,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:36:35Z,live,ARM,12:30,226.31,0.1033,0.2147,12.01,21.47,21.33,52.23,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:36:35Z,live,CRWD,12:30,268.345,0.5222,0.6189,31.31,28.89,15.86,59.1,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,KLAC,12:30,153.23,0.3303,0.396,28.74,28.95,15.2,60.56,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,AZN,12:30,169.83,-0.3378,-0.2791,32.74,12.4,34.31,33.44,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:36:35Z,live,MRVL,12:30,242.645,0.2431,0.358,25.26,29.9,17.22,56.79,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,SNDK,12:30,1303.755,1.8882,3.0756,19.42,18.8,16.67,52.26,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:36:35Z,live,AMGN,12:30,447.33,0.4032,0.4748,32.9,21.56,17.53,51.05,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,LIN,12:30,506.9799,-0.0624,-0.1419,10.15,23.34,24.23,50.6,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:36:35Z,live,SHOP,12:30,166.44,0.0355,0.0153,9.24,20.86,17.08,53.49,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T17:36:35Z,live,ADI,12:30,420.4,0.8796,0.9436,32.37,27.33,16.98,60.96,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,IREN,12:30,27.2,0.0499,0.0631,17.23,22.22,18.51,51.89,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:36:35Z,live,SMCI,12:30,35.175,0.1274,0.16,48.46,25.89,10.6,64.5,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:36:35Z,live,NBIS,12:30,170.07,0.7209,0.8802,36.65,21.37,14.16,56.67,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,AMZN,12:35,253.28,0.3929,0.5312,38.37,25.02,15.62,56.7,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:41:35Z,live,TXN,12:35,307.51,0.8444,0.96,37.34,24.38,14.88,64.62,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:41:35Z,live,NVDA,12:35,217.71,-0.0127,0.0899,19.24,14.36,26.1,45.78,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:41:35Z,live,AAPL,12:35,345.98,-0.1159,-0.0555,17.29,26.22,21.24,50.54,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:41:35Z,live,GOOGL,12:35,321.55,0.2592,0.332,34.59,34.53,14.79,60.99,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,MSFT,12:35,532.38,-0.1446,-0.0921,16.42,23.48,23.9,46.92,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:41:35Z,live,META,12:35,623.07,-0.654,-0.6091,18.56,11.29,24.0,38.84,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:41:35Z,live,AVGO,12:35,342.6,0.6131,0.7953,31.77,24.83,13.76,56.3,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,TSLA,12:35,406.34,0.6828,0.8587,39.03,26.33,12.82,58.34,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,MU,12:35,932.97,1.7677,2.0205,27.11,23.07,14.16,61.1,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,AMD,12:35,560.035,1.3849,1.761,16.71,20.35,15.33,62.24,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:41:35Z,live,ASML,12:35,1637.93,2.4604,2.986,27.47,24.25,14.27,65.18,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,INTC,12:35,93.655,0.134,0.1947,27.34,22.67,17.95,50.78,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,PLTR,12:35,199.63,-0.0312,0.0565,19.49,23.36,26.26,47.1,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:41:35Z,live,CSCO,12:35,111.755,0.0328,0.1285,29.87,18.6,26.02,41.2,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:41:35Z,live,COST,12:35,991.69,-0.9556,-1.1188,38.4,9.56,26.75,40.05,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:41:35Z,live,AMAT,12:35,396.3,0.6541,0.8944,29.18,25.31,13.82,57.37,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,LRCX,12:35,240.495,0.3162,0.3558,18.95,21.42,14.06,56.76,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:41:35Z,live,PANW,12:35,402.44,1.1404,1.5311,38.52,23.71,19.97,57.54,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,NFLX,12:35,62.5735,-0.0981,-0.1023,42.02,11.17,25.09,36.31,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:41:35Z,live,ARM,12:35,226.12,0.0898,0.1897,11.18,20.84,20.7,50.43,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:41:35Z,live,CRWD,12:35,267.995,0.4685,0.5888,30.47,26.78,18.02,54.35,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,KLAC,12:35,153.34,0.3274,0.3823,28.91,27.55,14.46,62.25,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,AZN,12:35,169.87,-0.3344,-0.2901,33.8,12.09,34.01,34.74,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:41:35Z,live,MRVL,12:35,242.75,0.2675,0.3399,25.66,30.47,16.12,57.65,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,SNDK,12:35,1302.735,1.6073,2.7819,18.1,17.91,18.27,50.55,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:41:35Z,live,AMGN,12:35,447.5,0.3602,0.4519,31.28,21.0,17.08,52.65,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,LIN,12:35,507.06,-0.043,-0.1221,9.66,22.09,23.56,51.97,30,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:41:35Z,live,SHOP,12:35,166.39,0.0385,0.02,9.29,20.35,16.66,52.3,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T17:41:35Z,live,ADI,12:35,420.585,0.8617,0.9272,32.08,28.84,16.11,62.09,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,IREN,12:35,27.165,0.042,0.0589,16.43,21.63,19.19,50.16,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:41:35Z,live,SMCI,12:35,35.135,0.12,0.152,47.62,24.68,11.44,61.05,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:41:35Z,live,NBIS,12:35,170.02,0.6611,0.8364,35.29,20.64,14.43,56.17,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,AMZN,12:40,253.595,0.3832,0.5016,37.47,24.34,14.37,61.29,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:46:35Z,live,TXN,12:40,307.65,0.8209,0.9322,36.61,24.99,14.34,65.73,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:46:35Z,live,NVDA,12:40,218.05,-0.003,0.0713,19.12,16.96,24.2,51.68,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:46:35Z,live,AAPL,12:40,345.96,-0.0973,-0.0639,16.81,25.08,20.31,50.21,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:46:35Z,live,GOOGL,12:40,322.06,0.3091,0.3274,35.67,39.41,13.2,66.81,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,MSFT,12:40,532.33,-0.1441,-0.1025,15.81,21.85,25.58,46.27,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:46:35Z,live,META,12:40,623.73,-0.6045,-0.6081,19.31,12.41,22.58,44.85,30,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:46:35Z,live,AVGO,12:40,342.89,0.5966,0.7556,31.72,25.31,13.3,58.34,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,TSLA,12:40,406.31,0.6379,0.8145,37.94,25.23,15.51,58.0,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,MU,12:40,933.43,1.7771,1.9718,26.88,22.5,13.81,62.29,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,AMD,12:40,560.3,1.3671,1.6823,16.62,19.94,14.58,63.26,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:46:35Z,live,ASML,12:40,1638.17,2.5362,2.896,27.61,25.09,13.68,65.62,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,INTC,12:40,93.715,0.1193,0.1797,26.11,21.84,17.81,52.28,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,PLTR,12:40,199.4501,-0.0558,0.0341,18.76,22.21,26.76,44.57,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:46:35Z,live,CSCO,12:40,111.62,0.0013,0.1031,29.57,17.07,28.9,36.56,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:46:35Z,live,COST,12:40,991.405,-0.9406,-1.0831,39.42,8.99,29.05,38.54,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:46:35Z,live,AMAT,12:40,396.19,0.6185,0.8392,29.03,24.28,13.94,56.44,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,LRCX,12:40,240.665,0.3254,0.3498,19.24,21.49,13.45,58.41,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:46:35Z,live,PANW,12:40,402.42,1.0296,1.4308,36.38,22.75,19.16,57.35,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,NFLX,12:40,62.5695,-0.095,-0.1008,41.94,10.5,25.08,36.06,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:46:35Z,live,ARM,12:40,226.6,0.1164,0.1751,10.9,22.43,19.36,54.68,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:46:35Z,live,CRWD,12:40,267.92,0.4151,0.554,29.21,24.97,19.28,53.36,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,KLAC,12:40,153.365,0.3234,0.3705,29.09,26.76,14.0,62.64,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,AZN,12:40,169.8775,-0.3273,-0.2975,34.45,13.19,33.03,35.0,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:46:35Z,live,MRVL,12:40,242.475,0.2617,0.3243,25.29,28.11,18.57,54.6,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,SNDK,12:40,1302.19,1.3253,2.4906,17.17,17.11,18.94,49.62,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:46:35Z,live,AMGN,12:40,447.3,0.3064,0.4228,29.39,20.08,18.27,50.56,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,LIN,12:40,507.22,-0.0145,-0.1006,9.18,24.02,22.63,54.68,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,SHOP,12:40,166.455,0.0456,0.0251,8.96,19.42,17.7,53.74,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T17:46:35Z,live,ADI,12:40,420.82,0.8565,0.9131,31.83,28.0,15.51,63.54,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,IREN,12:40,27.115,0.0314,0.0534,15.28,20.97,21.1,47.71,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:46:35Z,live,SMCI,12:40,35.115,0.1112,0.1438,46.29,23.83,13.12,59.34,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:46:35Z,live,NBIS,12:40,169.975,0.6032,0.7897,34.04,20.23,14.15,55.7,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,AMZN,12:45,253.795,0.3872,0.4787,37.06,26.27,13.59,63.9,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:51:33Z,live,TXN,12:45,307.59,0.7884,0.9034,36.01,24.98,13.97,64.79,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:51:33Z,live,NVDA,12:45,218.0319,0.0031,0.0577,18.74,17.67,23.35,51.36,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:51:33Z,live,AAPL,12:45,345.98,-0.0801,-0.0671,16.2,24.31,20.59,50.56,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:51:33Z,live,GOOGL,12:45,322.095,0.3474,0.3314,36.68,37.67,12.62,67.17,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T17:51:33Z,live,MSFT,12:45,531.915,-0.1752,-0.1171,15.71,20.47,27.33,41.22,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:51:33Z,live,META,12:45,623.9973,-0.5375,-0.594,19.13,15.24,21.41,47.12,30,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:51:33Z,live,AVGO,12:45,342.865,0.5748,0.7194,31.68,24.48,12.87,58.09,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,TSLA,12:45,405.62,0.5404,0.7597,36.21,23.55,17.9,50.68,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,MU,12:45,933.1201,1.7395,1.9254,26.36,21.53,14.5,60.93,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,AMD,12:45,559.765,1.2949,1.6048,16.54,19.17,14.02,59.74,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:51:33Z,live,ASML,12:45,1637.99,2.5522,2.8273,27.74,24.23,13.21,64.96,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,INTC,12:45,93.695,0.1049,0.1647,25.02,21.4,17.23,51.71,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,PLTR,12:45,199.48,-0.072,0.0128,18.18,21.79,27.03,45.09,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T17:51:33Z,live,CSCO,12:45,111.675,-0.0191,0.0786,29.3,16.47,27.87,39.55,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T17:51:33Z,live,COST,12:45,991.0,-0.9504,-1.0566,40.6,8.54,30.15,36.44,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:51:33Z,live,AMAT,12:45,395.8,0.5524,0.7818,28.56,23.27,14.72,53.17,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,LRCX,12:45,240.56,0.3205,0.3439,19.51,20.93,13.1,56.96,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:51:33Z,live,PANW,12:45,402.45,0.9334,1.3313,34.4,22.46,18.91,57.57,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,NFLX,12:45,62.645,-0.0855,-0.0977,40.31,15.85,23.36,44.09,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:51:33Z,live,ARM,12:45,226.485,0.1269,0.1654,10.69,21.55,18.37,53.5,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:51:33Z,live,CRWD,12:45,267.9757,0.373,0.5178,28.04,24.32,18.78,54.03,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,KLAC,12:45,153.23,0.3058,0.3576,29.06,26.03,14.43,59.07,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,AZN,12:45,169.89,-0.317,-0.3014,35.06,12.95,32.42,35.46,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:51:33Z,live,MRVL,12:45,242.715,0.2733,0.3141,24.99,27.3,17.79,56.75,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:51:33Z,live,SNDK,12:45,1302.33,1.1005,2.2126,16.31,16.43,18.19,49.87,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:51:33Z,live,AMGN,12:45,447.1815,0.2514,0.3885,27.62,19.69,17.91,49.3,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,LIN,12:45,507.54,0.0335,-0.0737,9.57,28.25,21.07,59.59,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T17:51:33Z,live,SHOP,12:45,166.01,0.0152,0.0231,9.37,17.16,23.07,43.99,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:51:33Z,live,ADI,12:45,420.955,0.8536,0.9012,31.79,28.34,14.86,64.38,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,IREN,12:45,27.125,0.0236,0.0474,14.4,20.31,21.54,48.25,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:51:33Z,live,SMCI,12:45,35.155,0.1062,0.1363,45.43,25.13,12.29,61.65,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:51:33Z,live,NBIS,12:45,169.89,0.5441,0.7406,32.14,19.19,16.5,54.77,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,AMZN,12:50,253.81,0.3871,0.4604,36.97,27.45,12.97,64.09,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:56:33Z,live,TXN,12:50,306.98,0.7052,0.8638,33.99,22.87,19.61,56.04,60,False,True,none,holding,,,,,0.0
+2026-10-27T17:56:33Z,live,NVDA,12:50,218.03,0.0078,0.0477,18.34,17.44,22.68,51.32,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:56:33Z,live,AAPL,12:50,345.91,-0.0712,-0.0679,15.93,24.73,19.25,49.26,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:56:33Z,live,GOOGL,12:50,321.83,0.3523,0.3356,37.71,36.45,11.81,61.69,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T17:56:33Z,live,MSFT,12:50,531.795,-0.2071,-0.1351,15.99,19.28,28.75,39.86,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:56:33Z,live,META,12:50,623.425,-0.5245,-0.5801,19.46,13.96,22.64,43.04,30,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:56:33Z,live,AVGO,12:50,342.615,0.5313,0.6818,31.76,24.18,12.22,55.51,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,TSLA,12:50,405.39,0.4395,0.6956,33.85,21.96,20.59,48.48,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,MU,12:50,931.71,1.5777,1.8558,24.86,19.81,17.78,55.05,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:56:33Z,live,AMD,12:50,558.73,1.141,1.512,15.47,17.91,17.36,53.54,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:56:33Z,live,ASML,12:50,1636.475,2.4149,2.7448,26.87,22.8,16.66,59.52,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,INTC,12:50,93.62,0.0864,0.1491,23.72,20.36,17.75,49.54,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:56:33Z,live,PLTR,12:50,199.2,-0.1063,-0.011,17.99,20.37,27.83,41.13,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:56:33Z,live,CSCO,12:50,111.6537,-0.0365,0.0556,28.92,16.51,26.95,38.79,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T17:56:33Z,live,COST,12:50,990.75,-0.9672,-1.0387,40.42,12.6,28.16,35.17,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:56:33Z,live,AMAT,12:50,395.38,0.4609,0.7176,27.23,21.73,17.81,49.81,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,LRCX,12:50,239.975,0.2664,0.3284,18.3,19.28,18.3,49.59,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:56:33Z,live,PANW,12:50,402.44,0.8466,1.2344,32.39,21.89,19.3,57.46,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,NFLX,12:50,62.6001,-0.0807,-0.0943,38.8,15.11,22.27,40.81,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:56:33Z,live,ARM,12:50,225.975,0.0929,0.1509,10.06,20.27,19.56,48.49,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T17:56:33Z,live,CRWD,12:50,267.785,0.3205,0.4784,27.36,25.48,17.52,51.31,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,KLAC,12:50,152.94,0.2655,0.3392,27.71,24.02,19.59,52.2,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,AZN,12:50,169.995,-0.297,-0.3005,34.93,15.57,31.1,39.3,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T17:56:33Z,live,MRVL,12:50,242.4699,0.2597,0.3032,24.51,25.77,17.81,53.94,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T17:56:33Z,live,SNDK,12:50,1301.285,0.8285,1.9358,15.89,15.38,18.98,47.92,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T17:56:33Z,live,AMGN,12:50,446.85,0.1789,0.3466,26.03,18.68,20.75,45.87,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T17:56:33Z,live,LIN,12:50,507.27,0.0492,-0.0491,9.92,26.88,20.04,54.25,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T17:56:33Z,live,SHOP,12:50,165.635,-0.0387,0.0108,10.58,15.67,26.88,37.78,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:56:33Z,live,ADI,12:50,420.55,0.8092,0.8828,31.61,27.15,14.84,59.92,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,IREN,12:50,27.105,0.0155,0.041,13.88,19.4,22.43,47.19,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T17:56:33Z,live,SMCI,12:50,35.1,0.0967,0.1284,44.64,23.78,11.64,56.87,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T17:56:33Z,live,NBIS,12:50,170.19,0.5156,0.6956,30.88,20.54,15.36,57.48,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,AMZN,12:55,253.85,0.3858,0.4454,36.74,26.06,12.92,64.64,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:01:34Z,live,TXN,12:55,307.275,0.6556,0.8221,32.11,21.69,18.6,58.93,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:01:34Z,live,NVDA,12:55,217.975,0.0069,0.0395,18.16,16.76,23.09,50.23,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:01:34Z,live,AAPL,12:55,345.98,-0.0579,-0.0659,15.68,23.98,18.67,50.63,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,GOOGL,12:55,321.73,0.3442,0.3373,37.96,34.94,14.54,59.71,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:01:34Z,live,MSFT,12:55,531.205,-0.2768,-0.1634,17.25,17.22,34.66,33.94,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,META,12:55,623.5045,-0.502,-0.5645,20.04,13.19,23.27,43.77,40,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:01:34Z,live,AVGO,12:55,342.255,0.4624,0.6379,31.1,23.05,14.6,51.94,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,TSLA,12:55,405.6,0.3722,0.6309,31.66,21.05,19.74,50.58,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,MU,12:55,931.26,1.3971,1.7641,23.14,18.83,18.57,53.28,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,AMD,12:55,559.05,1.033,1.4162,14.44,17.2,16.84,55.09,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,ASML,12:55,1637.37,2.3511,2.6661,26.06,21.8,15.92,61.57,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,INTC,12:55,93.515,0.0626,0.1318,22.1,19.54,19.97,46.59,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,PLTR,12:55,199.3501,-0.12,-0.0328,17.98,18.76,26.9,43.97,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:01:34Z,live,CSCO,12:55,111.635,-0.0513,0.0342,29.16,15.57,30.42,38.09,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:01:34Z,live,COST,12:55,991.64,-0.8984,-1.0107,39.65,13.92,25.59,42.83,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:01:34Z,live,AMAT,12:55,395.325,0.3795,0.65,25.99,21.24,17.41,49.37,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,LRCX,12:55,240.11,0.2317,0.3091,17.18,18.56,17.62,51.16,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,PANW,12:55,402.73,0.7921,1.1459,31.43,25.98,17.67,59.8,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,NFLX,12:55,62.585,-0.0771,-0.0909,38.18,14.27,26.58,39.74,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:01:34Z,live,ARM,12:55,226.03,0.0696,0.1346,9.48,19.6,20.38,49.04,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,CRWD,12:55,268.28,0.3153,0.4458,26.76,23.92,16.32,57.31,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,KLAC,12:55,153.04,0.2388,0.3191,26.45,22.71,18.52,54.18,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,AZN,12:55,169.87,-0.2878,-0.298,34.81,14.94,29.83,36.51,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:01:34Z,live,MRVL,12:55,242.7,0.2645,0.2955,24.04,24.76,17.21,56.13,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:01:34Z,live,SNDK,12:55,1300.89,0.5744,1.6635,15.59,14.7,18.62,47.16,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:01:34Z,live,AMGN,12:55,446.88,0.1225,0.3018,24.57,17.85,20.0,46.24,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,LIN,12:55,507.41,0.0722,-0.0249,10.26,25.8,19.24,56.43,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,SHOP,12:55,165.79,-0.0682,-0.005,12.0,14.58,27.39,41.46,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,ADI,12:55,420.64,0.7724,0.8607,31.15,25.81,15.44,60.57,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,IREN,12:55,27.052,0.0048,0.0338,13.65,18.47,22.88,44.41,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:01:34Z,live,SMCI,12:55,35.09,0.0874,0.1202,43.13,22.49,13.91,56.01,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:01:34Z,live,NBIS,12:55,169.78,0.4546,0.6474,29.7,19.5,14.58,52.82,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,AMZN,13:00,254.1201,0.4019,0.4367,37.04,27.6,11.57,68.19,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:06:33Z,live,TXN,13:00,307.23,0.6056,0.7788,29.9,20.46,19.98,58.3,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:06:33Z,live,NVDA,13:00,217.7701,-0.0102,0.0296,18.66,15.86,26.47,46.26,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:06:33Z,live,AAPL,13:00,345.92,-0.0516,-0.0631,15.02,22.55,19.86,49.4,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,GOOGL,13:00,321.96,0.3523,0.3403,38.36,35.4,13.91,62.68,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:06:33Z,live,MSFT,13:00,531.11,-0.3358,-0.1979,18.42,16.47,33.15,33.09,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:06:33Z,live,META,13:00,623.3597,-0.4902,-0.5496,20.57,12.63,22.15,42.7,40,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:06:33Z,live,AVGO,13:00,341.96,0.3797,0.5863,29.88,22.29,16.8,49.14,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,TSLA,13:00,406.46,0.3838,0.5815,30.73,26.24,18.03,58.14,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,MU,13:00,931.88,1.2892,1.6691,21.53,18.3,18.05,55.41,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:06:33Z,live,AMD,13:00,559.165,0.9457,1.3221,14.06,15.62,18.73,55.66,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:06:33Z,live,ASML,13:00,1637.885,2.3155,2.5959,25.52,22.4,15.42,62.74,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,INTC,13:00,93.485,0.0408,0.1136,20.94,19.01,21.39,45.75,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:06:33Z,live,PLTR,13:00,199.662,-0.1044,-0.0471,17.75,18.88,25.42,49.44,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:06:33Z,live,CSCO,13:00,111.57,-0.0674,0.0139,29.49,14.59,29.51,35.7,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:06:33Z,live,COST,13:00,991.835,-0.8187,-0.9723,38.92,13.62,25.03,44.39,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:06:33Z,live,AMAT,13:00,395.355,0.3138,0.5828,24.21,20.15,19.71,49.63,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:06:33Z,live,LRCX,13:00,240.305,0.2174,0.2907,16.45,17.07,19.61,53.42,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:06:33Z,live,PANW,13:00,403.0,0.7619,1.0691,30.56,24.95,16.92,61.9,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,NFLX,13:00,62.605,-0.0719,-0.0871,37.42,14.62,25.7,41.91,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:06:33Z,live,ARM,13:00,226.45,0.0841,0.1245,9.36,22.3,19.09,53.18,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:06:33Z,live,CRWD,13:00,268.505,0.3255,0.4217,26.94,28.17,15.41,59.74,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,KLAC,13:00,153.145,0.2235,0.3,25.29,21.91,17.87,56.23,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,AZN,13:00,169.81,-0.2822,-0.2948,35.08,14.12,31.84,35.22,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:06:33Z,live,MRVL,13:00,242.22,0.2269,0.2818,22.93,23.05,19.47,50.7,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:06:33Z,live,SNDK,13:00,1298.1,0.1462,1.36,16.11,13.81,21.98,42.13,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:06:33Z,live,AMGN,13:00,447.01,0.0873,0.2589,23.22,17.32,19.41,47.88,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:06:33Z,live,LIN,13:00,507.37,0.0861,-0.0027,10.56,25.1,18.71,55.62,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:06:33Z,live,SHOP,13:00,165.9,-0.0817,-0.0204,12.63,17.29,26.33,43.99,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:06:33Z,live,ADI,13:00,420.59,0.7307,0.8347,30.66,24.93,15.19,59.98,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,IREN,13:00,27.0391,-0.0046,0.0261,14.08,17.53,26.08,43.73,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:06:33Z,live,SMCI,13:00,35.085,0.0787,0.1119,41.74,21.84,13.5,55.57,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:06:33Z,live,NBIS,13:00,170.045,0.4228,0.6025,28.05,18.2,15.98,55.34,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:11:33Z,live,AMZN,13:05,253.81,0.3852,0.4264,37.45,26.32,10.55,60.67,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:11:33Z,live,TXN,13:05,306.84,0.5284,0.7288,27.87,19.47,18.9,53.01,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:11:33Z,live,NVDA,13:05,217.665,-0.0318,0.0173,19.48,15.01,27.96,44.33,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:11:33Z,live,AAPL,13:05,345.73,-0.0612,-0.0627,14.22,20.87,19.34,45.63,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:11:33Z,live,GOOGL,13:05,321.8487,0.3457,0.3414,38.31,33.73,15.28,60.36,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:11:33Z,live,MSFT,13:05,531.33,-0.3607,-0.2305,19.61,15.69,32.6,37.03,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:11:33Z,live,META,13:05,623.11,-0.4953,-0.5388,21.05,12.07,21.17,40.84,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:11:33Z,live,AVGO,13:05,341.525,0.2758,0.5242,27.77,20.63,20.5,45.28,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:11:33Z,live,TSLA,13:05,406.25,0.3718,0.5396,29.94,25.86,17.36,55.89,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:11:33Z,live,MU,13:05,931.9227,1.1933,1.5739,20.25,18.65,17.34,55.56,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:11:33Z,live,AMD,13:05,559.165,0.8666,1.231,13.7,14.93,17.91,55.66,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:11:33Z,live,ASML,13:05,1638.325,2.2963,2.536,25.04,22.0,15.02,63.75,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:11:33Z,live,INTC,13:05,93.4234,0.0184,0.0945,19.63,19.3,20.33,44.0,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:11:33Z,live,PLTR,13:05,199.47,-0.1064,-0.059,17.83,17.92,26.26,46.44,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:11:33Z,live,CSCO,13:05,111.47,-0.0873,-0.0063,30.18,13.63,31.12,32.34,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:11:33Z,live,COST,13:05,991.755,-0.7532,-0.9285,37.71,15.14,23.63,43.86,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:11:33Z,live,AMAT,13:05,395.27,0.252,0.5166,22.78,20.85,19.17,48.86,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:11:33Z,live,LRCX,13:05,240.265,0.2005,0.2727,15.45,18.06,18.98,52.88,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:11:33Z,live,PANW,13:05,402.72,0.7072,0.9967,28.81,23.47,20.78,58.49,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:11:33Z,live,NFLX,13:05,62.625,-0.0654,-0.0828,36.06,16.98,24.61,44.09,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:11:33Z,live,ARM,13:05,226.44,0.0936,0.1183,9.53,23.03,18.17,53.07,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:11:33Z,live,CRWD,13:05,268.16,0.3023,0.3978,26.2,26.48,18.91,54.61,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:11:33Z,live,KLAC,13:05,153.2,0.2134,0.2827,24.41,22.45,17.31,57.31,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:11:33Z,live,AZN,13:05,169.9,-0.2674,-0.2894,35.33,13.59,30.64,38.72,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:11:33Z,live,MRVL,13:05,242.17,0.1909,0.2636,21.82,22.23,19.16,50.15,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:11:33Z,live,SNDK,13:05,1297.4791,-0.2404,1.04,16.97,13.04,23.26,41.07,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:11:33Z,live,AMGN,13:05,446.87,0.0475,0.2166,22.38,16.25,20.42,46.24,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:11:33Z,live,LIN,13:05,507.49,0.1056,0.019,11.23,26.43,17.64,57.6,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:11:33Z,live,SHOP,13:05,165.97,-0.0858,-0.0334,12.91,18.14,25.35,45.61,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:11:33Z,live,ADI,13:05,420.57,0.6882,0.8054,30.63,26.93,14.4,59.74,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:11:33Z,live,IREN,13:05,26.99,-0.0159,0.0177,13.64,20.23,23.72,41.17,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:11:33Z,live,SMCI,13:05,34.97,0.0618,0.1019,38.89,19.32,20.04,46.38,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:11:33Z,live,NBIS,13:05,169.8,0.3736,0.5567,26.78,18.6,15.11,52.54,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:16:34Z,live,AMZN,13:10,254.02,0.3845,0.4181,37.83,25.09,10.06,63.6,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:16:34Z,live,TXN,13:10,307.13,0.4851,0.68,25.94,18.22,18.51,56.19,30,False,True,none,holding,,,,,0.0
+2026-10-27T18:16:34Z,live,NVDA,13:10,217.67,-0.048,0.0042,20.4,14.35,28.11,44.45,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:16:34Z,live,AAPL,13:10,345.695,-0.0708,-0.0643,13.29,20.0,20.51,44.95,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:16:34Z,live,GOOGL,13:10,321.95,0.3447,0.3421,37.92,31.74,16.02,61.75,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:16:34Z,live,MSFT,13:10,531.245,-0.3829,-0.2609,20.88,14.49,31.84,36.14,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:16:34Z,live,META,13:10,622.95,-0.5064,-0.5323,21.32,12.09,20.08,39.65,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:16:34Z,live,AVGO,13:10,341.855,0.2176,0.4629,25.82,19.45,19.63,48.58,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:16:34Z,live,TSLA,13:10,406.07,0.3438,0.5004,28.64,24.76,19.53,53.97,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:16:34Z,live,MU,13:10,932.245,1.1303,1.4852,19.29,18.97,16.56,56.74,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:16:34Z,live,AMD,13:10,559.63,0.8318,1.1512,13.1,15.14,16.81,58.17,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:16:34Z,live,ASML,13:10,1639.665,2.362,2.5012,25.17,24.14,13.9,66.72,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:16:34Z,live,INTC,13:10,93.415,-0.0001,0.0756,18.62,18.59,20.7,43.75,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:16:34Z,live,PLTR,13:10,199.63,-0.0939,-0.066,17.95,17.19,25.52,49.2,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:16:34Z,live,CSCO,13:10,111.565,-0.0943,-0.0239,30.84,12.69,29.23,38.29,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:16:34Z,live,COST,13:10,992.24,-0.6547,-0.8737,36.37,15.22,22.37,47.89,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:16:34Z,live,AMAT,13:10,395.75,0.2389,0.4611,21.74,21.33,18.11,53.26,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:16:34Z,live,LRCX,13:10,240.39,0.195,0.2572,14.82,17.16,19.61,54.43,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:16:34Z,live,PANW,13:10,403.04,0.6818,0.9337,27.19,22.2,19.64,61.12,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:16:34Z,live,NFLX,13:10,62.635,-0.0588,-0.078,34.79,15.96,23.12,45.19,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:16:34Z,live,ARM,13:10,226.915,0.138,0.1223,10.39,26.25,16.95,57.58,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T18:16:34Z,live,CRWD,13:10,268.56,0.3126,0.3808,25.59,25.21,17.65,59.01,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:16:34Z,live,KLAC,13:10,153.54,0.2302,0.2722,24.68,27.44,15.38,63.32,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:16:34Z,live,AZN,13:10,169.995,-0.2452,-0.2805,34.59,17.25,28.73,42.27,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:16:34Z,live,MRVL,13:10,242.0057,0.1474,0.2404,21.02,22.52,18.19,48.31,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:16:34Z,live,SNDK,13:10,1296.68,-0.6044,0.7111,17.97,12.48,23.66,39.7,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:16:34Z,live,AMGN,13:10,446.8602,0.015,0.1763,21.61,15.47,19.57,46.12,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:16:34Z,live,LIN,13:10,507.33,0.1069,0.0366,11.82,25.22,17.03,54.13,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:16:34Z,live,SHOP,13:10,165.83,-0.0991,-0.0466,12.56,19.88,23.37,42.94,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:16:34Z,live,ADI,13:10,421.07,0.6869,0.7817,30.69,26.01,13.55,63.78,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:16:34Z,live,IREN,13:10,27.005,-0.0234,0.0095,13.53,19.04,24.31,42.28,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:16:34Z,live,SMCI,13:10,34.97,0.0479,0.0911,37.09,17.79,23.47,46.38,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:16:34Z,live,NBIS,13:10,169.64,0.3179,0.5089,25.08,17.86,16.81,50.74,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:21:34Z,live,AMZN,13:15,254.18,0.3924,0.4129,38.56,27.13,9.51,65.69,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:21:34Z,live,TXN,13:15,307.535,0.4779,0.6396,24.67,20.62,17.5,60.24,50,False,True,none,holding,,,,,0.0
+2026-10-27T18:21:34Z,live,NVDA,13:15,217.725,-0.0558,-0.0078,21.1,14.76,27.5,45.82,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:21:34Z,live,AAPL,13:15,345.6,-0.0851,-0.0685,12.68,19.19,21.1,43.07,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:21:34Z,live,GOOGL,13:15,321.94,0.3392,0.3415,37.58,31.65,15.88,61.52,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:21:34Z,live,MSFT,13:15,531.26,-0.3947,-0.2877,22.06,13.92,30.58,36.43,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:21:34Z,live,META,13:15,622.625,-0.5353,-0.5329,22.24,11.43,23.32,37.28,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:21:34Z,live,AVGO,13:15,341.8615,0.17,0.4043,23.98,19.15,19.11,48.65,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:21:34Z,live,TSLA,13:15,405.615,0.2816,0.4567,26.87,22.88,21.21,49.34,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:21:34Z,live,MU,13:15,930.6095,0.9376,1.3757,18.2,17.66,19.13,49.54,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:21:34Z,live,AMD,13:15,559.775,0.8067,1.0823,12.52,14.96,16.54,58.95,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:21:34Z,live,ASML,13:15,1641.97,2.5704,2.515,26.15,29.14,12.83,71.1,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:21:34Z,live,INTC,13:15,93.325,-0.0217,0.0562,17.84,18.03,21.08,41.1,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:21:34Z,live,PLTR,13:15,199.55,-0.0895,-0.0707,18.06,16.76,24.89,47.87,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:21:34Z,live,CSCO,13:15,111.514,-0.1027,-0.0397,31.46,12.28,28.3,36.44,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:21:34Z,live,COST,13:15,991.765,-0.6079,-0.8206,35.13,14.48,21.28,44.52,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:21:34Z,live,AMAT,13:15,395.9,0.238,0.4165,21.18,23.32,17.61,54.58,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:21:34Z,live,LRCX,13:15,240.5,0.1973,0.2452,13.79,19.0,18.85,55.81,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:21:34Z,live,PANW,13:15,403.085,0.6578,0.8786,26.04,23.78,19.01,61.49,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:21:34Z,live,NFLX,13:15,62.69,-0.0485,-0.0721,32.64,19.69,21.62,50.94,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:21:34Z,live,ARM,13:15,226.785,0.1607,0.13,11.18,25.01,16.15,56.0,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T18:21:34Z,live,CRWD,13:15,268.3293,0.2987,0.3644,25.02,24.27,16.99,55.66,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:21:34Z,live,KLAC,13:15,153.68,0.2518,0.2681,25.34,29.83,14.69,65.48,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:21:34Z,live,AZN,13:15,169.945,-0.2289,-0.2702,33.9,16.33,27.2,40.93,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:21:34Z,live,MRVL,13:15,242.03,0.1136,0.215,20.19,21.71,17.96,48.61,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:21:34Z,live,SNDK,13:15,1295.14,-1.0055,0.3678,18.96,12.1,23.38,37.12,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:21:34Z,live,AMGN,13:15,446.89,-0.0082,0.1394,20.91,15.23,19.27,46.57,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:21:34Z,live,LIN,13:15,507.34,0.1075,0.0508,12.36,25.02,16.89,54.31,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:21:34Z,live,SHOP,13:15,165.78,-0.1125,-0.0598,12.92,18.66,26.61,42.0,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:21:34Z,live,ADI,13:15,421.74,0.7315,0.7717,31.61,31.48,12.4,68.37,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:21:34Z,live,IREN,13:15,27.0001,-0.0293,0.0017,13.31,18.71,23.07,42.0,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:21:34Z,live,SMCI,13:15,34.99,0.038,0.0805,35.13,18.76,22.77,48.11,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:21:34Z,live,NBIS,13:15,169.81,0.2843,0.464,23.51,17.44,16.42,52.6,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:26:32Z,live,AMZN,13:20,254.02,0.3813,0.4066,39.12,25.64,9.4,61.86,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:26:32Z,live,TXN,13:20,307.31,0.4489,0.6015,23.6,19.9,16.38,57.08,50,False,True,none,holding,,,,,0.0
+2026-10-27T18:26:32Z,live,NVDA,13:20,217.72,-0.0616,-0.0185,21.36,16.09,26.66,45.71,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:26:32Z,live,AAPL,13:20,345.565,-0.0982,-0.0744,12.53,18.26,22.6,42.37,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:26:32Z,live,GOOGL,13:20,321.54,0.2991,0.333,35.94,29.33,21.89,53.06,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:26:32Z,live,MSFT,13:20,531.0975,-0.4124,-0.3126,23.36,13.15,30.86,34.61,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:26:32Z,live,META,13:20,622.94,-0.5267,-0.5317,22.84,11.64,21.89,40.97,40,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:26:32Z,live,AVGO,13:20,342.84,0.2089,0.3652,23.75,26.06,17.09,57.47,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:26:32Z,live,TSLA,13:20,405.74,0.2397,0.4133,25.14,22.07,20.92,50.59,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:26:32Z,live,MU,13:20,932.525,0.9287,1.2863,17.91,23.26,17.51,56.5,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:26:32Z,live,AMD,13:20,560.035,0.7985,1.0255,11.67,16.13,15.95,60.37,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:26:32Z,live,ASML,13:20,1642.69,2.7618,2.5644,27.33,30.64,12.32,72.33,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T18:26:32Z,live,INTC,13:20,93.385,-0.0336,0.0382,16.85,18.93,20.49,43.55,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:26:32Z,live,PLTR,13:20,199.49,-0.0897,-0.0745,18.42,16.11,25.77,46.85,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:26:32Z,live,CSCO,13:20,111.5,-0.1093,-0.0536,32.32,11.71,29.72,35.92,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:26:32Z,live,COST,13:20,991.04,-0.6222,-0.7809,34.79,13.54,25.3,39.9,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:26:32Z,live,AMAT,13:20,395.985,0.2413,0.3814,20.92,23.89,16.78,55.35,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:26:32Z,live,LRCX,13:20,240.49,0.196,0.2353,13.21,18.06,20.23,55.64,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:26:32Z,live,PANW,13:20,402.43,0.5792,0.8187,25.16,19.89,26.21,53.51,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:26:32Z,live,NFLX,13:20,62.695,-0.0395,-0.0656,31.63,18.16,26.4,51.44,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:26:32Z,live,ARM,13:20,226.81,0.1788,0.1397,11.92,24.23,15.64,56.25,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T18:26:32Z,live,CRWD,13:20,267.82,0.2437,0.3402,23.66,21.83,24.58,49.04,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:26:32Z,live,KLAC,13:20,153.725,0.2695,0.2684,25.36,28.16,16.66,66.16,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T18:26:32Z,live,AZN,13:20,169.86,-0.2204,-0.2602,33.31,15.82,26.72,38.68,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:26:32Z,live,MRVL,13:20,242.15,0.0954,0.1911,19.5,21.35,17.3,50.15,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:26:32Z,live,SNDK,13:20,1296.33,-1.2133,0.0516,20.53,11.1,26.52,40.35,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:26:32Z,live,AMGN,13:20,446.605,-0.0491,0.1017,21.06,14.27,22.83,42.89,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:26:32Z,live,LIN,13:20,506.985,0.0785,0.0563,11.59,22.96,23.73,47.06,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:26:32Z,live,SHOP,13:20,165.675,-0.13,-0.0738,13.57,17.49,27.32,40.01,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:26:32Z,live,ADI,13:20,422.38,0.8092,0.7792,32.8,33.37,11.64,72.01,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:26:32Z,live,IREN,13:20,27.0,-0.0337,-0.0054,13.11,18.09,22.31,41.99,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:26:32Z,live,SMCI,13:20,35.0006,0.0307,0.0705,33.78,17.96,24.89,49.05,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:26:32Z,live,NBIS,13:20,169.915,0.2631,0.4238,22.43,18.55,15.65,53.76,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:31:34Z,live,AMZN,13:25,253.95,0.3626,0.3978,39.51,24.77,9.5,60.2,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:31:34Z,live,TXN,13:25,306.94,0.3916,0.5595,22.08,18.6,17.76,52.24,50,False,True,none,holding,,,,,0.0
+2026-10-27T18:31:34Z,live,NVDA,13:25,217.525,-0.0811,-0.031,22.23,15.03,30.27,41.51,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:31:34Z,live,AAPL,13:25,345.565,-0.1073,-0.081,12.39,17.55,21.72,42.37,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:31:34Z,live,GOOGL,13:25,321.5799,0.2674,0.3199,34.12,28.31,22.95,53.74,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:31:34Z,live,MSFT,13:25,530.73,-0.4509,-0.3403,24.97,12.11,32.64,30.84,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:31:34Z,live,META,13:25,622.0,-0.5889,-0.5431,23.79,10.8,23.03,34.45,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:31:34Z,live,AVGO,13:25,342.59,0.217,0.3356,23.65,25.54,16.21,54.88,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:31:34Z,live,TSLA,13:25,405.95,0.2209,0.3748,23.85,22.68,19.65,52.71,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:31:34Z,live,MU,13:25,931.94,0.8645,1.2019,17.93,23.86,16.48,54.05,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:31:34Z,live,AMD,13:25,559.68,0.7547,0.9714,10.9,15.42,15.73,57.44,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:31:34Z,live,ASML,13:25,1642.355,2.8536,2.6222,28.52,30.25,11.77,70.82,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T18:31:34Z,live,INTC,13:25,93.36,-0.0446,0.0216,15.66,19.63,19.67,42.75,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:31:34Z,live,PLTR,13:25,199.535,-0.0854,-0.0766,18.75,15.54,24.86,47.75,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:31:34Z,live,CSCO,13:25,111.49,-0.114,-0.0657,33.11,11.31,28.71,35.54,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:31:34Z,live,COST,13:25,990.77,-0.6478,-0.7543,34.77,12.75,26.27,38.31,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:31:34Z,live,AMAT,13:25,395.92,0.236,0.3523,20.67,23.36,16.4,54.59,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:31:34Z,live,LRCX,13:25,240.455,0.1899,0.2262,12.67,17.57,19.67,55.03,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:31:34Z,live,PANW,13:25,402.615,0.5258,0.7601,24.34,18.08,23.83,55.27,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:31:34Z,live,NFLX,13:25,62.615,-0.0384,-0.0601,31.03,16.34,26.26,43.78,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:31:34Z,live,ARM,13:25,226.78,0.1884,0.1495,12.34,23.44,16.38,55.84,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T18:31:34Z,live,CRWD,13:25,267.97,0.2099,0.3142,22.39,20.57,23.16,50.89,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:31:34Z,live,KLAC,13:25,153.52,0.264,0.2675,25.15,26.44,16.78,60.27,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:31:34Z,live,AZN,13:25,169.9,-0.208,-0.2498,32.55,16.28,25.82,40.34,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:31:34Z,live,MRVL,13:25,241.9589,0.0648,0.1658,18.61,20.46,17.76,47.7,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:31:34Z,live,SNDK,13:25,1296.06,-1.3839,-0.2355,20.88,14.67,24.69,39.85,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:31:34Z,live,AMGN,13:25,446.78,-0.0665,0.0681,20.51,16.42,21.48,45.73,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:31:34Z,live,LIN,13:25,507.17,0.0696,0.0589,10.82,21.9,22.21,50.75,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:31:34Z,live,SHOP,13:25,165.4054,-0.1638,-0.0918,14.44,16.35,27.72,35.38,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:31:34Z,live,ADI,13:25,422.14,0.8417,0.7917,33.97,32.78,11.15,68.81,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:31:34Z,live,IREN,13:25,27.02,-0.0351,-0.0113,12.72,18.37,21.4,43.76,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:31:34Z,live,SMCI,13:25,34.985,0.0233,0.0611,32.06,19.64,23.9,47.68,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:31:34Z,live,NBIS,13:25,169.94,0.2454,0.3881,21.58,18.72,15.16,54.05,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:36:34Z,live,AMZN,13:30,254.025,0.3499,0.3882,39.87,23.9,9.17,61.39,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:36:34Z,live,TXN,13:30,307.06,0.3517,0.5179,20.66,17.84,17.04,53.61,50,False,True,none,holding,,,,,0.0
+2026-10-27T18:36:34Z,live,NVDA,13:30,217.53,-0.095,-0.0438,23.16,13.99,29.2,41.66,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:36:34Z,live,AAPL,13:30,345.62,-0.1088,-0.0865,12.13,17.52,20.84,44.03,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:36:34Z,live,GOOGL,13:30,321.6,0.2412,0.3041,32.59,28.73,22.21,54.1,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:36:34Z,live,MSFT,13:30,530.616,-0.485,-0.3692,26.64,11.64,33.47,29.76,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:36:34Z,live,META,13:30,622.535,-0.5883,-0.5521,25.06,9.89,23.94,40.27,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:36:34Z,live,AVGO,13:30,342.31,0.1986,0.3082,23.11,24.24,17.5,52.04,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:36:34Z,live,TSLA,13:30,405.99,0.2068,0.3412,22.8,22.57,18.83,53.12,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:36:34Z,live,MU,13:30,931.97,0.8067,1.1229,17.59,23.03,17.67,54.16,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:36:34Z,live,AMD,13:30,559.94,0.7325,0.9236,10.21,14.74,15.11,59.01,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:36:34Z,live,ASML,13:30,1641.365,2.814,2.6606,28.8,28.44,14.49,66.42,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T18:36:34Z,live,INTC,13:30,93.355,-0.0531,0.0067,14.69,18.96,19.76,42.59,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:36:34Z,live,PLTR,13:30,199.54,-0.0805,-0.0774,18.92,15.83,24.31,47.86,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:36:34Z,live,CSCO,13:30,111.45,-0.1196,-0.0765,33.94,10.75,28.16,33.97,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:36:34Z,live,COST,13:30,990.67,-0.6685,-0.7371,34.81,12.28,25.63,37.71,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:36:34Z,live,AMAT,13:30,395.71,0.2124,0.3243,19.82,22.04,18.49,52.1,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:36:34Z,live,LRCX,13:30,240.655,0.199,0.2208,11.85,18.43,18.85,57.88,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:36:34Z,live,PANW,13:30,401.865,0.4181,0.6917,23.92,16.96,24.62,47.41,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:36:34Z,live,NFLX,13:30,62.59,-0.0391,-0.0559,30.48,15.24,24.5,41.69,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:36:34Z,live,ARM,13:30,226.73,0.1899,0.1576,12.5,22.64,16.85,55.12,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:36:34Z,live,CRWD,13:30,267.64,0.1547,0.2823,21.55,19.45,24.08,46.86,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:36:34Z,live,KLAC,13:30,153.415,0.2483,0.2637,24.27,24.53,18.95,57.45,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:36:34Z,live,AZN,13:30,170.06,-0.1832,-0.2365,30.97,19.27,23.76,46.58,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:36:34Z,live,MRVL,13:30,242.005,0.0437,0.1414,17.69,19.71,17.58,48.36,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:36:34Z,live,SNDK,13:30,1296.135,-1.4958,-0.4876,21.53,14.0,26.0,40.07,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:36:34Z,live,AMGN,13:30,446.38,-0.1114,0.0322,20.52,15.48,23.57,40.75,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:36:34Z,live,LIN,13:30,507.09,0.0554,0.0582,10.17,21.67,20.94,49.15,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:36:34Z,live,SHOP,13:30,165.73,-0.1625,-0.106,14.8,17.15,25.44,43.81,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:36:34Z,live,ADI,13:30,422.02,0.8479,0.8029,34.98,31.27,10.94,67.2,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:36:34Z,live,IREN,13:30,27.035,-0.0346,-0.016,12.35,17.72,20.64,45.11,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:36:34Z,live,SMCI,13:30,34.935,0.0133,0.0515,31.4,18.09,28.74,43.5,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:36:34Z,live,NBIS,13:30,170.0662,0.2389,0.3583,20.52,17.87,15.63,55.56,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:41:32Z,live,AMZN,13:35,254.07,0.3395,0.3785,40.39,24.85,8.92,62.13,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:41:32Z,live,TXN,13:35,307.0225,0.3135,0.4771,19.3,17.41,17.97,53.1,10,False,True,none,holding,,,,,0.0
+2026-10-27T18:41:32Z,live,NVDA,13:35,217.52,-0.1056,-0.0562,24.08,13.47,28.63,41.43,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:41:32Z,live,AAPL,13:35,345.9099,-0.0856,-0.0864,11.91,23.15,19.31,51.91,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:41:32Z,live,GOOGL,13:35,321.6601,0.2227,0.2879,31.64,30.89,20.91,55.23,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:41:32Z,live,MSFT,13:35,530.55,-0.5115,-0.3977,27.93,12.18,31.81,29.12,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:41:32Z,live,META,13:35,622.57,-0.5783,-0.5574,25.58,11.58,22.68,40.65,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:41:32Z,live,AVGO,13:35,342.15,0.1691,0.2803,22.4,22.6,17.38,50.44,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:41:32Z,live,TSLA,13:35,406.14,0.2054,0.314,22.28,24.24,17.72,54.71,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:41:32Z,live,MU,13:35,931.73,0.7332,1.0449,17.66,24.59,16.92,53.06,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:41:32Z,live,AMD,13:35,559.495,0.6713,0.8731,9.58,14.13,14.51,55.25,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:41:32Z,live,ASML,13:35,1639.95,2.638,2.6561,27.99,26.48,18.65,60.62,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:41:32Z,live,INTC,13:35,93.36,-0.0587,-0.0064,13.85,20.17,18.99,42.83,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:41:32Z,live,PLTR,13:35,199.4,-0.087,-0.0793,19.68,14.6,26.84,45.1,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:41:32Z,live,CSCO,13:35,111.43,-0.1242,-0.086,35.09,10.24,30.69,33.18,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:41:32Z,live,COST,13:35,991.0,-0.6508,-0.7199,34.91,11.73,25.02,41.0,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:41:32Z,live,AMAT,13:35,395.37,0.1643,0.2923,18.55,20.77,21.64,48.27,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:41:32Z,live,LRCX,13:35,240.57,0.197,0.216,11.15,17.55,18.31,56.25,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:41:32Z,live,PANW,13:35,402.12,0.3493,0.6232,24.16,15.57,27.21,50.01,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:41:32Z,live,NFLX,13:35,62.625,-0.0364,-0.052,30.09,14.34,23.89,45.6,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:41:32Z,live,ARM,13:35,226.67,0.1841,0.1629,12.86,23.24,16.3,54.21,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:41:32Z,live,CRWD,13:35,267.315,0.0837,0.2426,21.69,17.96,28.99,43.23,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:41:32Z,live,KLAC,13:35,153.27,0.2215,0.2552,22.85,23.28,21.33,53.7,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:41:32Z,live,AZN,13:35,170.18,-0.152,-0.2196,29.05,24.05,22.12,50.74,80,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:41:32Z,live,MRVL,13:35,242.11,0.0351,0.1201,17.31,21.57,16.81,49.9,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:41:32Z,live,SNDK,13:35,1298.48,-1.3794,-0.6659,20.44,20.89,23.7,46.68,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:41:32Z,live,AMGN,13:35,446.54,-0.1325,-0.0008,20.01,16.65,21.78,43.4,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:41:32Z,live,LIN,13:35,506.835,0.0233,0.0513,10.3,20.2,25.7,44.36,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:41:32Z,live,SHOP,13:35,165.77,-0.1565,-0.1161,14.95,17.54,24.7,44.77,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:41:32Z,live,ADI,13:35,422.24,0.8608,0.8145,35.48,29.48,12.05,68.65,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:41:32Z,live,IREN,13:35,27.005,-0.0363,-0.02,11.49,19.65,19.53,42.89,30,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:41:32Z,live,SMCI,13:35,34.97,0.0081,0.0428,30.62,17.66,26.79,47.0,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:41:32Z,live,NBIS,13:35,170.29,0.2489,0.3364,20.67,22.81,14.38,58.19,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:46:32Z,live,AMZN,13:40,254.28,0.3443,0.3716,41.29,26.32,8.08,65.43,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:46:32Z,live,TXN,13:40,307.19,0.2934,0.4403,18.43,19.73,17.11,55.17,40,False,True,none,holding,,,,,0.0
+2026-10-27T18:46:32Z,live,NVDA,13:40,217.53,-0.1119,-0.0673,25.05,12.88,28.48,41.77,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:46:32Z,live,AAPL,13:40,345.8,-0.0753,-0.0841,11.7,22.29,18.59,49.09,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:46:32Z,live,GOOGL,13:40,321.95,0.2288,0.276,30.96,30.48,19.46,60.31,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:46:32Z,live,MSFT,13:40,530.8,-0.5064,-0.4194,29.22,11.47,31.09,34.81,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:46:32Z,live,META,13:40,622.86,-0.5407,-0.5541,26.38,10.83,23.43,43.77,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:46:32Z,live,AVGO,13:40,342.08,0.1385,0.252,21.23,21.78,19.29,49.72,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:46:32Z,live,TSLA,13:40,406.6298,0.241,0.2994,22.22,25.15,16.25,59.55,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:46:32Z,live,MU,13:40,932.365,0.7178,0.9795,17.89,24.48,16.03,55.62,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:46:32Z,live,AMD,13:40,559.73,0.6344,0.8254,9.55,13.52,16.24,56.82,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:46:32Z,live,ASML,13:40,1639.0546,2.3987,2.6046,26.84,25.36,19.97,57.22,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:46:32Z,live,INTC,13:40,93.3584,-0.0626,-0.0176,13.08,19.6,18.45,42.77,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:46:32Z,live,PLTR,13:40,199.555,-0.0787,-0.0792,20.38,13.77,25.31,48.63,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:46:32Z,live,CSCO,13:40,111.385,-0.13,-0.0948,36.26,9.74,30.41,31.41,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:46:32Z,live,COST,13:40,990.79,-0.6462,-0.7051,35.04,11.11,24.08,39.56,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:46:32Z,live,AMAT,13:40,395.1,0.1033,0.2545,17.59,19.85,21.96,45.41,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:46:32Z,live,LRCX,13:40,240.45,0.1837,0.2096,10.5,16.91,17.64,53.93,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:46:32Z,live,PANW,13:40,401.98,0.2803,0.5546,23.35,19.24,24.89,48.59,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:46:32Z,live,NFLX,13:40,62.65,-0.0319,-0.048,29.72,13.48,22.46,48.27,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:46:32Z,live,ARM,13:40,226.66,0.1766,0.1656,12.81,22.53,17.65,54.05,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:46:32Z,live,CRWD,13:40,267.51,0.0427,0.2026,21.33,19.2,26.88,45.93,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:46:32Z,live,KLAC,13:40,153.28,0.1989,0.244,21.45,22.41,21.01,53.93,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:46:32Z,live,AZN,13:40,170.07,-0.1347,-0.2026,27.4,23.16,20.6,47.11,80,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:46:32Z,live,MRVL,13:40,242.1485,0.031,0.1023,16.88,20.97,16.73,50.48,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:46:32Z,live,SNDK,13:40,1299.69,-1.1759,-0.7679,19.43,19.63,22.27,49.77,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:46:32Z,live,AMGN,13:40,446.44,-0.1555,-0.0317,19.54,15.74,20.59,42.13,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:46:32Z,live,LIN,13:40,506.91,0.0039,0.0418,10.42,19.42,24.71,46.03,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:46:32Z,live,SHOP,13:40,165.755,-0.1511,-0.1231,15.65,16.32,27.02,44.46,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:46:32Z,live,ADI,13:40,422.16,0.8546,0.8225,35.99,28.72,11.57,67.48,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:46:32Z,live,IREN,13:40,27.0301,-0.0351,-0.023,10.86,18.77,19.77,45.31,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:46:32Z,live,SMCI,13:40,34.9899,0.0056,0.0354,30.11,16.46,26.57,48.94,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:46:32Z,live,NBIS,13:40,170.49,0.2699,0.3231,20.81,21.91,13.81,60.43,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:53:12Z,live,AMZN,13:45,254.31,0.3464,0.3666,42.43,27.76,7.55,65.88,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:53:12Z,live,TXN,13:45,306.9,0.2511,0.4025,17.27,18.45,19.31,50.97,10,False,True,none,holding,,,,,0.0
+2026-10-27T18:53:12Z,live,NVDA,13:45,217.5895,-0.1108,-0.076,25.55,13.87,26.97,43.86,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:53:12Z,live,AAPL,13:45,345.73,-0.0719,-0.0817,10.94,20.6,20.18,47.32,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:53:12Z,live,GOOGL,13:45,321.815,0.2202,0.2649,30.39,29.28,18.32,57.06,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:53:12Z,live,MSFT,13:45,531.07,-0.4752,-0.4306,28.93,17.26,28.83,40.38,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:53:12Z,live,META,13:45,622.82,-0.5083,-0.5449,27.03,10.45,21.94,43.43,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:53:12Z,live,AVGO,13:45,342.35,0.1344,0.2285,20.71,24.2,18.25,52.54,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:53:12Z,live,TSLA,13:45,406.635,0.2665,0.2928,22.68,27.81,15.45,59.6,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:53:12Z,live,MU,13:45,931.93,0.6629,0.9162,17.49,22.75,17.75,53.47,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:53:12Z,live,AMD,13:45,559.585,0.5867,0.7776,9.48,13.26,15.76,55.53,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:53:12Z,live,ASML,13:45,1639.695,2.2349,2.5307,25.77,24.5,19.26,58.99,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:53:12Z,live,INTC,13:45,93.38,-0.0632,-0.0267,12.18,18.61,18.78,43.95,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:53:12Z,live,PLTR,13:45,199.8,-0.0518,-0.0737,19.86,18.23,23.69,53.7,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:53:12Z,live,CSCO,13:45,111.37,-0.1342,-0.1027,36.68,11.33,27.85,30.82,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:53:12Z,live,COST,13:45,991.025,-0.6165,-0.6874,35.05,11.12,23.18,42.0,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:53:12Z,live,AMAT,13:45,395.9,0.1181,0.2272,17.01,24.01,19.85,54.08,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:53:12Z,live,LRCX,13:45,240.64,0.1863,0.2049,9.92,17.47,16.66,56.95,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:53:12Z,live,PANW,13:45,402.92,0.298,0.5033,22.96,17.26,24.8,57.36,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:53:12Z,live,NFLX,13:45,62.575,-0.0339,-0.0452,29.77,12.28,23.0,41.66,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:53:12Z,live,ARM,13:45,227.1168,0.2052,0.1735,14.03,29.37,15.86,59.85,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T18:53:12Z,live,CRWD,13:45,268.365,0.0783,0.1777,19.92,23.31,24.05,55.88,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:53:12Z,live,KLAC,13:45,153.17,0.1701,0.2292,20.0,20.85,21.35,51.02,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:53:12Z,live,AZN,13:45,170.15,-0.1132,-0.1847,25.86,22.15,19.7,49.91,80,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:53:12Z,live,MRVL,13:45,242.155,0.028,0.0875,16.5,20.63,16.35,50.58,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:53:12Z,live,SNDK,13:45,1297.44,-1.1825,-0.8509,18.74,18.23,22.14,44.6,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:53:12Z,live,AMGN,13:45,446.57,-0.1614,-0.0576,19.09,15.32,20.04,44.41,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:53:12Z,live,LIN,13:45,506.89,-0.0129,0.0309,10.56,18.73,24.06,45.63,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:53:12Z,live,SHOP,13:45,165.9,-0.1336,-0.1252,15.82,17.92,25.83,48.15,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:53:12Z,live,ADI,13:45,421.84,0.8145,0.8209,35.53,27.16,14.76,62.88,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:53:12Z,live,IREN,13:45,27.045,-0.0326,-0.025,10.27,18.05,19.01,46.75,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:53:12Z,live,SMCI,13:45,35.005,0.0047,0.0292,29.3,17.58,25.69,50.42,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:53:12Z,live,NBIS,13:45,170.37,0.2736,0.3132,20.68,20.87,14.23,58.4,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:58:17Z,live,AMZN,13:50,254.38,0.3498,0.3632,43.52,26.89,7.21,66.98,60,False,True,none,holding,,,,,0.0
+2026-10-27T18:58:17Z,live,TXN,13:50,307.19,0.2383,0.3696,16.18,19.2,18.46,54.68,40,False,True,none,holding,,,,,0.0
+2026-10-27T18:58:17Z,live,NVDA,13:50,217.62,-0.1063,-0.0821,25.78,14.3,25.84,44.95,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:58:17Z,live,AAPL,13:50,345.805,-0.0624,-0.0778,10.23,19.72,19.32,49.42,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:58:17Z,live,GOOGL,13:50,321.73,0.2041,0.2527,29.75,27.49,17.79,55.05,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:58:17Z,live,MSFT,13:50,531.09,-0.4437,-0.4332,28.82,16.59,29.15,40.79,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:58:17Z,live,META,13:50,622.36,-0.5139,-0.5387,27.48,10.37,20.71,39.63,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:58:17Z,live,AVGO,13:50,342.36,0.1306,0.2089,20.17,23.19,17.83,52.64,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T18:58:17Z,live,TSLA,13:50,407.095,0.3202,0.2983,23.4,27.59,13.96,63.8,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T18:58:17Z,live,MU,13:50,932.02,0.6195,0.8568,17.12,22.0,17.16,53.87,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:58:17Z,live,AMD,13:50,559.5886,0.5429,0.7307,9.68,12.7,16.24,55.56,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:58:17Z,live,ASML,13:50,1639.985,2.1043,2.4454,25.08,25.82,18.66,59.8,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T18:58:17Z,live,INTC,13:50,93.53,-0.051,-0.0316,12.22,22.23,17.18,51.47,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:58:17Z,live,PLTR,13:50,199.64,-0.0429,-0.0676,19.33,17.45,22.41,50.21,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:58:17Z,live,CSCO,13:50,111.35,-0.1376,-0.1097,37.17,10.54,26.82,30.01,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:58:17Z,live,COST,13:50,991.09,-0.581,-0.6661,35.2,10.65,23.22,42.69,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:58:17Z,live,AMAT,13:50,395.93,0.1307,0.2079,16.47,23.39,19.34,54.38,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:58:17Z,live,LRCX,13:50,240.7,0.191,0.2021,9.51,17.49,16.09,57.89,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:58:17Z,live,PANW,13:50,402.27,0.2566,0.454,22.6,16.34,23.47,50.9,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T18:58:17Z,live,NFLX,13:50,62.615,-0.032,-0.0425,29.81,11.75,22.0,45.92,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:58:17Z,live,ARM,13:50,227.0,0.216,0.182,15.16,28.36,15.31,57.84,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T18:58:17Z,live,CRWD,13:50,267.925,0.0702,0.1562,18.82,21.52,23.54,50.71,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T18:58:17Z,live,KLAC,13:50,153.24,0.1511,0.2136,18.65,20.1,20.58,52.76,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:58:17Z,live,AZN,13:50,170.031,-0.1046,-0.1687,24.13,20.95,21.65,46.01,40,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:58:17Z,live,MRVL,13:50,242.4,0.0449,0.0789,16.72,23.24,15.61,54.49,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T18:58:17Z,live,SNDK,13:50,1296.09,-1.282,-0.9371,18.57,16.76,23.3,41.8,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:58:17Z,live,AMGN,13:50,446.445,-0.1741,-0.0809,18.87,14.68,20.27,42.67,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T18:58:17Z,live,LIN,13:50,506.72,-0.0395,0.0168,11.27,17.64,26.7,42.33,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T18:58:17Z,live,SHOP,13:50,165.77,-0.1288,-0.1259,15.8,18.02,24.61,45.25,0,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:58:17Z,live,ADI,13:50,422.585,0.8333,0.8234,35.67,29.51,13.41,68.3,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T18:58:17Z,live,IREN,13:50,27.035,-0.0311,-0.0262,9.66,18.48,17.83,45.88,30,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T18:58:17Z,live,SMCI,13:50,35.015,0.0048,0.0243,28.29,18.2,24.7,51.43,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T18:58:17Z,live,NBIS,13:50,170.24,0.2631,0.3032,19.61,19.38,17.28,56.2,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:03:17Z,live,AMZN,13:55,254.55,0.362,0.363,44.89,29.51,6.78,69.54,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:03:17Z,live,TXN,13:55,307.25,0.2303,0.3418,15.74,21.35,17.47,55.44,40,False,True,none,holding,,,,,0.0
+2026-10-27T19:03:17Z,live,NVDA,13:55,217.65,-0.0991,-0.0855,25.19,17.23,24.52,46.06,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T19:03:17Z,live,AAPL,13:55,346.46,-0.002,-0.0627,11.6,30.2,16.51,63.2,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:03:17Z,live,GOOGL,13:55,321.64,0.1821,0.2386,28.62,25.84,19.52,52.93,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:03:17Z,live,MSFT,13:55,531.225,-0.4032,-0.4272,29.57,14.26,32.7,43.56,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:03:17Z,live,META,13:55,622.475,-0.5032,-0.5316,28.11,9.84,21.09,41.02,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:03:17Z,live,AVGO,13:55,342.46,0.134,0.1939,20.35,26.49,16.69,53.76,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:03:17Z,live,TSLA,13:55,406.915,0.3443,0.3075,24.24,27.19,13.02,61.12,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:03:17Z,live,MU,13:55,932.6552,0.6291,0.8113,17.23,23.87,16.39,56.68,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:03:17Z,live,AMD,13:55,559.618,0.5048,0.6855,9.49,13.59,15.67,55.79,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:03:17Z,live,ASML,13:55,1639.1501,1.9113,2.3386,24.09,24.76,19.77,56.34,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:03:17Z,live,INTC,13:55,93.515,-0.042,-0.0337,12.68,23.4,16.04,50.73,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:03:17Z,live,PLTR,13:55,200.082,-0.0002,-0.0541,17.95,20.29,20.25,58.27,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:03:17Z,live,CSCO,13:55,111.44,-0.1315,-0.114,37.54,10.24,25.26,37.91,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:03:17Z,live,COST,13:55,990.89,-0.5626,-0.6454,35.97,9.83,26.55,41.08,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:03:17Z,live,AMAT,13:55,395.401,0.0969,0.1857,15.31,21.9,22.0,48.5,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:03:17Z,live,LRCX,13:55,240.34,0.1638,0.1945,9.18,16.12,17.77,50.74,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:03:17Z,live,PANW,13:55,402.62,0.2492,0.413,22.4,15.66,23.39,53.91,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T19:03:17Z,live,NFLX,13:55,62.635,-0.0285,-0.0397,28.92,14.8,21.01,47.96,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:03:17Z,live,ARM,13:55,226.75,0.202,0.186,15.35,26.13,18.26,53.69,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:03:17Z,live,CRWD,13:55,268.145,0.0806,0.1411,17.87,20.27,22.67,53.05,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:03:17Z,live,KLAC,13:55,153.14,0.1266,0.1962,17.47,20.46,19.63,50.02,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:03:17Z,live,AZN,13:55,170.065,-0.0939,-0.1537,22.79,20.0,22.32,47.28,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:03:17Z,live,MRVL,13:55,242.46,0.0623,0.0756,17.26,24.67,15.04,55.41,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:03:17Z,live,SNDK,13:55,1296.51,-1.3118,-1.012,18.4,16.04,22.29,43.0,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:03:17Z,live,AMGN,13:55,446.59,-0.1705,-0.0989,18.77,13.97,19.91,45.35,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:03:17Z,live,LIN,13:55,506.925,-0.0436,0.0047,11.74,17.23,24.72,47.29,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:03:17Z,live,SHOP,13:55,165.8641,-0.116,-0.1239,15.77,17.27,23.59,47.7,30,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:03:17Z,live,ADI,13:55,423.305,0.8959,0.8379,36.65,35.69,12.09,72.48,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:03:17Z,live,IREN,13:55,27.085,-0.0256,-0.0261,9.41,19.27,17.05,50.83,60,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:03:17Z,live,SMCI,13:55,35.025,0.0055,0.0206,26.78,20.05,23.09,52.47,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:03:17Z,live,NBIS,13:55,170.29,0.2558,0.2937,18.94,20.09,16.37,56.88,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:08:18Z,live,AMZN,14:00,254.48,0.3619,0.3628,46.22,28.32,6.32,67.23,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:08:18Z,live,TXN,14:00,307.12,0.211,0.3156,16.35,24.34,14.84,53.37,40,False,True,none,holding,,,,,0.0
+2026-10-27T19:08:18Z,live,NVDA,14:00,217.85,-0.0764,-0.0837,23.94,19.49,22.72,52.88,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:08:18Z,live,AAPL,14:00,345.98,0.007,-0.0487,12.94,26.85,14.35,52.02,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:08:18Z,live,GOOGL,14:00,321.9,0.1834,0.2276,28.2,28.3,17.81,57.97,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:08:18Z,live,MSFT,14:00,531.45,-0.3489,-0.4115,28.96,19.57,29.98,47.94,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:08:18Z,live,META,14:00,622.57,-0.4815,-0.5216,28.21,10.92,20.05,42.2,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:08:18Z,live,AVGO,14:00,342.79,0.1615,0.1874,20.93,27.7,15.4,57.32,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:08:18Z,live,TSLA,14:00,407.47,0.4035,0.3267,25.41,28.31,11.96,65.88,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:08:18Z,live,MU,14:00,932.28,0.5995,0.7689,17.67,24.39,15.13,54.56,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:08:18Z,live,AMD,14:00,560.26,0.5204,0.6525,9.61,17.84,14.26,60.7,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:08:18Z,live,ASML,14:00,1638.56,1.6913,2.2091,22.54,22.42,21.37,53.97,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:08:18Z,live,INTC,14:00,93.41,-0.0429,-0.0355,12.25,20.76,18.19,45.82,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:08:18Z,live,PLTR,14:00,200.44,0.0619,-0.0309,17.89,26.18,18.55,63.43,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:08:18Z,live,CSCO,14:00,111.36,-0.1316,-0.1176,37.35,11.35,23.48,34.21,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:08:18Z,live,COST,14:00,991.49,-0.4938,-0.6151,35.44,13.68,24.6,47.5,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:08:18Z,live,AMAT,14:00,395.515,0.0784,0.1643,14.57,21.94,19.86,49.76,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:08:18Z,live,LRCX,14:00,240.41,0.1462,0.1848,9.28,14.37,17.77,51.99,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:08:18Z,live,PANW,14:00,402.325,0.217,0.3738,21.94,16.26,22.45,51.06,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T19:08:18Z,live,NFLX,14:00,62.7899,-0.0131,-0.0344,28.03,24.92,17.91,60.43,80,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:08:18Z,live,ARM,14:00,226.74,0.1879,0.1864,15.23,23.58,17.91,53.52,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:08:18Z,live,CRWD,14:00,268.18,0.0906,0.131,16.67,22.19,21.73,53.43,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:08:18Z,live,KLAC,14:00,153.06,0.0996,0.1769,17.04,21.89,17.38,47.88,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:08:18Z,live,AZN,14:00,170.13,-0.0793,-0.1388,21.8,24.75,20.71,49.71,70,True,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:08:18Z,live,MRVL,14:00,242.245,0.0582,0.0721,18.61,27.96,13.11,51.37,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:08:18Z,live,SNDK,14:00,1297.83,-1.2149,-1.0526,17.63,18.0,20.96,46.72,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:08:18Z,live,AMGN,14:00,447.03,-0.1307,-0.1052,17.68,19.88,18.54,52.58,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:08:18Z,live,LIN,14:00,506.995,-0.0406,-0.0044,11.63,19.38,23.8,48.9,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:08:18Z,live,SHOP,14:00,165.84,-0.1066,-0.1205,15.96,16.3,23.64,47.12,30,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:08:18Z,live,ADI,14:00,423.38,0.9407,0.8584,37.97,37.13,10.75,72.88,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:08:18Z,live,IREN,14:00,27.2323,-0.0092,-0.0227,11.18,29.99,14.7,61.89,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:08:18Z,live,SMCI,14:00,35.07,0.0097,0.0184,24.9,21.88,21.68,56.93,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:08:18Z,live,NBIS,14:00,170.63,0.2743,0.2898,19.07,23.13,15.15,61.24,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:13:17Z,live,AMZN,14:05,254.52,0.3608,0.3624,47.45,27.01,6.03,67.89,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:13:17Z,live,TXN,14:05,307.2835,0.2066,0.2938,16.91,22.35,13.62,55.61,40,False,True,none,holding,,,,,0.0
+2026-10-27T19:13:17Z,live,NVDA,14:05,217.7001,-0.0697,-0.0809,22.72,18.41,21.12,47.98,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:13:17Z,live,AAPL,14:05,346.97,0.093,-0.0204,15.37,31.91,11.49,65.56,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:13:17Z,live,GOOGL,14:05,322.78,0.2526,0.2326,29.22,36.3,14.67,69.78,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:13:17Z,live,MSFT,14:05,531.5301,-0.296,-0.3884,28.39,18.5,28.35,49.45,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:13:17Z,live,META,14:05,623.01,-0.4239,-0.502,27.97,11.36,18.88,47.46,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:13:17Z,live,AVGO,14:05,342.6198,0.1676,0.1835,21.11,25.62,15.92,54.97,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:13:17Z,live,TSLA,14:05,407.58,0.4541,0.3522,26.68,27.53,10.94,66.75,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:13:17Z,live,MU,14:05,933.7895,0.69,0.7531,18.61,25.03,13.23,60.88,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:13:17Z,live,AMD,14:05,559.855,0.4944,0.6209,9.06,16.25,15.63,56.44,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:13:17Z,live,ASML,14:05,1640.28,1.6368,2.0947,21.1,20.6,19.63,59.35,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:13:17Z,live,INTC,14:05,93.6183,-0.0265,-0.0337,11.45,18.06,17.69,55.11,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:13:17Z,live,PLTR,14:05,200.55,0.1186,-0.001,18.08,26.26,17.31,64.87,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:13:17Z,live,CSCO,14:05,111.595,-0.1115,-0.1163,35.32,16.92,20.27,49.72,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:13:17Z,live,COST,14:05,991.49,-0.4344,-0.579,33.35,19.27,21.84,47.5,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:13:17Z,live,AMAT,14:05,396.63,0.152,0.1618,14.68,23.84,17.25,60.05,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:13:17Z,live,LRCX,14:05,240.92,0.1714,0.1821,8.86,14.63,15.65,59.91,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:13:17Z,live,PANW,14:05,402.38,0.1937,0.3378,22.05,15.53,25.06,51.58,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T19:13:17Z,live,NFLX,14:05,62.815,0.0011,-0.0273,27.65,26.26,16.52,62.01,90,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:13:17Z,live,ARM,14:05,226.915,0.1887,0.1869,14.35,21.03,22.34,56.07,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:13:17Z,live,CRWD,14:05,267.98,0.0815,0.1211,16.23,20.69,25.52,50.9,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:13:17Z,live,KLAC,14:05,153.35,0.1004,0.1616,16.24,19.13,17.03,55.35,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:13:17Z,live,AZN,14:05,170.085,-0.0705,-0.1252,20.59,23.2,21.08,48.06,70,True,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:13:17Z,live,MRVL,14:05,242.64,0.0858,0.0749,19.03,24.7,15.0,57.51,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:13:17Z,live,SNDK,14:05,1301.525,-0.8303,-1.0081,16.97,21.78,18.44,55.47,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:13:17Z,live,AMGN,14:05,447.135,-0.0896,-0.1021,16.99,20.79,17.74,54.14,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:13:17Z,live,LIN,14:05,506.94,-0.0423,-0.0119,11.61,18.49,23.18,47.67,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:13:17Z,live,SHOP,14:05,166.04,-0.0821,-0.1128,15.65,17.67,22.32,52.32,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:13:17Z,live,ADI,14:05,423.53,0.9771,0.8822,39.19,33.68,9.76,73.71,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T19:13:17Z,live,IREN,14:05,27.345,0.0127,-0.0156,13.47,33.68,13.32,67.85,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:13:17Z,live,SMCI,14:05,35.1235,0.0171,0.0181,23.63,23.7,20.55,61.55,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:13:17Z,live,NBIS,14:05,170.85,0.3033,0.2925,19.57,24.22,14.23,63.79,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:18:18Z,live,AMZN,14:10,254.45,0.3503,0.36,48.74,26.84,5.61,65.41,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:18:18Z,live,TXN,14:10,307.05,0.1821,0.2715,17.32,20.45,12.91,51.79,40,False,True,none,holding,,,,,0.0
+2026-10-27T19:18:18Z,live,NVDA,14:10,217.595,-0.0721,-0.0791,22.34,17.24,24.51,44.85,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:18:18Z,live,AAPL,14:10,346.96,0.1585,0.0154,18.14,35.34,10.53,65.35,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:18:18Z,live,GOOGL,14:10,323.465,0.3586,0.2578,31.07,43.71,12.61,75.54,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:18:18Z,live,MSFT,14:10,531.565,-0.2484,-0.3604,27.88,17.76,27.37,50.13,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:18:18Z,live,META,14:10,624.08,-0.2886,-0.4593,26.5,19.47,16.81,57.57,80,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:18:18Z,live,AVGO,14:10,342.5775,0.1672,0.1802,21.16,24.23,15.53,54.37,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:18:18Z,live,TSLA,14:10,407.2601,0.463,0.3743,27.85,25.74,10.23,61.82,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T19:18:18Z,live,MU,14:10,933.05,0.6939,0.7413,19.49,22.87,12.09,56.72,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:18:18Z,live,AMD,14:10,558.9,0.3922,0.5751,9.05,14.72,17.58,47.92,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:18:18Z,live,ASML,14:10,1639.53,1.5157,1.9789,19.67,18.94,18.55,56.26,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:18:18Z,live,INTC,14:10,93.55,-0.0187,-0.0307,10.71,16.91,16.56,51.96,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:18:18Z,live,PLTR,14:10,200.45,0.1536,0.0299,18.28,24.7,16.16,62.47,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:18:18Z,live,CSCO,14:10,111.47,-0.1044,-0.1139,33.44,15.54,18.62,43.8,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:18:18Z,live,COST,14:10,991.6,-0.374,-0.538,31.46,17.39,19.98,48.69,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:18:18Z,live,AMAT,14:10,396.18,0.172,0.1639,14.77,22.03,15.94,55.14,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:18:18Z,live,LRCX,14:10,240.785,0.1785,0.1814,8.47,13.44,14.38,57.22,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:18:18Z,live,PANW,14:10,401.785,0.1257,0.2954,21.63,16.77,23.25,45.96,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T19:18:18Z,live,NFLX,14:10,62.7941,0.0106,-0.0197,27.3,24.94,15.7,59.86,90,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:18:18Z,live,ARM,14:10,226.275,0.1361,0.1767,13.92,18.49,21.86,46.1,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:18:18Z,live,CRWD,14:10,267.6,0.0431,0.1055,16.36,18.95,27.3,46.41,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:18:18Z,live,KLAC,14:10,153.43,0.1063,0.1505,15.54,17.48,15.36,57.17,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:18:18Z,live,AZN,14:10,170.13,-0.0592,-0.112,19.46,22.3,20.26,49.85,60,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:18:18Z,live,MRVL,14:10,242.47,0.0928,0.0785,19.41,22.98,13.95,54.33,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:18:18Z,live,SNDK,14:10,1301.535,-0.5188,-0.9103,16.41,20.77,17.29,55.49,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:18:18Z,live,AMGN,14:10,446.41,-0.1142,-0.1045,16.69,17.88,23.15,43.5,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:18:18Z,live,LIN,14:10,507.3,-0.0144,-0.0124,11.04,22.46,20.85,55.58,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:18:18Z,live,SHOP,14:10,166.125,-0.0552,-0.1013,14.85,19.29,21.11,54.38,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:18:18Z,live,ADI,14:10,423.61,1.0008,0.9059,40.33,31.76,9.2,74.16,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:18:18Z,live,IREN,14:10,27.2824,0.0248,-0.0075,15.74,31.55,11.93,62.04,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:18:18Z,live,SMCI,14:10,35.0195,0.0144,0.0174,22.57,20.88,24.9,50.26,20,False,False,none,no trend entry (score 20),,,,,0.0
+2026-10-27T19:18:18Z,live,NBIS,14:10,170.33,0.281,0.2902,18.53,21.2,19.17,54.63,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:23:55Z,live,AMZN,14:15,254.32,0.3277,0.3535,48.25,24.71,10.1,60.97,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:23:55Z,live,TXN,14:15,307.35,0.1848,0.2541,17.69,19.27,12.17,55.98,40,False,True,none,holding,,,,,0.0
+2026-10-27T19:23:55Z,live,NVDA,14:15,217.805,-0.0563,-0.0746,21.1,20.27,22.4,51.64,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:23:55Z,live,AAPL,14:15,346.78,0.1936,0.051,19.54,31.87,14.4,61.7,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:23:55Z,live,GOOGL,14:15,323.495,0.4399,0.2942,32.8,41.58,12.0,75.76,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:23:55Z,live,MSFT,14:15,531.65,-0.2015,-0.3286,26.66,20.17,24.99,51.82,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:23:55Z,live,META,14:15,623.58,-0.2192,-0.4113,25.13,18.2,15.72,52.49,80,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:23:55Z,live,AVGO,14:15,342.516,0.16,0.1762,21.52,24.7,14.46,53.46,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:23:55Z,live,TSLA,14:15,408.17,0.5373,0.4069,29.65,29.18,8.96,68.86,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:23:55Z,live,MU,14:15,932.29,0.6285,0.7187,20.21,21.49,11.65,52.73,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:23:55Z,live,AMD,14:15,558.944,0.3111,0.5223,9.08,14.06,17.01,48.3,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:23:55Z,live,ASML,14:15,1638.57,1.3269,1.8485,18.38,17.68,17.12,52.49,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:23:55Z,live,INTC,14:15,93.655,-0.0041,-0.0254,10.02,16.2,15.86,56.11,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:23:55Z,live,PLTR,14:15,200.29,0.1666,0.0573,18.73,24.52,14.86,58.71,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:23:55Z,live,CSCO,14:15,111.43,-0.1008,-0.1113,32.13,14.57,19.73,42.08,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:23:55Z,live,COST,14:15,991.2275,-0.3522,-0.5008,29.73,16.36,18.89,44.97,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:23:55Z,live,AMAT,14:15,396.355,0.1997,0.171,14.87,20.93,15.14,56.63,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:23:55Z,live,LRCX,14:15,241.07,0.2047,0.186,8.21,14.66,13.3,61.19,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:23:55Z,live,PANW,14:15,401.54,0.0515,0.2466,21.7,15.82,24.99,43.85,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:23:55Z,live,NFLX,14:15,62.75,0.0144,-0.0129,26.35,22.89,17.29,55.48,90,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:23:55Z,live,ARM,14:15,226.27,0.093,0.16,13.53,17.83,21.09,46.03,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:23:55Z,live,CRWD,14:15,267.41,-0.0027,0.0839,16.56,18.21,26.88,44.31,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:23:55Z,live,KLAC,14:15,153.3,0.0993,0.1403,14.99,16.98,14.52,53.36,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:23:55Z,live,AZN,14:15,170.15,-0.0481,-0.0992,18.89,23.68,18.78,50.67,60,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:23:55Z,live,MRVL,14:15,242.355,0.0881,0.0804,19.77,21.62,13.13,52.23,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:23:55Z,live,SNDK,14:15,1300.835,-0.3247,-0.7931,16.28,21.49,15.99,53.56,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:23:55Z,live,AMGN,14:15,446.32,-0.1394,-0.1115,16.56,16.77,22.62,42.39,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:23:55Z,live,LIN,14:15,507.58,0.03,-0.0039,11.4,26.75,19.36,60.57,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:23:55Z,live,SHOP,14:15,166.175,-0.0294,-0.0869,13.87,19.54,19.95,55.59,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:23:55Z,live,ADI,14:15,423.85,1.0272,0.9302,41.58,31.54,8.41,75.52,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T19:23:55Z,live,IREN,14:15,27.22,0.0289,-0.0002,17.01,28.84,14.34,56.83,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:23:55Z,live,SMCI,14:15,35.035,0.0134,0.0166,21.95,19.38,25.65,51.68,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:23:55Z,live,NBIS,14:15,170.26,0.2548,0.2831,17.41,20.02,18.89,53.52,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,AMZN,14:20,254.395,0.3122,0.3452,47.98,24.08,9.26,62.55,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:28:21Z,live,TXN,14:20,307.815,0.2219,0.2477,18.88,23.09,11.28,61.55,40,False,True,none,holding,,,,,0.0
+2026-10-27T19:28:21Z,live,NVDA,14:20,217.46,-0.0709,-0.0738,20.54,17.94,23.43,42.4,40,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:28:21Z,live,AAPL,14:20,347.055,0.2409,0.089,20.84,29.57,13.36,64.93,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #4",,,,,0.0
+2026-10-27T19:28:21Z,live,GOOGL,14:20,323.4,0.4911,0.3336,34.61,41.48,10.98,73.52,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:28:21Z,live,MSFT,14:20,532.48,-0.0962,-0.2822,25.49,26.6,21.64,64.48,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:28:21Z,live,META,14:20,622.825,-0.2225,-0.3736,23.86,16.83,19.5,45.9,40,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:28:21Z,live,AVGO,14:20,342.25,0.1313,0.1672,21.48,23.16,15.12,49.6,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,TSLA,14:20,408.14,0.587,0.4429,31.36,27.77,8.4,68.41,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T19:28:21Z,live,MU,14:20,932.23,0.5653,0.6881,19.86,20.16,14.82,52.42,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,AMD,14:20,559.44,0.2837,0.4746,8.55,16.55,16.01,52.59,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:28:21Z,live,ASML,14:20,1637.73,1.0969,1.6982,18.92,15.35,26.07,49.38,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,INTC,14:20,93.5583,-0.0003,-0.0204,9.71,15.04,16.85,51.69,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:28:21Z,live,PLTR,14:20,200.605,0.2,0.0858,19.14,22.66,13.73,63.38,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:28:21Z,live,CSCO,14:20,111.27,-0.1097,-0.111,32.32,13.05,27.0,35.98,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:28:21Z,live,COST,14:20,991.45,-0.3134,-0.4633,28.13,15.67,18.18,47.55,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:28:21Z,live,AMAT,14:20,396.09,0.198,0.1764,14.75,20.12,15.43,53.73,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:28:21Z,live,LRCX,14:20,240.75,0.1974,0.1883,8.04,13.95,12.41,55.02,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:28:21Z,live,PANW,14:20,401.005,-0.0499,0.1873,22.61,14.45,29.7,39.56,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,NFLX,14:20,62.715,0.0144,-0.0074,25.12,21.73,18.1,52.22,90,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:28:21Z,live,ARM,14:20,225.9,0.0286,0.1337,13.76,16.68,23.42,41.14,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,CRWD,14:20,267.22,-0.0536,0.0564,17.45,16.7,30.35,42.25,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,KLAC,14:20,153.2,0.0847,0.1292,13.92,16.26,16.25,50.56,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:28:21Z,live,AZN,14:20,170.325,-0.0249,-0.0844,18.96,25.87,17.29,57.23,60,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:28:21Z,live,MRVL,14:20,242.13,0.0655,0.0774,19.8,20.54,13.66,48.29,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,SNDK,14:20,1301.64,-0.1046,-0.6554,15.89,20.41,16.42,55.48,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:28:21Z,live,AMGN,14:20,446.49,-0.144,-0.118,16.49,16.14,22.11,45.24,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:28:21Z,live,LIN,14:20,507.38,0.0485,0.0065,10.85,21.63,23.31,55.75,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:28:21Z,live,SHOP,14:20,166.09,-0.0157,-0.0727,13.33,17.97,20.42,53.01,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:28:21Z,live,ADI,14:20,424.08,1.0545,0.955,42.94,32.31,7.93,76.78,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:28:21Z,live,IREN,14:20,27.18,0.0287,0.0055,17.73,26.76,15.36,53.71,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,SMCI,14:20,34.975,0.0076,0.0148,21.5,17.76,24.34,46.18,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:28:21Z,live,NBIS,14:20,170.639,0.2615,0.2788,17.25,23.74,17.51,58.46,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:33:24Z,live,AMZN,14:25,254.28,0.2874,0.3337,47.76,22.52,8.57,58.63,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:33:24Z,live,TXN,14:25,307.895,0.2548,0.2491,20.08,22.89,10.85,62.44,80,True,True,none,holding,,,,,0.0
+2026-10-27T19:33:24Z,live,NVDA,14:25,217.37,-0.0886,-0.0768,20.42,16.82,24.64,40.37,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,AAPL,14:25,347.17,0.2844,0.1281,22.3,29.91,12.44,66.21,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #4",,,,,0.0
+2026-10-27T19:33:24Z,live,GOOGL,14:25,323.42,0.5271,0.3723,36.41,39.86,10.02,73.7,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:33:24Z,live,MSFT,14:25,532.32,-0.0254,-0.2308,24.68,26.62,19.99,61.14,70,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:33:24Z,live,META,14:25,623.05,-0.2047,-0.3398,22.68,15.79,18.3,47.99,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,AVGO,14:25,342.14,0.0985,0.1535,21.14,22.26,15.89,48.05,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,TSLA,14:25,407.55,0.5721,0.4688,31.67,25.21,11.93,60.13,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T19:33:24Z,live,MU,14:25,931.69,0.4663,0.6437,19.48,18.95,14.14,49.56,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,AMD,14:25,559.0,0.2238,0.4244,8.06,15.74,15.23,48.73,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:33:24Z,live,ASML,14:25,1637.26,0.8667,1.5319,19.41,14.55,24.71,47.67,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,INTC,14:25,93.51,-0.0012,-0.0165,9.46,14.16,16.05,49.58,30,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,PLTR,14:25,200.32,0.2012,0.1089,19.56,21.11,12.66,57.09,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:33:24Z,live,CSCO,14:25,111.24,-0.1177,-0.1123,32.73,12.42,27.67,34.95,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:33:24Z,live,COST,14:25,991.33,-0.2889,-0.4285,26.42,16.06,17.45,46.29,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:33:24Z,live,AMAT,14:25,395.91,0.18,0.1771,14.1,19.03,16.96,51.79,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,LRCX,14:25,240.56,0.1742,0.1855,7.61,13.28,13.81,51.69,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,PANW,14:25,401.33,-0.1028,0.1293,23.46,13.77,28.3,43.2,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:33:24Z,live,NFLX,14:25,62.676,0.0111,-0.0037,23.32,20.4,20.4,48.77,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,ARM,14:25,225.81,-0.0293,0.1011,14.17,15.79,23.43,40.02,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,CRWD,14:25,267.56,-0.0658,0.0319,18.01,16.95,28.43,47.0,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:33:24Z,live,KLAC,14:25,153.12,0.066,0.1165,13.32,15.46,17.25,48.38,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,AZN,14:25,170.24,-0.0132,-0.0701,19.06,25.06,16.61,53.51,60,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:33:24Z,live,MRVL,14:25,242.355,0.065,0.0749,19.45,19.26,14.26,52.17,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:33:24Z,live,SNDK,14:25,1301.98,0.0961,-0.5051,15.74,20.51,15.55,56.3,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:33:24Z,live,AMGN,14:25,446.19,-0.1699,-0.1284,17.36,14.34,25.89,41.35,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:33:24Z,live,LIN,14:25,507.71,0.0887,0.023,10.34,20.05,21.6,61.23,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:33:24Z,live,SHOP,14:25,166.17,0.0016,-0.0578,12.49,19.62,19.04,55.12,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:33:24Z,live,ADI,14:25,424.46,1.0941,0.9828,44.54,35.37,7.4,78.73,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:33:24Z,live,IREN,14:25,27.1725,0.0276,0.01,18.39,25.62,14.71,53.12,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,SMCI,14:25,34.9743,0.003,0.0124,21.08,16.78,23.0,46.12,20,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:33:24Z,live,NBIS,14:25,170.86,0.2815,0.2794,17.24,23.4,16.56,61.06,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:38:24Z,live,AMZN,14:30,254.43,0.2766,0.3223,46.12,20.43,12.29,61.98,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:38:24Z,live,TXN,14:30,308.39,0.3172,0.2627,22.19,28.55,9.62,67.42,80,True,True,none,holding,,,,,0.0
+2026-10-27T19:38:24Z,live,NVDA,14:30,217.82,-0.0657,-0.0746,19.05,20.98,21.52,52.59,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:38:24Z,live,AAPL,14:30,347.43,0.3359,0.1697,24.02,31.68,11.6,68.97,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T19:38:24Z,live,GOOGL,14:30,323.44,0.551,0.408,37.21,36.9,13.11,73.89,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #4",,,,,0.0
+2026-10-27T19:38:24Z,live,MSFT,14:30,532.505,0.0451,-0.1756,24.17,26.15,18.38,63.5,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:38:24Z,live,META,14:30,622.705,-0.2159,-0.315,22.63,13.82,21.63,45.11,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:38:24Z,live,AVGO,14:30,343.175,0.1543,0.1536,22.15,28.7,13.71,60.52,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:38:24Z,live,TSLA,14:30,408.0236,0.5918,0.4934,31.96,23.43,11.09,63.91,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #5",,,,,0.0
+2026-10-27T19:38:24Z,live,MU,14:30,932.92,0.4815,0.6113,19.56,20.01,13.17,55.51,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:38:24Z,live,AMD,14:30,560.965,0.3311,0.4058,9.48,22.55,12.69,62.1,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:38:24Z,live,ASML,14:30,1639.81,0.8799,1.4015,18.85,17.28,21.78,56.46,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:38:24Z,live,INTC,14:30,93.82,0.0229,-0.0087,9.93,19.24,13.94,60.65,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:38:24Z,live,PLTR,14:30,200.37,0.2038,0.1279,19.23,17.3,23.35,57.88,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:38:24Z,live,CSCO,14:30,111.47,-0.1043,-0.1107,30.57,22.31,23.42,47.33,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:38:24Z,live,COST,14:30,989.91,-0.3798,-0.4187,27.11,13.0,27.69,34.62,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:38:24Z,live,AMAT,14:30,396.9,0.2429,0.1903,14.51,21.84,14.64,60.28,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:38:24Z,live,LRCX,14:30,241.25,0.2092,0.1902,8.13,16.39,12.13,60.94,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:38:24Z,live,PANW,14:30,402.715,-0.0326,0.0969,21.88,24.01,24.62,55.47,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:38:24Z,live,NFLX,14:30,62.61,0.0032,-0.0023,23.27,17.86,28.3,43.54,50,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:38:24Z,live,ARM,14:30,226.51,-0.0185,0.0772,13.17,20.39,20.3,51.12,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:38:24Z,live,CRWD,14:30,268.71,0.0171,0.029,17.18,27.38,24.12,59.23,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:38:24Z,live,KLAC,14:30,153.54,0.084,0.11,13.22,19.32,15.21,58.51,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:38:24Z,live,AZN,14:30,170.21,-0.0063,-0.0574,18.43,23.98,19.53,52.22,60,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:38:24Z,live,MRVL,14:30,243.4759,0.1533,0.0906,20.95,28.62,12.12,65.9,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:38:24Z,live,SNDK,14:30,1300.2777,0.1164,-0.3808,16.04,21.28,14.22,51.21,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:38:24Z,live,AMGN,14:30,446.1,-0.1954,-0.1418,18.17,13.44,24.27,40.23,0,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:38:24Z,live,LIN,14:30,507.51,0.1033,0.039,10.7,25.73,18.86,56.65,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:38:24Z,live,SHOP,14:30,166.375,0.0315,-0.04,12.66,22.92,16.95,60.07,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:38:24Z,live,ADI,14:30,425.785,1.2184,1.03,46.54,39.95,6.35,83.83,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:38:24Z,live,IREN,14:30,27.3902,0.0437,0.0167,20.34,33.37,12.47,65.08,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:38:24Z,live,SMCI,14:30,35.135,0.0121,0.0124,20.19,23.63,19.89,59.5,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:38:24Z,live,NBIS,14:30,171.36,0.3338,0.2902,18.28,29.09,15.06,66.21,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:43:24Z,live,AMZN,14:35,254.15,0.2427,0.3063,44.86,19.8,11.04,53.31,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:43:24Z,live,TXN,14:35,309.18,0.4255,0.2953,24.86,33.91,8.58,73.46,80,True,True,none,holding,,,,,0.0
+2026-10-27T19:43:24Z,live,NVDA,14:35,218.02,-0.031,-0.0658,18.6,26.02,20.15,56.83,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:43:24Z,live,AAPL,14:35,346.9,0.3302,0.2018,24.67,28.21,14.17,58.47,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:43:24Z,live,GOOGL,14:35,323.41,0.561,0.4386,38.24,38.04,12.13,73.05,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #5",,,,,0.0
+2026-10-27T19:43:24Z,live,MSFT,14:35,532.38,0.0898,-0.1225,23.8,24.48,16.66,60.82,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:43:24Z,live,META,14:35,621.815,-0.2932,-0.3106,23.16,12.31,22.88,38.65,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:43:24Z,live,AVGO,14:35,343.68,0.2366,0.1702,23.82,33.68,12.64,64.94,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:43:24Z,live,TSLA,14:35,407.95,0.5946,0.5136,32.23,22.09,10.46,62.91,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #6",,,,,0.0
+2026-10-27T19:43:24Z,live,MU,14:35,932.72,0.472,0.5834,19.87,19.66,12.08,54.38,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:43:24Z,live,AMD,14:35,562.43,0.5283,0.4303,12.25,31.81,11.08,68.66,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:43:24Z,live,ASML,14:35,1641.5,1.015,1.3242,18.02,23.13,19.98,61.12,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:43:24Z,live,INTC,14:35,94.005,0.0562,0.0043,11.42,24.5,12.97,65.52,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:43:24Z,live,PLTR,14:35,199.695,0.1496,0.1322,18.92,15.19,20.5,45.68,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:43:24Z,live,CSCO,14:35,111.355,-0.1018,-0.109,28.55,22.02,21.04,42.93,80,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:43:24Z,live,COST,14:35,989.64,-0.4681,-0.4286,27.75,11.96,25.47,32.92,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:43:24Z,live,AMAT,14:35,396.995,0.2969,0.2116,15.71,26.05,13.63,60.99,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:43:24Z,live,LRCX,14:35,241.13,0.2246,0.1971,9.71,20.43,10.93,58.83,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:43:24Z,live,PANW,14:35,402.4,-0.0024,0.077,20.39,22.9,23.4,52.68,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:43:24Z,live,NFLX,14:35,62.565,-0.0067,-0.0032,23.23,16.18,25.64,40.36,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:43:24Z,live,ARM,14:35,227.06,0.034,0.0685,13.18,24.38,18.65,57.74,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:43:24Z,live,CRWD,14:35,268.2,0.0412,0.0314,16.4,25.18,22.19,53.35,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:43:24Z,live,KLAC,14:35,153.63,0.1044,0.1089,14.26,24.52,13.85,60.31,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:43:24Z,live,AZN,14:35,170.32,0.0079,-0.0443,18.66,27.58,17.75,56.37,70,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:43:24Z,live,MRVL,14:35,243.945,0.2581,0.1241,23.24,35.56,10.91,69.81,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:43:24Z,live,SNDK,14:35,1300.345,0.1364,-0.2774,15.41,19.38,16.76,51.39,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:43:24Z,live,AMGN,14:35,446.64,-0.1701,-0.1474,18.03,15.67,21.73,49.12,0,False,False,none,no trend entry (score 0),,,,,0.0
+2026-10-27T19:43:24Z,live,LIN,14:35,507.7,0.1286,0.0569,11.04,23.9,17.52,59.74,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:43:24Z,live,SHOP,14:35,166.205,0.041,-0.0238,13.13,22.26,15.1,54.69,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:43:24Z,live,ADI,14:35,426.42,1.3526,1.0945,48.71,44.62,5.84,85.61,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T19:43:24Z,live,IREN,14:35,27.4689,0.0626,0.0261,23.05,35.06,11.02,68.29,80,True,False,none,"double bottom breakout above 27.40, but money cap $4050 reached ($3623.64 in use); ranked #7",,,,,0.0
+2026-10-27T19:43:24Z,live,SMCI,14:35,35.14,0.0195,0.0138,18.06,27.17,17.39,59.82,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:43:24Z,live,NBIS,14:35,171.315,0.3735,0.3103,24.99,27.97,12.99,65.21,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #4",,,,,0.0
+2026-10-27T19:48:23Z,live,AMZN,14:40,253.92,0.195,0.2841,42.23,18.22,15.49,47.44,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:48:23Z,live,TXN,14:40,309.105,0.4995,0.3361,27.49,33.89,8.05,72.09,90,True,True,none,holding,,,,,0.0
+2026-10-27T19:48:23Z,live,NVDA,14:40,218.21,0.0117,-0.0503,19.05,30.72,18.49,60.44,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,AAPL,14:40,346.8899,0.3212,0.2256,25.2,26.93,13.86,58.29,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T19:48:23Z,live,GOOGL,14:40,323.4,0.5616,0.4632,38.57,35.2,14.08,72.75,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #4",,,,,0.0
+2026-10-27T19:48:23Z,live,MSFT,14:40,532.38,0.1239,-0.0733,23.46,22.97,15.63,60.82,80,True,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:48:23Z,live,META,14:40,621.0,-0.4154,-0.3316,24.15,11.22,24.45,33.87,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:48:23Z,live,AVGO,14:40,343.99,0.323,0.2008,25.57,33.67,11.72,67.36,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:48:23Z,live,TSLA,14:40,407.925,0.588,0.5285,31.7,20.28,12.23,62.55,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #6",,,,,0.0
+2026-10-27T19:48:23Z,live,MU,14:40,933.68,0.5357,0.5739,20.9,22.75,11.14,58.7,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:48:23Z,live,AMD,14:40,562.46,0.6791,0.48,14.83,29.91,10.42,68.78,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,ASML,14:40,1641.465,1.1065,1.2806,17.53,23.25,18.61,60.97,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:48:23Z,live,INTC,14:40,93.99,0.0805,0.0196,12.9,23.53,12.06,64.82,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,PLTR,14:40,199.795,0.1135,0.1285,19.41,13.7,23.24,47.44,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:48:23Z,live,CSCO,14:40,111.4418,-0.0918,-0.1055,26.62,20.85,20.17,46.94,80,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:48:23Z,live,COST,14:40,989.71,-0.5265,-0.4482,28.37,11.59,24.84,33.82,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:48:23Z,live,AMAT,14:40,396.955,0.3327,0.2358,16.61,24.8,13.81,60.5,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,LRCX,14:40,241.0501,0.2277,0.2032,10.86,19.19,11.33,57.4,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,PANW,14:40,402.86,0.058,0.0732,19.11,21.55,22.63,56.15,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:48:23Z,live,NFLX,14:40,62.56,-0.0147,-0.0055,23.18,15.4,24.4,40.01,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:48:23Z,live,ARM,14:40,227.2199,0.0875,0.0723,13.4,24.28,17.5,59.46,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,CRWD,14:40,268.77,0.1051,0.0462,15.82,24.31,20.59,58.33,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,KLAC,14:40,153.62,0.1183,0.1108,15.23,22.87,12.92,60.0,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,AZN,14:40,170.215,0.0106,-0.0333,18.87,25.78,16.59,51.75,70,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:48:23Z,live,MRVL,14:40,244.18,0.356,0.1705,25.37,33.22,10.19,71.57,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:48:23Z,live,SNDK,14:40,1302.85,0.3503,-0.1518,15.72,22.52,15.08,57.88,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,AMGN,14:40,446.885,-0.1288,-0.1437,17.46,17.07,20.86,52.56,30,False,False,none,no trend entry (score 30),,,,,0.0
+2026-10-27T19:48:23Z,live,LIN,14:40,507.75,0.1511,0.0758,11.35,22.86,16.76,60.53,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:48:23Z,live,SHOP,14:40,166.27,0.0531,-0.0084,13.56,20.64,14.0,56.3,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:48:23Z,live,ADI,14:40,426.44,1.4439,1.1644,50.75,43.28,5.56,85.66,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:48:23Z,live,IREN,14:40,27.405,0.0708,0.0348,24.53,32.84,10.71,63.24,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:48:23Z,live,SMCI,14:40,35.125,0.0239,0.0158,20.02,25.2,17.18,58.28,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #5",,,,,0.0
+2026-10-27T19:48:23Z,live,NBIS,14:40,171.27,0.386,0.3217,20.32,25.28,12.7,64.49,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #7",,,,,0.0
+2026-10-27T19:53:22Z,live,AMZN,14:45,254.05,0.1658,0.2604,39.8,17.36,14.75,50.74,60,False,True,none,holding,,,,,0.0
+2026-10-27T19:53:22Z,live,TXN,14:45,308.94,0.5386,0.3766,29.55,31.2,8.72,69.05,90,True,True,none,holding,,,,,0.0
+2026-10-27T19:53:22Z,live,NVDA,14:45,218.2183,0.0457,-0.0311,19.86,31.31,16.7,60.6,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:53:22Z,live,AAPL,14:45,347.165,0.3324,0.247,26.22,28.76,12.5,61.78,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #4",,,,,0.0
+2026-10-27T19:53:22Z,live,GOOGL,14:45,322.7,0.4999,0.4706,36.53,28.77,23.51,55.72,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #1",,,,,0.0
+2026-10-27T19:53:22Z,live,MSFT,14:45,532.07,0.1244,-0.0337,22.54,20.85,16.85,54.24,80,True,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:53:22Z,live,META,14:45,620.71,-0.5296,-0.3712,25.52,10.44,26.36,32.34,20,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:53:22Z,live,AVGO,14:45,343.89,0.3791,0.2365,27.6,36.17,10.81,65.78,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:53:22Z,live,TSLA,14:45,407.555,0.5466,0.5321,31.78,21.95,11.11,57.36,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #5",,,,,0.0
+2026-10-27T19:53:22Z,live,MU,14:45,932.605,0.4938,0.5579,22.59,25.16,9.66,52.69,50,False,False,none,no trend entry (score 50),,,,,0.0
+2026-10-27T19:53:22Z,live,AMD,14:45,561.81,0.7377,0.5316,17.75,31.63,9.0,63.17,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:53:22Z,live,ASML,14:45,1641.78,1.1907,1.2627,17.04,21.89,17.69,61.85,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:53:22Z,live,INTC,14:45,93.92,0.093,0.0342,14.87,25.86,10.96,61.52,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:53:22Z,live,PLTR,14:45,199.64,0.0715,0.1171,19.35,14.75,21.49,45.0,10,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:53:22Z,live,CSCO,14:45,111.46,-0.0814,-0.1007,25.32,22.49,19.03,47.76,80,True,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:53:22Z,live,COST,14:45,991.21,-0.4465,-0.4478,26.47,19.89,20.61,49.57,50,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:53:22Z,live,AMAT,14:45,396.69,0.3358,0.2558,17.55,23.99,12.99,57.22,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:53:22Z,live,LRCX,14:45,240.7,0.1996,0.2025,11.15,17.6,13.02,51.51,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:53:22Z,live,PANW,14:45,401.855,0.0245,0.0635,18.37,19.22,22.87,47.89,10,False,False,none,no trend entry (score 10),,,,,0.0
+2026-10-27T19:53:22Z,live,NFLX,14:45,62.6622,-0.0127,-0.007,22.36,17.27,21.85,49.62,10,False,False,none,no buy: below VWAP,,,,,0.0
+2026-10-27T19:53:22Z,live,ARM,14:45,226.505,0.0714,0.0722,12.73,21.43,19.79,49.72,40,False,False,none,no trend entry (score 40),,,,,0.0
+2026-10-27T19:53:22Z,live,CRWD,14:45,268.24,0.1117,0.0593,15.63,24.51,18.79,52.7,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:53:22Z,live,KLAC,14:45,153.7,0.1343,0.1155,16.23,22.33,12.22,61.7,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:53:22Z,live,AZN,14:45,170.27,0.017,-0.0233,19.26,25.39,15.47,53.88,70,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:53:22Z,live,MRVL,14:45,244.1,0.4223,0.2208,27.87,37.35,9.23,70.07,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #2",,,,,0.0
+2026-10-27T19:53:22Z,live,SNDK,14:45,1304.0,0.6057,-0.0003,16.73,25.54,13.78,60.48,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:53:22Z,live,AMGN,14:45,447.49,-0.0467,-0.1243,17.11,24.34,18.9,59.8,60,False,False,none,no trend entry (score 60),,,,,0.0
+2026-10-27T19:53:22Z,live,LIN,14:45,508.055,0.1912,0.0989,12.41,26.67,15.61,65.06,70,False,False,none,no trend entry (score 70),,,,,0.0
+2026-10-27T19:53:22Z,live,SHOP,14:45,165.83,0.0269,-0.0013,13.04,18.07,20.5,44.7,40,False,False,none,no buy: trend fade,,,,,0.0
+2026-10-27T19:53:22Z,live,ADI,14:45,426.21,1.4806,1.2276,52.79,43.14,4.98,81.89,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3623.64 in use); ranked #3",,,,,0.0
+2026-10-27T19:53:22Z,live,IREN,14:45,27.385,0.0752,0.0429,26.49,31.48,9.95,61.72,90,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:53:22Z,live,SMCI,14:45,35.13,0.0275,0.0182,20.11,24.49,15.89,58.67,80,True,False,none,"trend entry (score 80), but money cap $4050 reached ($3623.64 in use); ranked #6",,,,,0.0
+2026-10-27T19:53:22Z,live,NBIS,14:45,170.7299,0.353,0.328,20.2,22.48,15.4,54.94,80,True,False,none,trend up but close not above opening-range high,,,,,0.0
+2026-10-27T19:58:27Z,live,TXN,14:50,308.23,0.5065,0.4026,28.09,26.27,21.89,57.74,90,True,True,none,holding,,,,,-3.34
+2026-10-27T19:58:27Z,live,NVDA,14:50,217.76,0.0353,-0.0178,19.02,27.53,23.4,49.13,70,False,False,none,no trend entry (score 70),,,,,-3.34
+2026-10-27T19:58:27Z,live,AAPL,14:50,346.54,0.2875,0.2551,25.38,24.65,18.38,51.28,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3546.86 in use); ranked #2",,,,,-3.34
+2026-10-27T19:58:27Z,live,GOOGL,14:50,322.115,0.3992,0.4563,34.04,24.88,24.1,46.02,60,False,False,none,no trend entry (score 60),,,,,-3.34
+2026-10-27T19:58:27Z,live,MSFT,14:50,531.94,0.113,-0.0044,22.31,16.96,25.11,51.71,50,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,AMZN,14:50,253.93,0.1314,0.2346,38.21,19.12,13.41,47.76,60,False,False,none,no trend entry (score 60),,,,,-3.34
+2026-10-27T19:58:27Z,live,META,14:50,620.43,-0.6353,-0.424,27.65,9.35,32.57,30.88,20,False,False,none,no buy: below VWAP,,,,,-3.34
+2026-10-27T19:58:27Z,live,AVGO,14:50,342.11,0.2767,0.2445,25.75,29.03,28.04,45.42,90,True,False,none,trend up but close not above opening-range high,,,,,-3.34
+2026-10-27T19:58:27Z,live,TSLA,14:50,406.755,0.4441,0.5145,30.16,18.73,22.47,48.07,30,False,False,none,no trend entry (score 30),,,,,-3.34
+2026-10-27T19:58:27Z,live,MU,14:50,928.22,0.1055,0.4674,21.66,20.74,25.17,36.34,20,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,AMD,14:50,559.16,0.5638,0.538,16.99,26.43,22.91,46.52,70,False,False,none,no trend entry (score 70),,,,,-3.34
+2026-10-27T19:58:27Z,live,ASML,14:50,1635.055,0.7066,1.1515,17.77,17.69,30.94,40.73,10,False,False,none,no trend entry (score 10),,,,,-3.34
+2026-10-27T19:58:27Z,live,INTC,14:50,93.46,0.0651,0.0404,14.28,21.65,24.7,45.21,40,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,PLTR,14:50,199.176,0.0008,0.0938,20.6,13.29,28.83,38.59,20,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,CSCO,14:50,111.24,-0.0899,-0.0986,24.57,19.62,26.49,39.7,40,False,False,none,no buy: below VWAP,,,,,-3.34
+2026-10-27T19:58:27Z,live,COST,14:50,991.75,-0.3357,-0.4254,25.46,23.97,18.71,53.82,80,True,False,none,no buy: below VWAP,,,,,-3.34
+2026-10-27T19:58:27Z,live,AMAT,14:50,395.41,0.2323,0.2511,16.73,20.93,23.65,44.62,10,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,LRCX,14:50,240.48,0.1578,0.1936,11.4,15.82,21.22,48.17,10,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,PANW,14:50,401.36,-0.0415,0.0425,18.26,17.78,24.99,44.43,0,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,NFLX,14:50,62.585,-0.0171,-0.009,21.2,16.83,19.0,43.9,10,False,False,none,no buy: below VWAP,,,,,-3.34
+2026-10-27T19:58:27Z,live,ARM,14:50,226.12,0.0273,0.0632,13.51,18.49,29.94,45.41,10,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,CRWD,14:50,267.81,0.0813,0.0637,14.72,22.83,24.14,48.6,40,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,KLAC,14:50,153.29,0.1126,0.1149,15.21,19.54,18.77,49.97,40,False,False,none,no trend entry (score 40),,,,,-3.34
+2026-10-27T19:58:27Z,live,AZN,14:50,170.21,0.017,-0.0152,18.81,23.15,17.86,51.22,70,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,MRVL,14:50,243.43,0.416,0.2599,26.96,31.39,23.13,58.96,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3546.86 in use); ranked #3",,,,,-3.34
+2026-10-27T19:58:27Z,live,SNDK,14:50,1300.27,0.5013,0.1,15.78,22.03,23.54,49.74,40,False,False,none,no trend entry (score 40),,,,,-3.34
+2026-10-27T19:58:27Z,live,AMGN,14:50,448.075,0.0649,-0.0865,18.18,32.74,16.81,65.31,70,False,False,none,no trend entry (score 70),,,,,-3.34
+2026-10-27T19:58:27Z,live,LIN,14:50,508.62,0.2656,0.1322,14.69,34.77,13.38,71.58,70,False,False,none,no trend entry (score 70),,,,,-3.34
+2026-10-27T19:58:27Z,live,SHOP,14:50,165.75,-0.0003,-0.0011,13.45,16.64,24.36,42.96,30,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T19:58:27Z,live,ADI,14:50,424.6635,1.3692,1.2559,50.8,35.37,21.24,62.09,90,True,True,buy,trend entry (score 90); ranked #1,4,424.6635,limit,424.88,-3.34
+2026-10-27T19:58:27Z,live,IREN,14:50,27.3393,0.0741,0.0491,25.9,27.9,19.28,58.26,90,True,False,none,trend up but close not above opening-range high,,,,,-3.34
+2026-10-27T19:58:27Z,live,SMCI,14:50,35.045,0.0232,0.0192,18.75,22.21,21.74,50.18,70,False,False,none,no trend entry (score 70),,,,,-3.34
+2026-10-27T19:58:27Z,live,NBIS,14:50,170.29,0.2881,0.32,19.3,20.07,23.31,48.63,10,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,TXN,14:55,309.02,0.5385,0.4298,27.34,26.82,18.78,64.67,90,True,True,none,holding,,,,,-3.34
+2026-10-27T20:03:32Z,live,NVDA,14:55,217.92,0.0395,-0.0064,18.05,24.59,22.05,52.51,70,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,AAPL,14:55,347.08,0.2921,0.2625,24.9,23.35,16.04,57.93,80,True,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,GOOGL,14:55,320.56,0.1916,0.4033,33.73,20.15,37.21,30.72,30,False,False,none,no buy: below VWAP,,,,,-3.34
+2026-10-27T20:03:32Z,live,MSFT,14:55,531.6,0.0757,0.0116,22.23,15.11,23.19,45.71,50,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,AMZN,14:55,253.16,0.0416,0.196,37.24,15.78,26.13,33.96,30,False,False,none,no trend entry (score 30),,,,,-3.34
+2026-10-27T20:03:32Z,live,META,14:55,620.12,-0.7357,-0.4863,29.58,9.04,30.86,29.31,20,False,False,none,no buy: below VWAP,,,,,-3.34
+2026-10-27T20:03:32Z,live,AVGO,14:55,342.46,0.2213,0.2399,23.96,26.59,26.94,48.78,20,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,TSLA,14:55,407.46,0.415,0.4946,28.11,19.16,19.76,54.99,30,False,False,none,no trend entry (score 30),,,,,-3.34
+2026-10-27T20:03:32Z,live,MU,14:55,929.17,-0.1241,0.3491,21.01,19.07,24.52,40.64,10,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,AMD,14:55,560.45,0.5241,0.5352,16.29,23.99,20.8,53.01,40,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,ASML,14:55,1635.8,0.3788,0.9969,18.79,15.73,30.6,43.05,10,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,INTC,14:55,93.76,0.0664,0.0456,14.02,17.95,22.23,53.81,40,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,PLTR,14:55,198.75,-0.0886,0.0573,22.31,11.96,31.09,33.82,10,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,CSCO,14:55,111.349,-0.0869,-0.0962,23.79,18.15,23.88,44.68,40,False,False,none,no buy: below VWAP,,,,,-3.34
+2026-10-27T20:03:32Z,live,COST,14:55,992.13,-0.2147,-0.3833,25.33,27.61,17.04,56.6,80,True,False,none,no buy: below VWAP,,,,,-3.34
+2026-10-27T20:03:32Z,live,AMAT,14:55,395.95,0.1916,0.2392,16.61,18.12,24.5,49.66,10,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,LRCX,14:55,240.84,0.152,0.1852,10.96,20.71,18.62,53.49,40,False,False,none,no trend entry (score 40),,,,,-3.34
+2026-10-27T20:03:32Z,live,PANW,14:55,401.71,-0.0649,0.021,18.07,16.82,23.04,47.33,0,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,NFLX,14:55,62.52,-0.0256,-0.0123,20.53,15.07,19.1,39.74,10,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,ARM,14:55,226.55,0.0267,0.0559,12.94,23.74,26.52,50.57,10,False,False,none,no trend entry (score 10),,,,,-3.34
+2026-10-27T20:03:32Z,live,CRWD,14:55,268.02,0.0733,0.0656,13.75,22.26,22.78,50.62,40,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,KLAC,14:55,153.65,0.123,0.1165,14.47,18.06,16.38,57.59,70,False,False,none,no trend entry (score 70),,,,,-3.34
+2026-10-27T20:03:32Z,live,AZN,14:55,170.01,0.0009,-0.012,17.8,20.43,22.48,43.5,40,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,MRVL,14:55,243.62,0.4214,0.2922,26.12,27.86,20.53,60.86,90,True,False,none,"trend entry (score 90), but money cap $4050 reached ($3550.02 in use); ranked #2",,,,,-3.34
+2026-10-27T20:03:32Z,live,SNDK,14:55,1304.01,0.7122,0.2224,15.63,26.77,20.31,57.83,70,False,False,none,no trend entry (score 70),,,,,-3.34
+2026-10-27T20:03:32Z,live,AMGN,14:55,448.02,0.1471,-0.0397,19.42,32.55,15.5,64.42,70,False,False,none,no trend entry (score 70),,,,,-3.34
+2026-10-27T20:03:32Z,live,LIN,14:55,508.58,0.3176,0.1693,17.17,34.86,11.83,70.57,70,False,False,none,no trend entry (score 70),,,,,-3.34
+2026-10-27T20:03:32Z,live,SHOP,14:55,165.85,-0.0136,-0.0036,13.03,19.11,22.19,45.79,0,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,ADI,14:55,425.45,1.329,1.2705,48.95,32.25,19.37,66.52,90,True,True,buy,trend entry (score 90); ranked #1,4,425.45,limit,425.67,-3.34
+2026-10-27T20:03:32Z,live,IREN,14:55,27.43,0.0797,0.0553,26.23,32.04,17.08,62.72,90,True,False,none,trend up but close not above opening-range high,,,,,-3.34
+2026-10-27T20:03:32Z,live,SMCI,14:55,35.085,0.0228,0.0199,17.67,21.43,19.92,53.58,70,False,False,none,no buy: trend fade,,,,,-3.34
+2026-10-27T20:03:32Z,live,NBIS,14:55,170.47,0.2483,0.3057,17.92,21.36,21.38,51.1,10,False,False,none,no buy: trend fade,,,,,-3.34
