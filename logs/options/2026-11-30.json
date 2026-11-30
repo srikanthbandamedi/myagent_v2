@@ -3372,6 +3372,560 @@
      ]
     }
    ]
+  },
+  {
+   "time": "13:45",
+   "label": "intraday",
+   "rows": [
+    {
+     "symbol": "TSLA",
+     "last": 411.92,
+     "pct_change": 2.98,
+     "call_vol": 1371781,
+     "put_vol": 760690,
+     "calls_to_puts": 1.8,
+     "call_oi": 2983151,
+     "put_oi": 2366837,
+     "avg": 378433,
+     "avg_days": 20,
+     "signal": "neutral",
+     "near": {
+      "call_premium": 308896729,
+      "put_premium": 130662636,
+      "ratio": 2.36
+     },
+     "long": {
+      "call_premium": 512801031,
+      "put_premium": 198894806,
+      "ratio": 2.58
+     },
+     "lists": [
+      "NDX"
+     ]
+    },
+    {
+     "symbol": "META",
+     "last": 632.47,
+     "pct_change": 0.558,
+     "call_vol": 243945,
+     "put_vol": 135433,
+     "calls_to_puts": 1.8,
+     "call_oi": 1713007,
+     "put_oi": 893415,
+     "avg": 197080,
+     "avg_days": 20,
+     "signal": "neutral",
+     "near": {
+      "call_premium": 176150476,
+      "put_premium": 25528054,
+      "ratio": 6.9
+     },
+     "long": {
+      "call_premium": 117898170,
+      "put_premium": 60729267,
+      "ratio": 1.94
+     },
+     "lists": [
+      "NDX"
+     ]
+    },
+    {
+     "symbol": "MSFT",
+     "last": 486.06,
+     "pct_change": -1.378,
+     "call_vol": 187312,
+     "put_vol": 143412,
+     "calls_to_puts": 1.31,
+     "call_oi": 2199281,
+     "put_oi": 1258233,
+     "avg": 178466,
+     "avg_days": 20,
+     "signal": "neutral",
+     "near": {
+      "call_premium": 31694024,
+      "put_premium": 20262793,
+      "ratio": 1.56
+     },
+     "long": {
+      "call_premium": 67877179,
+      "put_premium": 57647369,
+      "ratio": 1.18
+     },
+     "lists": [
+      "NDX",
+      "S&P 100"
+     ]
+    },
+    {
+     "symbol": "AVGO",
+     "last": 326.96,
+     "pct_change": 4.681,
+     "call_vol": 157972,
+     "put_vol": 132143,
+     "calls_to_puts": 1.2,
+     "call_oi": 1159920,
+     "put_oi": 1224917,
+     "avg": 168969,
+     "avg_days": 20,
+     "signal": "neutral",
+     "near": {
+      "call_premium": 25290617,
+      "put_premium": 12142608,
+      "ratio": 2.08
+     },
+     "long": {
+      "call_premium": 117820433,
+      "put_premium": 77738574,
+      "ratio": 1.52
+     },
+     "lists": [
+      "NDX"
+     ]
+    },
+    {
+     "symbol": "COIN",
+     "last": 104.6875,
+     "pct_change": -2.198,
+     "call_vol": 36872,
+     "put_vol": 45834,
+     "calls_to_puts": 0.8,
+     "call_oi": 593567,
+     "put_oi": 419705,
+     "avg": 90555,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 2290000,
+      "put_premium": 5165003,
+      "ratio": 0.44
+     },
+     "long": {
+      "call_premium": 13900396,
+      "put_premium": 19070401,
+      "ratio": 0.73
+     },
+     "lists": [
+      "S&P 201-300"
+     ]
+    },
+    {
+     "symbol": "PFE",
+     "last": 28.525,
+     "pct_change": 0.018,
+     "call_vol": 31138,
+     "put_vol": 26270,
+     "calls_to_puts": 1.19,
+     "call_oi": 1203208,
+     "put_oi": 928782,
+     "avg": 92116,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 190711,
+      "put_premium": 134563,
+      "ratio": 1.42
+     },
+     "long": {
+      "call_premium": 1516073,
+      "put_premium": 1306758,
+      "ratio": 1.16
+     },
+     "lists": [
+      "S&P 100"
+     ]
+    },
+    {
+     "symbol": "APP",
+     "last": 413.215,
+     "pct_change": 3.508,
+     "call_vol": 37067,
+     "put_vol": 11512,
+     "calls_to_puts": 3.22,
+     "call_oi": 180250,
+     "put_oi": 158518,
+     "avg": 33737,
+     "avg_days": 20,
+     "signal": "favor",
+     "near": {
+      "call_premium": 11509667,
+      "put_premium": 2440576,
+      "ratio": 4.72
+     },
+     "long": {
+      "call_premium": 42078761,
+      "put_premium": 19142837,
+      "ratio": 2.2
+     },
+     "lists": [
+      "NDX"
+     ]
+    },
+    {
+     "symbol": "QCOM",
+     "last": 176.205,
+     "pct_change": -1.71,
+     "call_vol": 19665,
+     "put_vol": 15861,
+     "calls_to_puts": 1.24,
+     "call_oi": 431415,
+     "put_oi": 421403,
+     "avg": 38100,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 3523840,
+      "put_premium": 819079,
+      "ratio": 4.3
+     },
+     "long": {
+      "call_premium": 5975591,
+      "put_premium": 9632241,
+      "ratio": 0.62
+     },
+     "lists": [
+      "NDX"
+     ]
+    },
+    {
+     "symbol": "V",
+     "last": 429.425,
+     "pct_change": -0.031,
+     "call_vol": 16016,
+     "put_vol": 12068,
+     "calls_to_puts": 1.33,
+     "call_oi": 209633,
+     "put_oi": 203376,
+     "avg": 25364,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 2089098,
+      "put_premium": 1586271,
+      "ratio": 1.32
+     },
+     "long": {
+      "call_premium": 13436024,
+      "put_premium": 5186064,
+      "ratio": 2.59
+     },
+     "lists": [
+      "S&P 100"
+     ]
+    },
+    {
+     "symbol": "TTWO",
+     "last": 235.29,
+     "pct_change": 2.202,
+     "call_vol": 10790,
+     "put_vol": 15610,
+     "calls_to_puts": 0.69,
+     "call_oi": 155779,
+     "put_oi": 154099,
+     "avg": 31068,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 1098844,
+      "put_premium": 491536,
+      "ratio": 2.24
+     },
+     "long": {
+      "call_premium": 11147138,
+      "put_premium": 3341645,
+      "ratio": 3.34
+     },
+     "lists": [
+      "S&P 201-300"
+     ]
+    },
+    {
+     "symbol": "CSCO",
+     "last": 98.1807,
+     "pct_change": 1.175,
+     "call_vol": 15765,
+     "put_vol": 9899,
+     "calls_to_puts": 1.59,
+     "call_oi": 468347,
+     "put_oi": 420613,
+     "avg": 49997,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 258023,
+      "put_premium": 1062185,
+      "ratio": 0.24
+     },
+     "long": {
+      "call_premium": 4544071,
+      "put_premium": 4623050,
+      "ratio": 0.98
+     },
+     "lists": [
+      "NDX"
+     ]
+    },
+    {
+     "symbol": "PEP",
+     "last": 142.095,
+     "pct_change": -1.732,
+     "call_vol": 9966,
+     "put_vol": 6991,
+     "calls_to_puts": 1.43,
+     "call_oi": 215852,
+     "put_oi": 146700,
+     "avg": 17451,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 529049,
+      "put_premium": 123483,
+      "ratio": 4.28
+     },
+     "long": {
+      "call_premium": 3355723,
+      "put_premium": 1889908,
+      "ratio": 1.78
+     },
+     "lists": [
+      "NDX",
+      "S&P 100"
+     ]
+    },
+    {
+     "symbol": "MRK",
+     "last": 142.825,
+     "pct_change": 1.065,
+     "call_vol": 7547,
+     "put_vol": 4571,
+     "calls_to_puts": 1.65,
+     "call_oi": 271047,
+     "put_oi": 204097,
+     "avg": 24732,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 465879,
+      "put_premium": 257138,
+      "ratio": 1.81
+     },
+     "long": {
+      "call_premium": 3195203,
+      "put_premium": 2174387,
+      "ratio": 1.47
+     },
+     "lists": [
+      "S&P 100"
+     ]
+    },
+    {
+     "symbol": "APH",
+     "last": 79.375,
+     "pct_change": 5.636,
+     "call_vol": 8021,
+     "put_vol": 3131,
+     "calls_to_puts": 2.56,
+     "call_oi": 164059,
+     "put_oi": 118881,
+     "avg": 21891,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 0,
+      "put_premium": 0,
+      "ratio": null
+     },
+     "long": {
+      "call_premium": 2336566,
+      "put_premium": 1048524,
+      "ratio": 2.23
+     },
+     "lists": [
+      "S&P 100"
+     ]
+    },
+    {
+     "symbol": "ACN",
+     "last": 236.855,
+     "pct_change": -2.061,
+     "call_vol": 3316,
+     "put_vol": 3158,
+     "calls_to_puts": 1.05,
+     "call_oi": 128080,
+     "put_oi": 117695,
+     "avg": 14884,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 145765,
+      "put_premium": 90092,
+      "ratio": 1.62
+     },
+     "long": {
+      "call_premium": 3605606,
+      "put_premium": 3629714,
+      "ratio": 0.99
+     },
+     "lists": [
+      "S&P 100"
+     ]
+    },
+    {
+     "symbol": "TJX",
+     "last": 139.59,
+     "pct_change": -2.907,
+     "call_vol": 4937,
+     "put_vol": 1272,
+     "calls_to_puts": 3.88,
+     "call_oi": 79499,
+     "put_oi": 84357,
+     "avg": 11516,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 23233,
+      "put_premium": 49135,
+      "ratio": 0.47
+     },
+     "long": {
+      "call_premium": 4256049,
+      "put_premium": 224887,
+      "ratio": 18.93
+     },
+     "lists": [
+      "S&P 100"
+     ]
+    },
+    {
+     "symbol": "MA",
+     "last": 664.915,
+     "pct_change": -0.307,
+     "call_vol": 1984,
+     "put_vol": 3881,
+     "calls_to_puts": 0.51,
+     "call_oi": 66219,
+     "put_oi": 67665,
+     "avg": 10670,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 489062,
+      "put_premium": 162380,
+      "ratio": 3.01
+     },
+     "long": {
+      "call_premium": 3277561,
+      "put_premium": 4379392,
+      "ratio": 0.75
+     },
+     "lists": [
+      "S&P 100"
+     ]
+    },
+    {
+     "symbol": "AMGN",
+     "last": 469.76,
+     "pct_change": -0.911,
+     "call_vol": 2688,
+     "put_vol": 2612,
+     "calls_to_puts": 1.03,
+     "call_oi": 56938,
+     "put_oi": 58981,
+     "avg": 12090,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 3276097,
+      "put_premium": 230501,
+      "ratio": 14.21
+     },
+     "long": {
+      "call_premium": 2907736,
+      "put_premium": 4925414,
+      "ratio": 0.59
+     },
+     "lists": [
+      "NDX"
+     ]
+    },
+    {
+     "symbol": "MCHP",
+     "last": 61.63,
+     "pct_change": 2.087,
+     "call_vol": 2946,
+     "put_vol": 2070,
+     "calls_to_puts": 1.42,
+     "call_oi": 179148,
+     "put_oi": 182874,
+     "avg": 36069,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 163741,
+      "put_premium": 135584,
+      "ratio": 1.21
+     },
+     "long": {
+      "call_premium": 437145,
+      "put_premium": 453941,
+      "ratio": 0.96
+     },
+     "lists": [
+      "S&P 201-300"
+     ]
+    },
+    {
+     "symbol": "ISRG",
+     "last": 429.055,
+     "pct_change": -0.262,
+     "call_vol": 1737,
+     "put_vol": 1185,
+     "calls_to_puts": 1.47,
+     "call_oi": 56696,
+     "put_oi": 42877,
+     "avg": 7492,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 62452,
+      "put_premium": 13031,
+      "ratio": 4.79
+     },
+     "long": {
+      "call_premium": 2489361,
+      "put_premium": 1086329,
+      "ratio": 2.29
+     },
+     "lists": [
+      "NDX"
+     ]
+    },
+    {
+     "symbol": "KDP",
+     "last": 33.625,
+     "pct_change": -5.148,
+     "call_vol": 839,
+     "put_vol": 370,
+     "calls_to_puts": 2.27,
+     "call_oi": 56349,
+     "put_oi": 14465,
+     "avg": 3870,
+     "avg_days": 20,
+     "signal": "low-volume",
+     "near": {
+      "call_premium": 0,
+      "put_premium": 0,
+      "ratio": null
+     },
+     "long": {
+      "call_premium": 79997,
+      "put_premium": 26049,
+      "ratio": 3.07
+     },
+     "lists": [
+      "S&P 201-300"
+     ]
+    }
+   ]
   }
  ],
  "wide": [
