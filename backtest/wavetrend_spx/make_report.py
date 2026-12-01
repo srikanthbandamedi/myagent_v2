@@ -49,6 +49,15 @@ for g in ['fixed0','fixed2','fixed4','fixed6','fixed8','fixed10','fixed12','rel0
         cells+=f"<td class='n {cls(v['total'])}'{' style=font-weight:700' if best else ''}>{money(v['total'])}<br><span style='color:var(--mute);font-size:.75rem'>{v['n']} tr · {v['spx_pts']:+,.0f} pts</span></td>"
     gr+=f"<tr{' class=main' if g=='fixed0' else ''}><td>{lab(g)}</td>{cells}</tr>"
 bg=G['15m_7dte_fixed4']['summary']
+Z=json.load(open(os.path.join(HERE,'results','zone_results.json')))
+zr=''
+for p,lbl in [('above+below','Both rules'),('above','Above zero only (WT1 0 to 10)'),('below','Below zero only (WT1 under −45)')]:
+    cells=''
+    for tf,m in cols:
+        v=Z[f'{tf}_{m}_{p}']['summary']
+        cells+=f"<td class='n {cls(v['total'])}'>{money(v['total'])}<br><span style='color:var(--mute);font-size:.75rem'>{v['n']} tr · {v['win_rate']:.0f}% win · {v['spx_pts']:+,.0f} pts</span></td>"
+    zr+=f"<tr{' class=main' if p=='above+below' else ''}><td>{lbl}</td>{cells}</tr>"
+zm=Z['5m_0dte_above+below']['summary']
 s=R['5m_0dte_all']['summary']; b7=R['15m_7dte_obos']['summary']
 page=f"""<title>SPX WaveTrend Options Test</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -86,6 +95,11 @@ ul{{margin:0;padding-left:20px;display:grid;gap:4px}} details summary{{cursor:po
 <div class=kpi><div class="v neg">{s['spx_pts']:+,.0f} pts</div><div class=l>SPX points captured by the signal itself</div></div>
 <div class=kpi><div class=v>{s['avg_hold_min']} min</div><div class=l>average hold</div></div></div>
 <p>The cross has no edge on SPX direction: summed over all trades, the index moved {abs(s['spx_pts']):,.0f} points against the position. On top of that, same-day options lose value by the minute, so a trade that goes nowhere still loses 10–20%. Afternoon entries were the worst because time decay is fastest near the close.</p></section>
+<section class=verdict style="border-left-color:var(--wt1,var(--acc))"><div class=eyebrow>Follow-up 2 · calls only, filtered by WT level</div>
+<h2 style="margin:0">Buying calls only on low-level bull crosses also lost</h2>
+<p>Rule: when WT1 and WT2 are both above zero, buy a call on a bull cross only if WT1 is between 0 and 10. When both are below zero, buy a call on a bull cross only if WT1 is below −45. Sell the call on the next bear cross (same-day options are also sold at 2:55 PM CT). No puts.</p>
+<p>On 5-min bars with same-day options this made {zm['n']} trades and {money(zm['total'])}, with {zm['win_rate']}% winners. Most trades came from the below −45 rule, and that part lost. Bull crosses between 0 and 10 above zero are rare (28 in six months on 5-min bars). With ~7-day options they came out about even ({money(Z['5m_7dte_above']['summary']['total'])}), which is too few trades to trust.</p>
+<div class=scroll><table><tr><th>Rule</th><th class=n>5-min 0DTE</th><th class=n>5-min 7-day</th><th class=n>15-min 0DTE</th><th class=n>15-min 7-day</th><th class=n>1-hour 0DTE</th><th class=n>1-hour 7-day</th></tr>{zr}</table></div></section>
 <section class=verdict style="border-left-color:var(--a2)"><div class=eyebrow>Follow-up · wait for the WT1−WT2 gap</div>
 <h2 style="margin:0">Waiting for a wider gap cut losses but still did not make money</h2>
 <p>Here a call is bought only once WT1 is at least <i>G</i> points above WT2 after an up-cross, and the call is sold (and a put bought) only once WT1 is <i>G</i> points below WT2. In between, the current option is held. The typical gap is about 5 points (90% of bars are under 13), so <i>G</i> runs 2 to 12, plus versions scaled to the average gap of the previous 50 bars.</p>
