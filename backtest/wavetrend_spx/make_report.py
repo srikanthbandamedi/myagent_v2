@@ -38,6 +38,17 @@ hr=''.join(f"<tr><td>{ct(h)}</td><td class=n>{len(g)}</td><td class=n>{(g.pnl>0)
 mo=''.join(f"<tr><td>{pd.Timestamp(m+'-01').strftime('%B')}</td><td class=n>{len(g)}</td><td class=n>{(g.pnl>0).mean()*100:.0f}%</td><td class='n {cls(g.spx_pts.sum())}'>{g.spx_pts.sum():+,.0f}</td><td class='n {cls(g.pnl.sum())}'>{money(g.pnl.sum())}</td></tr>" for m,g in main.groupby('m'))
 def tz(s): return pd.Timestamp(s).tz_convert('America/Chicago').strftime('%b %d %H:%M')
 tl=''.join(f"<tr><td>{tz(r.entry)}</td><td>{tz(r.exit)}</td><td>{'Call' if r.type=='C' else 'Put'} {r.K:.0f}</td><td class=n>{r.S_in:,.2f}</td><td class=n>{r.S_out:,.2f}</td><td class=n>{r.opt_in:.2f}</td><td class=n>{r.opt_out:.2f}</td><td class='n {cls(r.pnl)}'>{money(r.pnl)}</td><td>{html.escape(r.why)}</td></tr>" for r in main.itertuples())
+G=json.load(open(os.path.join(HERE,'results','gap_results.json')))
+cols=[(tf,m) for tf in ('5m','15m','60m') for m in ('0dte','7dte')]
+lab=lambda g:('No gap (plain cross)' if g=='fixed0' else (f"Gap ≥ {g[5:]}" if g.startswith('fixed') else f"Gap ≥ {g[3:]}× recent avg"))
+gr=''
+for g in ['fixed0','fixed2','fixed4','fixed6','fixed8','fixed10','fixed12','rel0.5','rel1.0','rel1.5']:
+    cells=''
+    for tf,m in cols:
+        v=G[f'{tf}_{m}_{g}']['summary']; best=(tf,m,g)==('15m','7dte','fixed4')
+        cells+=f"<td class='n {cls(v['total'])}'{' style=font-weight:700' if best else ''}>{money(v['total'])}<br><span style='color:var(--mute);font-size:.75rem'>{v['n']} tr · {v['spx_pts']:+,.0f} pts</span></td>"
+    gr+=f"<tr{' class=main' if g=='fixed0' else ''}><td>{lab(g)}</td>{cells}</tr>"
+bg=G['15m_7dte_fixed4']['summary']
 s=R['5m_0dte_all']['summary']; b7=R['15m_7dte_obos']['summary']
 page=f"""<title>SPX WaveTrend Options Test</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -75,7 +86,12 @@ ul{{margin:0;padding-left:20px;display:grid;gap:4px}} details summary{{cursor:po
 <div class=kpi><div class="v neg">{s['spx_pts']:+,.0f} pts</div><div class=l>SPX points captured by the signal itself</div></div>
 <div class=kpi><div class=v>{s['avg_hold_min']} min</div><div class=l>average hold</div></div></div>
 <p>The cross has no edge on SPX direction: summed over all trades, the index moved {abs(s['spx_pts']):,.0f} points against the position. On top of that, same-day options lose value by the minute, so a trade that goes nowhere still loses 10–20%. Afternoon entries were the worst because time decay is fastest near the close.</p></section>
-<section><h2>All 12 versions</h2><div class=scroll><table><tr><th>Bars</th><th>Option</th><th>Signals</th><th class=n>Trades</th><th class=n>Win %</th><th class=n>P&amp;L</th><th class=n>P&amp;L before costs</th><th class=n>SPX pts</th><th class=n>Max drawdown</th></tr>{rows}</table></div>
+<section class=verdict style="border-left-color:var(--a2)"><div class=eyebrow>Follow-up · wait for the WT1−WT2 gap</div>
+<h2 style="margin:0">Waiting for a wider gap cut losses but still did not make money</h2>
+<p>Here a call is bought only once WT1 is at least <i>G</i> points above WT2 after an up-cross, and the call is sold (and a put bought) only once WT1 is <i>G</i> points below WT2. In between, the current option is held. The typical gap is about 5 points (90% of bars are under 13), so <i>G</i> runs 2 to 12, plus versions scaled to the average gap of the previous 50 bars.</p>
+<p>Every combination still lost. A wider gap means fewer trades, so losses shrink, but the same-day options lose $40k–$335k whatever the gap. The best was 15-min bars, ~7-day options, gap ≥ 4: {money(bg['total'])} over {bg['n']} trades, and SPX moved +{bg['spx_pts']:,.0f} points in its favor. That near-break-even came from one month (November, +$12.6k, mostly puts during the sell-off), and its neighbors (gap 2 and gap 6) lost about $12–14k. So I would not trust it as a setting.</p>
+<div class=scroll><table><tr><th>Threshold</th><th class=n>5-min 0DTE</th><th class=n>5-min 7-day</th><th class=n>15-min 0DTE</th><th class=n>15-min 7-day</th><th class=n>1-hour 0DTE</th><th class=n>1-hour 7-day</th></tr>{gr}</table></div></section>
+<section><h2>Plain crosses: all 12 versions</h2><div class=scroll><table><tr><th>Bars</th><th>Option</th><th>Signals</th><th class=n>Trades</th><th class=n>Win %</th><th class=n>P&amp;L</th><th class=n>P&amp;L before costs</th><th class=n>SPX pts</th><th class=n>Max drawdown</th></tr>{rows}</table></div>
 <p style="margin-top:10px;color:var(--mute);font-size:.88rem">The least-bad version was 15-min bars with ~7-day options, taking only crosses beyond ±53 (LazyBear's overbought/oversold dots): {money(b7['total'])} over {b7['n']} trades. Removing trading costs entirely does not turn any version positive.</p></section>
 <section><h2>Running P&amp;L, every cross</h2><div class=scroll style="padding:10px">{curve(['5m_0dte_all','5m_7dte_all','15m_7dte_all'],['--neg','--a2','--acc'])}
 <div class=legend><span><i style="background:var(--neg)"></i>5-min, 0DTE</span><span><i style="background:var(--a2)"></i>5-min, ~7-day</span><span><i style="background:var(--acc)"></i>15-min, ~7-day</span></div></div></section>
