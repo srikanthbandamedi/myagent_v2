@@ -1,0 +1,95 @@
+import json, os, html
+import pandas as pd, numpy as np
+HERE=os.path.dirname(os.path.abspath(__file__))
+D=json.load(open(os.path.join(HERE,'results','results.json'))); M=D['meta']; R=D['results']
+COST=M['cost']
+def money(x): return ('−' if x<0 else '+')+'${:,.0f}'.format(abs(x))
+def cls(x): return 'neg' if x<0 else 'pos'
+def gross(k):
+    t=pd.DataFrame(R[k]['trades']); c=COST['0dte' if '0dte' in k else '7dte']
+    return (t.pnl+t.qty*100*2*c).sum()
+TF={'5m':'5-min','15m':'15-min','60m':'1-hour'}; MODE={'0dte':'0DTE (same-day)','7dte':'~7-day'}; VAR={'all':'Every cross','obos':'Only crosses past ±53'}
+rows=''
+for k,v in R.items():
+    tf,mode,var=k.split('_'); s=v['summary']
+    rows+=f"<tr{' class=main' if k=='5m_0dte_all' else ''}><td>{TF[tf]}</td><td>{MODE[mode]}</td><td>{VAR[var]}</td><td class=n>{s['n']}</td><td class=n>{s['win_rate']}%</td><td class='n {cls(s['total'])}'>{money(s['total'])}</td><td class='n {cls(gross(k))}'>{money(gross(k))}</td><td class='n {cls(s['spx_pts'])}'>{s['spx_pts']:+,.0f}</td><td class='n neg'>{money(s['max_dd'])}</td></tr>"
+def curve(keys,colors,w=760,h=260):
+    ser={}
+    for k in keys:
+        t=pd.DataFrame(R[k]['trades']); t['d']=t.exit.str[:10]; ser[k]=t.groupby('d').pnl.sum().cumsum()
+    days=sorted(set().union(*[s.index for s in ser.values()]))
+    allv=[0]+[x for s in ser.values() for x in s.values]; lo,hi=min(allv),max(allv)
+    pl,pr,pt,pb=70,10,10,28
+    X=lambda i:pl+(w-pl-pr)*i/max(len(days)-1,1); Y=lambda v:pt+(h-pt-pb)*(hi-v)/(hi-lo or 1)
+    g=''
+    for j in range(5):
+        v=lo+(hi-lo)*j/4; g+=f"<line x1={pl} x2={w-pr} y1={Y(v):.1f} y2={Y(v):.1f} class=grid /><text x={pl-6} y={Y(v)+4:.1f} class=ax text-anchor=end>{money(v)}</text>"
+    g+=f"<line x1={pl} x2={w-pr} y1={Y(0):.1f} y2={Y(0):.1f} class=zero />"
+    for i,d in enumerate(days):
+        if d[8:]<='07' and (i==0 or days[i-1][5:7]!=d[5:7]): g+=f"<text x={X(i):.1f} y={h-8} class=ax text-anchor=middle>{pd.Timestamp(d).strftime('%b')}</text>"
+    for k,c in zip(keys,colors):
+        s=ser[k].reindex(days).ffill().fillna(0); pts=' '.join(f"{X(i):.1f},{Y(v):.1f}" for i,v in enumerate(s.values))
+        g+=f"<polyline points='{pts}' fill=none stroke='var({c})' stroke-width=2 />"
+    return f"<svg viewBox='0 0 {w} {h}' role=img>{g}</svg>"
+main=pd.DataFrame(R['5m_0dte_all']['trades'])
+main['h']=pd.to_datetime(main.entry.str[:19]).dt.hour; main['m']=main.entry.str[:7]
+def ct(h): return f"{h-1}:00–{h-1}:59 CT" if h>9 else "8:30–8:59 CT"
+hr=''.join(f"<tr><td>{ct(h)}</td><td class=n>{len(g)}</td><td class=n>{(g.pnl>0).mean()*100:.0f}%</td><td class=n>{g.ret.mean():+.1f}%</td><td class='n {cls(g.pnl.sum())}'>{money(g.pnl.sum())}</td></tr>" for h,g in main.groupby('h'))
+mo=''.join(f"<tr><td>{pd.Timestamp(m+'-01').strftime('%B')}</td><td class=n>{len(g)}</td><td class=n>{(g.pnl>0).mean()*100:.0f}%</td><td class='n {cls(g.spx_pts.sum())}'>{g.spx_pts.sum():+,.0f}</td><td class='n {cls(g.pnl.sum())}'>{money(g.pnl.sum())}</td></tr>" for m,g in main.groupby('m'))
+def tz(s): return pd.Timestamp(s).tz_convert('America/Chicago').strftime('%b %d %H:%M')
+tl=''.join(f"<tr><td>{tz(r.entry)}</td><td>{tz(r.exit)}</td><td>{'Call' if r.type=='C' else 'Put'} {r.K:.0f}</td><td class=n>{r.S_in:,.2f}</td><td class=n>{r.S_out:,.2f}</td><td class=n>{r.opt_in:.2f}</td><td class=n>{r.opt_out:.2f}</td><td class='n {cls(r.pnl)}'>{money(r.pnl)}</td><td>{html.escape(r.why)}</td></tr>" for r in main.itertuples())
+s=R['5m_0dte_all']['summary']; b7=R['15m_7dte_obos']['summary']
+page=f"""<title>SPX WaveTrend Options Test</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: single reading column, verdict first, then grid of variants, then detail */
+:root{{--bg:#f6f7f9;--panel:#ffffff;--fg:#1b2230;--mute:#5b6576;--line:#dde2ea;--acc:#2f5fd0;--a2:#c9721c;--a3:#7a59c4;--pos:#1d7f4e;--neg:#c23b33;--hl:#eef3ff;
+--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#11151c;--panel:#181d26;--fg:#e4e8ef;--mute:#9aa4b5;--line:#2a313d;--acc:#7aa2ff;--a2:#f0a25a;--a3:#b79cf5;--pos:#4fc58a;--neg:#ff7a70;--hl:#1d2638;color-scheme:dark}}}}
+:root[data-theme="dark"]{{--bg:#11151c;--panel:#181d26;--fg:#e4e8ef;--mute:#9aa4b5;--line:#2a313d;--acc:#7aa2ff;--a2:#f0a25a;--a3:#b79cf5;--pos:#4fc58a;--neg:#ff7a70;--hl:#1d2638;color-scheme:dark}}
+body{{background:var(--bg);color:var(--fg);font:15px/1.55 var(--sans)}}
+main{{max-width:900px;margin:0 auto;padding-block:28px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}}
+h1{{font-size:1.7rem;margin:0;text-wrap:balance}} h2{{font-size:1.15rem;margin:0 0 10px}} p{{margin:0;max-width:68ch}}
+.eyebrow{{font:600 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}}
+.verdict{{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--neg);border-radius:6px;padding:18px 20px;display:grid;gap:10px}}
+.kpis{{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}}
+.kpi .v{{font:600 1.35rem var(--mono)}} .kpi .l{{font-size:.8rem;color:var(--mute)}}
+.scroll{{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:6px}}
+table{{border-collapse:collapse;width:100%;font-size:.85rem}} th,td{{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}}
+th{{font-weight:600;color:var(--mute);font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}}
+.n{{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}} .pos{{color:var(--pos)}} .neg{{color:var(--neg)}} tr.main td{{background:var(--hl);font-weight:600}}
+svg{{width:100%;height:auto;display:block}} .grid{{stroke:var(--line)}} .zero{{stroke:var(--mute);stroke-dasharray:3 3}} .ax{{fill:var(--mute);font:11px var(--mono)}}
+.legend{{display:flex;flex-wrap:wrap;gap:14px;font-size:.8rem;color:var(--mute);margin-top:8px}} .legend i{{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:6px}}
+.two{{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}} .two>*{{min-width:0}}
+ul{{margin:0;padding-left:20px;display:grid;gap:4px}} details summary{{cursor:pointer;font-weight:600}}
+</style>
+<main>
+<header style="display:grid;gap:6px"><div class=eyebrow>Backtest · SPX index · Jun 1 – Dec 1, 2026 · {M['days']} trading days</div>
+<h1>Buying SPX options on every WaveTrend cross lost money in every version tested</h1>
+<p>WT1 crossing above WT2 buys an at-the-money call; WT1 crossing below WT2 sells it and buys an at-the-money put. Each trade spends $2,000 of premium. SPX went from {M['spx_first']:,.0f} to {M['spx_last']:,.0f} over the period.</p></header>
+<section class=verdict><div class=eyebrow>Main test: 5-min bars, same-day (0DTE) options, every cross</div>
+<div class=kpis>
+<div class=kpi><div class="v neg">{money(s['total'])}</div><div class=l>total P&amp;L, {s['n']} trades</div></div>
+<div class=kpi><div class=v>{s['win_rate']}%</div><div class=l>winning trades</div></div>
+<div class=kpi><div class="v neg">{s['spx_pts']:+,.0f} pts</div><div class=l>SPX points captured by the signal itself</div></div>
+<div class=kpi><div class=v>{s['avg_hold_min']} min</div><div class=l>average hold</div></div></div>
+<p>The cross has no edge on SPX direction: summed over all trades, the index moved {abs(s['spx_pts']):,.0f} points against the position. On top of that, same-day options lose value by the minute, so a trade that goes nowhere still loses 10–20%. Afternoon entries were the worst because time decay is fastest near the close.</p></section>
+<section><h2>All 12 versions</h2><div class=scroll><table><tr><th>Bars</th><th>Option</th><th>Signals</th><th class=n>Trades</th><th class=n>Win %</th><th class=n>P&amp;L</th><th class=n>P&amp;L before costs</th><th class=n>SPX pts</th><th class=n>Max drawdown</th></tr>{rows}</table></div>
+<p style="margin-top:10px;color:var(--mute);font-size:.88rem">The least-bad version was 15-min bars with ~7-day options, taking only crosses beyond ±53 (LazyBear's overbought/oversold dots): {money(b7['total'])} over {b7['n']} trades. Removing trading costs entirely does not turn any version positive.</p></section>
+<section><h2>Running P&amp;L, every cross</h2><div class=scroll style="padding:10px">{curve(['5m_0dte_all','5m_7dte_all','15m_7dte_all'],['--neg','--a2','--acc'])}
+<div class=legend><span><i style="background:var(--neg)"></i>5-min, 0DTE</span><span><i style="background:var(--a2)"></i>5-min, ~7-day</span><span><i style="background:var(--acc)"></i>15-min, ~7-day</span></div></div></section>
+<div class=two>
+<section><h2>Main test by entry time</h2><div class=scroll><table><tr><th>Entry</th><th class=n>Trades</th><th class=n>Win</th><th class=n>Avg</th><th class=n>P&amp;L</th></tr>{hr}</table></div></section>
+<section><h2>Main test by month</h2><div class=scroll><table><tr><th>Month</th><th class=n>Trades</th><th class=n>Win</th><th class=n>SPX pts</th><th class=n>P&amp;L</th></tr>{mo}</table></div></section></div>
+<section><h2>How it was tested</h2><ul>
+<li><b>Data:</b> SPX 5-minute index bars from Robinhood, regular hours only, holidays and filler bars removed. 15-min and 1-hour bars are built from them.</li>
+<li><b>WaveTrend:</b> LazyBear settings: channel length 10, average length 21, WT2 = 4-bar average of WT1, price = (high+low+close)/3. A cross is acted on at the close of the bar where it happens; no look-ahead.</li>
+<li><b>Options:</b> nearest 5-point strike to SPX at entry. Robinhood only keeps daily prices for old option contracts, so intraday option prices are <b>estimated</b> with Black-Scholes using the VIX level at that hour as the volatility (VIX averaged {M['vix_avg']} and ranged {M['vix_min']:.0f}–{M['vix_max']:.0f}). Real 0DTE options often carry higher volatility than VIX, which would make the 0DTE results somewhat different in either direction.</li>
+<li><b>0DTE:</b> expires that day; no new trades after 2:30 PM CT; anything open is sold at 2:55 PM CT.</li>
+<li><b>~7-day:</b> expiry 7 calendar days after entry; held overnight until the opposite cross, rolled 1 day before expiry.</li>
+<li><b>Costs:</b> ${COST['0dte']:.2f} per side (0DTE) and ${COST['7dte']:.2f} per side (7-day) per SPX option point, covering spread and fees. One SPX contract is about $2,000–$11,000, so a real $2,000 trade would use XSP (one-tenth size) or fewer contracts.</li>
+<li><b>Signals:</b> "every cross" is always in a call or a put. "Only crosses past ±53" buys calls only when the up-cross happens below −53 and puts only when the down-cross is above +53, and exits on the next opposite cross.</li></ul></section>
+<section><details><summary>All {len(main)} trades in the main test (times in CT)</summary><div class=scroll style="margin-top:10px;max-height:520px"><table><tr><th>Entry</th><th>Exit</th><th>Option</th><th class=n>SPX in</th><th class=n>SPX out</th><th class=n>Opt in</th><th class=n>Opt out</th><th class=n>P&amp;L</th><th>Why exited</th></tr>{tl}</table></div></details></section>
+</main>"""
+open(os.path.join(HERE,'report.html'),'w').write(page); print(len(page))
