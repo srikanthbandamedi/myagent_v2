@@ -103,7 +103,10 @@ def run(df, vix, mins, mode, variant):
         if pos and mode == "0dte" and pos["ts"].date() != ts.date():
             pass  # never happens: closed at EOD below
         sig = row.cross
-        if variant == "calls":  # calls only: buy on flagged bull crosses (column "entry"), sell on the next bear cross
+        if variant == "zone2":  # calls on flagged bull crosses (col "entry"), puts on flagged bear crosses (col "entry_put")
+            want = 1 if row.entry else (-1 if row.entry_put else 0)
+            exit_now = pos and ((pos["cp"] == "C" and sig == -1) or (pos["cp"] == "P" and sig == 1))
+        elif variant == "calls":  # calls only: buy on flagged bull crosses (column "entry"), sell on the next bear cross
             want = 1 if row.entry else 0
             exit_now = pos and sig == -1
         elif variant == "obos":

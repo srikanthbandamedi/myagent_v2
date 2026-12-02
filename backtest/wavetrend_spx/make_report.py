@@ -59,6 +59,19 @@ for p,lbl in [('above+below','Both rules'),('above','Above zero only (WT1 0 to 1
     zr+=f"<tr{' class=main' if p=='above+below' else ''}><td>{lbl}</td>{cells}</tr>"
 zm=Z['5m_0dte_above+below']['summary']
 A=pd.read_csv(os.path.join(HERE,'results','trades_zone_above_5m.csv'))
+Z2=json.load(open(os.path.join(HERE,'results','zone2_results.json')))
+z2r=''
+for p,lbl in [('calls+puts','Calls above zero + puts below zero'),('puts','Puts below zero only (WT1 0 to −10)')]:
+    cells=''
+    for tf,m in cols:
+        v=Z2[f'{tf}_{m}_{p}']['summary']
+        cells+=f"<td class='n {cls(v['total'])}'>{money(v['total'])}<br><span style='color:var(--mute);font-size:.75rem'>{v['n']} tr · {v['win_rate']:.0f}% win · {v['spx_pts']:+,.0f} pts</span></td>"
+    z2r+=f"<tr{' class=main' if p=='calls+puts' else ''}><td>{lbl}</td>{cells}</tr>"
+T2=pd.read_csv(os.path.join(HERE,'results','trades_zone2_5m.csv'))
+def f2(x): return '—' if pd.isna(x) else f"{x:.2f}"
+def p2(x): return "<td class=n>—</td>" if pd.isna(x) else f"<td class='n {cls(x)}'>{money(x)}</td>"
+t2=''.join(f"<tr><td>{tz(r.entry)}</td><td>{tz(r.exit_w)}</td><td>{'Call' if r.type=='C' else 'Put'} {r.K_w:.0f}</td><td class=n>{r.wt1:.1f}</td><td class=n>{r.wt2:.1f}</td><td class=n>{r.S_in_w:,.2f}</td><td class=n>{r.S_out_w:,.2f}</td><td class=n>{f2(r.opt_in_w)}</td><td class=n>{f2(r.opt_out_w)}</td>{p2(r.pnl_w)}<td class=n>{f2(r.opt_in_d)}</td><td class=n>{f2(r.opt_out_d)}</td>{p2(r.pnl_d)}</tr>" for r in T2.itertuples())
+zz=Z2['5m_0dte_calls+puts']['summary']; zw=Z2['5m_7dte_calls+puts']['summary']
 def sx(v): return f"<td class='n {cls(v)}'>{money(v)}</td>"
 at=''.join(f"<tr><td>{tz(r.entry)}</td><td>{tz(r.exit)}</td><td class=n>{r.mins}</td><td>Call {r.K:.0f}</td><td class=n>{r.wt1:.1f}</td><td class=n>{r.wt2:.1f}</td><td class=n>{r.S_in:,.2f}</td><td class=n>{r.S_out:,.2f}</td><td class=n>{r.w_in:.2f}</td><td class=n>{r.w_out:.2f}</td>{sx(r.w_pnl)}<td class=n>{r.d_in:.2f}</td><td class=n>{r.d_out:.2f}</td>{sx(r.d_pnl)}</tr>" for r in A.itertuples())
 at+=f"<tr style='font-weight:600'><td colspan=6>Total, {len(A)} trades</td><td></td><td class='n {cls((A.S_out-A.S_in).sum())}'>{(A.S_out-A.S_in).sum():+,.1f} pts</td><td></td><td></td>{sx(A.w_pnl.sum())}<td></td><td></td>{sx(A.d_pnl.sum())}</tr>"
@@ -112,6 +125,14 @@ ul{{margin:0;padding-left:20px;display:grid;gap:4px}} details summary{{cursor:po
 <div class=kpi><div class="v neg">{s['spx_pts']:+,.0f} pts</div><div class=l>SPX points captured by the signal itself</div></div>
 <div class=kpi><div class=v>{s['avg_hold_min']} min</div><div class=l>average hold</div></div></div>
 <p>The cross has no edge on SPX direction: summed over all trades, the index moved {abs(s['spx_pts']):,.0f} points against the position. On top of that, same-day options lose value by the minute, so a trade that goes nowhere still loses 10–20%. Entries after 11 AM CT averaged −8% to −15% per trade, because time decay is fastest late in the day.</p></section>
+<section class=verdict style="border-left-color:var(--a3)"><div class=eyebrow>Follow-up 3 · puts below zero</div>
+<h2 style="margin:0">Mirroring the rule with puts below zero is close to break-even, on very few trades</h2>
+<p>Change to the below-zero part: when WT1 and WT2 are both below zero, buy a <b>put</b> on a <b>bear</b> cross if WT1 is between 0 and −10, and sell it at the next bull cross. The above-zero call rule stays the same (bull cross with WT1 between 0 and 10, sell at the next bear cross).</p>
+<p>On 5-min bars both rules together made {zz['n']} trades and {money(zz['total'])} with same-day options ({zz['win_rate']:.0f}% winners), and {money(zw['total'])} with ~7-day options. SPX moved {zz['spx_pts']:+,.0f} points in the trades' favor, but small moves don't cover option costs. With only about 25 put trades in six months, there isn't enough to tell if this has an edge.</p>
+<div class=scroll><table><tr><th>Rule</th><th class=n>5-min 0DTE</th><th class=n>5-min 7-day</th><th class=n>15-min 0DTE</th><th class=n>15-min 7-day</th><th class=n>1-hour 0DTE</th><th class=n>1-hour 7-day</th></tr>{z2r}</table></div>
+<details><summary>All {len(T2)} trades, 5-min bars, calls + puts (times in CT)</summary>
+<p style="margin:8px 0;font-size:.85rem;color:var(--mute)">Same entries for both option versions. Same-day options are not bought after 2:30 PM CT, so a few rows show — for 0DTE. Prices are model estimates per share.</p>
+<div class=scroll style="max-height:560px"><table><tr><th>Entry</th><th>Exit</th><th>Option</th><th class=n>WT1</th><th class=n>WT2</th><th class=n>SPX in</th><th class=n>SPX out</th><th class=n>7-day in</th><th class=n>7-day out</th><th class=n>7-day P&amp;L</th><th class=n>0DTE in</th><th class=n>0DTE out</th><th class=n>0DTE P&amp;L</th></tr>{t2}</table></div></details></section>
 <section class=verdict style="border-left-color:var(--wt1,var(--acc))"><div class=eyebrow>Follow-up 2 · calls only, filtered by WT level</div>
 <h2 style="margin:0">Buying calls only on low-level bull crosses also lost</h2>
 <p>Rule: when WT1 and WT2 are both above zero, buy a call on a bull cross only if WT1 is between 0 and 10. When both are below zero, buy a call on a bull cross only if WT1 is below −45. Sell the call on the next bear cross (same-day options are also sold at 2:55 PM CT). No puts.</p>
