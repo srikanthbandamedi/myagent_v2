@@ -58,6 +58,10 @@ for p,lbl in [('above+below','Both rules'),('above','Above zero only (WT1 0 to 1
         cells+=f"<td class='n {cls(v['total'])}'>{money(v['total'])}<br><span style='color:var(--mute);font-size:.75rem'>{v['n']} tr · {v['win_rate']:.0f}% win · {v['spx_pts']:+,.0f} pts</span></td>"
     zr+=f"<tr{' class=main' if p=='above+below' else ''}><td>{lbl}</td>{cells}</tr>"
 zm=Z['5m_0dte_above+below']['summary']
+A=pd.read_csv(os.path.join(HERE,'results','trades_zone_above_5m.csv'))
+def sx(v): return f"<td class='n {cls(v)}'>{money(v)}</td>"
+at=''.join(f"<tr><td>{tz(r.entry)}</td><td>{tz(r.exit)}</td><td class=n>{r.mins}</td><td>Call {r.K:.0f}</td><td class=n>{r.wt1:.1f}</td><td class=n>{r.wt2:.1f}</td><td class=n>{r.S_in:,.2f}</td><td class=n>{r.S_out:,.2f}</td><td class=n>{r.w_in:.2f}</td><td class=n>{r.w_out:.2f}</td>{sx(r.w_pnl)}<td class=n>{r.d_in:.2f}</td><td class=n>{r.d_out:.2f}</td>{sx(r.d_pnl)}</tr>" for r in A.itertuples())
+at+=f"<tr style='font-weight:600'><td colspan=6>Total, {len(A)} trades</td><td></td><td class='n {cls((A.S_out-A.S_in).sum())}'>{(A.S_out-A.S_in).sum():+,.1f} pts</td><td></td><td></td>{sx(A.w_pnl.sum())}<td></td><td></td>{sx(A.d_pnl.sum())}</tr>"
 s=R['5m_0dte_all']['summary']; b7=R['15m_7dte_obos']['summary']
 page=f"""<title>SPX WaveTrend Options Test</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -99,7 +103,10 @@ ul{{margin:0;padding-left:20px;display:grid;gap:4px}} details summary{{cursor:po
 <h2 style="margin:0">Buying calls only on low-level bull crosses also lost</h2>
 <p>Rule: when WT1 and WT2 are both above zero, buy a call on a bull cross only if WT1 is between 0 and 10. When both are below zero, buy a call on a bull cross only if WT1 is below −45. Sell the call on the next bear cross (same-day options are also sold at 2:55 PM CT). No puts.</p>
 <p>On 5-min bars with same-day options this made {zm['n']} trades and {money(zm['total'])}, with {zm['win_rate']}% winners. Most trades came from the below −45 rule, and that part lost. Bull crosses between 0 and 10 above zero are rare (28 in six months on 5-min bars). With ~7-day options they came out about even ({money(Z['5m_7dte_above']['summary']['total'])}), which is too few trades to trust.</p>
-<div class=scroll><table><tr><th>Rule</th><th class=n>5-min 0DTE</th><th class=n>5-min 7-day</th><th class=n>15-min 0DTE</th><th class=n>15-min 7-day</th><th class=n>1-hour 0DTE</th><th class=n>1-hour 7-day</th></tr>{zr}</table></div></section>
+<div class=scroll><table><tr><th>Rule</th><th class=n>5-min 0DTE</th><th class=n>5-min 7-day</th><th class=n>15-min 0DTE</th><th class=n>15-min 7-day</th><th class=n>1-hour 0DTE</th><th class=n>1-hour 7-day</th></tr>{zr}</table></div>
+<details open><summary>All {len(A)} above-zero trades (WT1 0 to 10), 5-min bars, times in CT</summary>
+<p style="margin:8px 0;font-size:.85rem;color:var(--mute)">Both option versions use the same entries and exits; only the option bought differs. Every trade was sold at the next bear cross. Option prices are model estimates, per share (× 100 for one contract). P&amp;L is for $2,000 per trade after $0.50 (7-day) or $0.30 (0DTE) per side.</p>
+<div class=scroll style="max-height:560px"><table><tr><th>Entry</th><th>Exit</th><th class=n>Min</th><th>Option</th><th class=n>WT1</th><th class=n>WT2</th><th class=n>SPX in</th><th class=n>SPX out</th><th class=n>7-day in</th><th class=n>7-day out</th><th class=n>7-day P&amp;L</th><th class=n>0DTE in</th><th class=n>0DTE out</th><th class=n>0DTE P&amp;L</th></tr>{at}</table></div></details></section>
 <section class=verdict style="border-left-color:var(--a2)"><div class=eyebrow>Follow-up · wait for the WT1−WT2 gap</div>
 <h2 style="margin:0">Waiting for a wider gap cut losses but still did not make money</h2>
 <p>Here a call is bought only once WT1 is at least <i>G</i> points above WT2 after an up-cross, and the call is sold (and a put bought) only once WT1 is <i>G</i> points below WT2. In between, the current option is held. The typical gap is about 5 points (90% of bars are under 13), so <i>G</i> runs 2 to 12, plus versions scaled to the average gap of the previous 50 bars.</p>
