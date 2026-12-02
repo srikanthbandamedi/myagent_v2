@@ -98,6 +98,20 @@ def lines(sym,w=760,h=240):
         g+=f"<polyline points='{' '.join(f'{X(i):.1f},{Y(y):.1f}' for i,y in enumerate(v[key]))}' fill=none stroke='var({c})' stroke-width={wd} />"
     return f"<svg viewBox='0 0 {w} {h}' role=img>{g}</svg>"
 s=R['5m_0dte_all']['summary']; b7=R['15m_7dte_obos']['summary']
+S5=json.load(open(os.path.join(HERE,'results','spread2_results.json')))
+C5=[('all4','All 4 rules'),('new2','New 2 (WT1 &gt;45 / &lt;−45)'),('bc45','Bear call, WT1 &gt; 45'),('bp45','Bull put, WT1 &lt; −45'),('old2','Old 2 (WT1 0–10 / 0 to −10)')]
+s5r=''
+for tf in ('5m','15m'):
+    for otm in (0,10,20):
+        for w in (10,25):
+            cells=''
+            for c,_ in C5:
+                v=S5[f'{tf}_otm{otm}_w{w}_{c}']['summary']
+                cells+=f"<td class='n {cls(v['total'])}'>{money(v['total'])}<br><span style='color:var(--mute);font-size:.75rem'>{v['n']} tr · {v['win_rate']:.0f}% win</span></td>"
+            s5r+=f"<tr{' class=main' if (tf,otm,w)==('5m',0,25) else ''}><td>{TF[tf]}</td><td>{'At the money' if otm==0 else f'{otm} pts out'}</td><td class=n>{w}</td>{cells}</tr>"
+F5=pd.DataFrame(S5['5m_otm0_w25_all4']['trades']); f5=S5['5m_otm0_w25_all4']['summary']
+RL={'bp0':'WT1 0–10','bc0':'WT1 0 to −10','bc45':'WT1 &gt; 45','bp45':'WT1 &lt; −45'}
+f5t=''.join(f"<tr><td>{tz(r.entry)}</td><td>{tz(r.exit)}</td><td>{r.type.title()}</td><td>{RL[r.rule]}</td><td class=n>{r.wt1:.1f}</td><td class=n>{r.Ks:.0f} / {r.Kl:.0f}</td><td class=n>{r.S_in:,.2f}</td><td class=n>{r.S_out:,.2f}</td><td class=n>{r.credit:.2f}</td><td class=n>{r.buyback:.2f}</td><td class=n>{r.qty:.2f}</td><td class='n {cls(r.pnl)}'>{money(r.pnl)}</td><td>{html.escape(r.why)}</td></tr>" for r in F5.itertuples())
 page=f"""<title>SPX WaveTrend Options Test</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
@@ -135,6 +149,18 @@ ul{{margin:0;padding-left:20px;display:grid;gap:4px}} details summary{{cursor:po
 <div class=kpi><div class="v neg">{s['spx_pts']:+,.0f} pts</div><div class=l>SPX points captured by the signal itself</div></div>
 <div class=kpi><div class=v>{s['avg_hold_min']} min</div><div class=l>average hold</div></div></div>
 <p>The cross has no edge on SPX direction: summed over all trades, the index moved {abs(s['spx_pts']):,.0f} points against the position. On top of that, same-day options lose value by the minute, so a trade that goes nowhere still loses 10–20%. Entries after 11 AM CT averaged −8% to −15% per trade, because time decay is fastest late in the day.</p></section>
+<section class=verdict style="border-left-color:var(--neg)"><div class=eyebrow>Follow-up 5 · same-day spreads, always exit at the cross, 4 rules</div>
+<h2 style="margin:0">Adding the WT1 above 45 and below −45 spreads loses heavily</h2>
+<p>Same-day (0DTE) only, and each spread is bought back at the next opposite cross (or at 2:55 PM CT if no cross comes first). Four rules, each sized to a $2,000 maximum loss:</p>
+<ul><li>Bull cross, WT1 and WT2 above zero, WT1 0 to 10: <b>sell a bull put spread</b>, buy back at the next bear cross.</li>
+<li>Bear cross, WT1 and WT2 below zero, WT1 0 to −10: <b>sell a bear call spread</b>, buy back at the next bull cross.</li>
+<li>New: bear cross, WT1 and WT2 above zero, WT1 above 45: <b>sell a bear call spread</b>, buy back at the next bull cross.</li>
+<li>New: bull cross, WT1 and WT2 below zero, WT1 below −45: <b>sell a bull put spread</b>, buy back at the next bear cross.</li></ul>
+<p>On 5-min bars, at the money, 25 wide, all four rules together made <b>{money(f5['total'])}</b> over {f5['n']} trades ({f5['win_rate']:.0f}% winners). The two new rules fire far more often (about 350 of the trades) and lost in every setup: the market kept moving in the cross's old direction (SPX moved {f5['spx_pts']:+,.0f} points against the spreads overall), and a hold of under an hour collects little time decay but pays costs on both legs every time. The old two rules alone are about break-even.</p>
+<div class=scroll><table><tr><th>Bars</th><th>Short strike</th><th class=n>Width</th>{''.join(f'<th class=n>{l}</th>' for _,l in C5)}</tr>{s5r}</table></div>
+<details><summary>All {len(F5)} trades, 5-min, at the money, 25 wide, all 4 rules (times in CT)</summary>
+<p style="margin:8px 0;font-size:.85rem;color:var(--mute)">Credit = what the spread sold for per share after costs. Buyback = cost to close, including costs. Qty = spreads so the maximum loss is $2,000.</p>
+<div class=scroll style="max-height:560px"><table><tr><th>Entry</th><th>Exit</th><th>Spread</th><th>Rule</th><th class=n>WT1</th><th class=n>Short / long</th><th class=n>SPX in</th><th class=n>SPX out</th><th class=n>Credit</th><th class=n>Buyback</th><th class=n>Qty</th><th class=n>P&amp;L</th><th>Why exited</th></tr>{f5t}</table></div></details></section>
 <section class=verdict style="border-left-color:var(--pos)"><div class=eyebrow>Follow-up 4 · sell credit spreads instead of buying</div>
 <h2 style="margin:0">Selling same-day credit spreads on these signals and holding to the close made money</h2>
 <p>Above zero (bull cross, WT1 0 to 10): <b>sell a bull put spread</b>. Below zero (bear cross, WT1 0 to −10): <b>sell a bear call spread</b>. The short strike is at the money or 10/20 points out of the money, with the protective option 10 or 25 points further out. Each trade is sized so the most it can lose is $2,000. Costs are $0.20 per leg each way for same-day options and $0.50 for 7-day.</p>
