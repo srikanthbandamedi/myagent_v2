@@ -18,7 +18,10 @@ N1, N2, SIG = 10, 21, 4           # LazyBear defaults: channel 10, average 21, s
 OB, OS = 53, -53                  # LazyBear OB/OS level 2 (used only in the "OB/OS only" variant)
 BUDGET = 2000.0                   # premium per trade
 R = 0.04
-COST = {"0dte": 0.30, "7dte": 0.50}   # SPX points per side per contract (half-spread + fees)
+COST = {"0dte": 0.20, "7dte": 0.50}
+# 0DTE vol = 1.2 x VIX on calendar time: best fit to real 5-min SPXW 0DTE prices on Nov 24, Nov 30, Dec 1 2026
+# (median model/real 1.02). 7-day uses VIX as is (not checked against real intraday prices).
+VOLX = {"0dte": 1.2, "7dte": 1.0}   # SPX points per side per contract (half-spread + fees)
 LAST_ENTRY = 15 * 60 + 30         # no new 0DTE entries at/after 3:30 PM ET
 EOD = 15 * 60 + 55                # 0DTE closed at the 3:55 PM ET bar close
 
@@ -71,12 +74,12 @@ def run(df, vix, mins, mode, variant):
     trades, pos = [], None
     bars = df.iloc[60:]  # warm-up
     def vol_at(ts):
-        return float(vix.asof(ts - pd.Timedelta(hours=1))) / 100  # hourly bar labelled at its start
+        return VOLX[mode] * float(vix.asof(ts - pd.Timedelta(hours=1))) / 100  # hourly bar labelled at its start
 
     def tte(ts, exp):
         if mode == "0dte":
             close = ts.normalize() + pd.Timedelta(hours=16)
-            return max((close - ts).total_seconds(), 0) / (252 * 6.5 * 3600)  # trading-time
+            return max((close - ts).total_seconds(), 0) / (365 * 86400)  # calendar time (v1 used trading time: ~2x too expensive)
         return max((exp - ts).total_seconds(), 0) / (365 * 86400)
 
     def price(p, ts, S):

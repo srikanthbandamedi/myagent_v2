@@ -62,6 +62,18 @@ A=pd.read_csv(os.path.join(HERE,'results','trades_zone_above_5m.csv'))
 def sx(v): return f"<td class='n {cls(v)}'>{money(v)}</td>"
 at=''.join(f"<tr><td>{tz(r.entry)}</td><td>{tz(r.exit)}</td><td class=n>{r.mins}</td><td>Call {r.K:.0f}</td><td class=n>{r.wt1:.1f}</td><td class=n>{r.wt2:.1f}</td><td class=n>{r.S_in:,.2f}</td><td class=n>{r.S_out:,.2f}</td><td class=n>{r.w_in:.2f}</td><td class=n>{r.w_out:.2f}</td>{sx(r.w_pnl)}<td class=n>{r.d_in:.2f}</td><td class=n>{r.d_out:.2f}</td>{sx(r.d_pnl)}</tr>" for r in A.itertuples())
 at+=f"<tr style='font-weight:600'><td colspan=6>Total, {len(A)} trades</td><td></td><td class='n {cls((A.S_out-A.S_in).sum())}'>{(A.S_out-A.S_in).sum():+,.1f} pts</td><td></td><td></td>{sx(A.w_pnl.sum())}<td></td><td></td>{sx(A.d_pnl.sum())}</tr>"
+C=json.load(open(os.path.join(HERE,'results','calib.json')))
+def nice(sym):
+    d=pd.Timestamp('20'+sym[5:11]).strftime('%b %-d'); return f"{d} {'call' if sym[11]=='C' else 'put'} {int(sym[-8:])//1000}"
+ct=''.join(f"<tr><td>{nice(k)}</td><td class=n>{len(v['t'])}</td><td class='n neg'>{v['old_ratio']:.2f}×</td><td class=n>{v['new_ratio']:.2f}×</td></tr>" for k,v in C.items())
+def lines(sym,w=760,h=240):
+    v=C[sym]; n=len(v['t']); allv=v['real']+v['old']+v['new']; lo,hi=0,max(allv)*1.05
+    pl,pr,pt,pb=44,10,10,26; X=lambda i:pl+(w-pl-pr)*i/(n-1); Y=lambda y:pt+(h-pt-pb)*(hi-y)/(hi-lo)
+    g=''.join(f"<line x1={pl} x2={w-pr} y1={Y(y):.1f} y2={Y(y):.1f} class=grid /><text x={pl-6} y={Y(y)+4:.1f} class=ax text-anchor=end>{y:.0f}</text>" for y in [hi*j/4 for j in range(5)])
+    g+=''.join(f"<text x={X(i):.1f} y={h-8} class=ax text-anchor=middle>{v['t'][i]}</text>" for i in range(0,n,12))
+    for key,c,wd in [('old','--neg',1.5),('new','--acc',2),('real','--fg',1.5)]:
+        g+=f"<polyline points='{' '.join(f'{X(i):.1f},{Y(y):.1f}' for i,y in enumerate(v[key]))}' fill=none stroke='var({c})' stroke-width={wd} />"
+    return f"<svg viewBox='0 0 {w} {h}' role=img>{g}</svg>"
 s=R['5m_0dte_all']['summary']; b7=R['15m_7dte_obos']['summary']
 page=f"""<title>SPX WaveTrend Options Test</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -73,7 +85,7 @@ page=f"""<title>SPX WaveTrend Options Test</title>
 @media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#11151c;--panel:#181d26;--fg:#e4e8ef;--mute:#9aa4b5;--line:#2a313d;--acc:#7aa2ff;--a2:#f0a25a;--a3:#b79cf5;--pos:#4fc58a;--neg:#ff7a70;--hl:#1d2638;color-scheme:dark}}}}
 :root[data-theme="dark"]{{--bg:#11151c;--panel:#181d26;--fg:#e4e8ef;--mute:#9aa4b5;--line:#2a313d;--acc:#7aa2ff;--a2:#f0a25a;--a3:#b79cf5;--pos:#4fc58a;--neg:#ff7a70;--hl:#1d2638;color-scheme:dark}}
 body{{background:var(--bg);color:var(--fg);font:15px/1.55 var(--sans)}}
-main{{max-width:900px;margin:0 auto;padding-block:28px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}}
+main{{max-width:900px;margin:0 auto;padding-block:28px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:minmax(0,1fr);gap:28px}} main>*,.verdict>*{{min-width:0}} .verdict{{grid-template-columns:minmax(0,1fr)}}
 h1{{font-size:1.7rem;margin:0;text-wrap:balance}} h2{{font-size:1.15rem;margin:0 0 10px}} p{{margin:0;max-width:68ch}}
 .eyebrow{{font:600 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}}
 .verdict{{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--neg);border-radius:6px;padding:18px 20px;display:grid;gap:10px}}
@@ -90,42 +102,48 @@ ul{{margin:0;padding-left:20px;display:grid;gap:4px}} details summary{{cursor:po
 </style>
 <main>
 <header style="display:grid;gap:6px"><div class=eyebrow>Backtest · SPX index · Jun 1 – Dec 1, 2026 · {M['days']} trading days</div>
-<h1>Buying SPX options on every WaveTrend cross lost money in every version tested</h1>
-<p>WT1 crossing above WT2 buys an at-the-money call; WT1 crossing below WT2 sells it and buys an at-the-money put. Each trade spends $2,000 of premium. SPX went from {M['spx_first']:,.0f} to {M['spx_last']:,.0f} over the period.</p></header>
+<h1>Buying SPX options on WaveTrend crosses lost money in almost every version tested</h1>
+<p>WT1 crossing above WT2 buys an at-the-money call; WT1 crossing below WT2 sells it and buys an at-the-money put. Each trade spends $2,000 of premium. SPX went from {M['spx_first']:,.0f} to {M['spx_last']:,.0f} over the period.</p>
+<p style="color:var(--neg);font-size:.9rem"><b>Corrected Dec 1, 10:45 PM CT.</b> The first version priced same-day (0DTE) options about twice as high as real prices, because it counted only trading hours as time left. 0DTE prices now use calendar time and 1.2 × VIX, which matched real 5-min SPXW prices on Nov 24, Nov 30 and Dec 1 (see "Model check" below). All 0DTE numbers on this page are the corrected ones; the 7-day numbers did not change.</p></header>
 <section class=verdict><div class=eyebrow>Main test: 5-min bars, same-day (0DTE) options, every cross</div>
 <div class=kpis>
 <div class=kpi><div class="v neg">{money(s['total'])}</div><div class=l>total P&amp;L, {s['n']} trades</div></div>
 <div class=kpi><div class=v>{s['win_rate']}%</div><div class=l>winning trades</div></div>
 <div class=kpi><div class="v neg">{s['spx_pts']:+,.0f} pts</div><div class=l>SPX points captured by the signal itself</div></div>
 <div class=kpi><div class=v>{s['avg_hold_min']} min</div><div class=l>average hold</div></div></div>
-<p>The cross has no edge on SPX direction: summed over all trades, the index moved {abs(s['spx_pts']):,.0f} points against the position. On top of that, same-day options lose value by the minute, so a trade that goes nowhere still loses 10–20%. Afternoon entries were the worst because time decay is fastest near the close.</p></section>
+<p>The cross has no edge on SPX direction: summed over all trades, the index moved {abs(s['spx_pts']):,.0f} points against the position. On top of that, same-day options lose value by the minute, so a trade that goes nowhere still loses 10–20%. Entries after 11 AM CT averaged −8% to −15% per trade, because time decay is fastest late in the day.</p></section>
 <section class=verdict style="border-left-color:var(--wt1,var(--acc))"><div class=eyebrow>Follow-up 2 · calls only, filtered by WT level</div>
 <h2 style="margin:0">Buying calls only on low-level bull crosses also lost</h2>
 <p>Rule: when WT1 and WT2 are both above zero, buy a call on a bull cross only if WT1 is between 0 and 10. When both are below zero, buy a call on a bull cross only if WT1 is below −45. Sell the call on the next bear cross (same-day options are also sold at 2:55 PM CT). No puts.</p>
 <p>On 5-min bars with same-day options this made {zm['n']} trades and {money(zm['total'])}, with {zm['win_rate']}% winners. Most trades came from the below −45 rule, and that part lost. Bull crosses between 0 and 10 above zero are rare (28 in six months on 5-min bars). With ~7-day options they came out about even ({money(Z['5m_7dte_above']['summary']['total'])}), which is too few trades to trust.</p>
 <div class=scroll><table><tr><th>Rule</th><th class=n>5-min 0DTE</th><th class=n>5-min 7-day</th><th class=n>15-min 0DTE</th><th class=n>15-min 7-day</th><th class=n>1-hour 0DTE</th><th class=n>1-hour 7-day</th></tr>{zr}</table></div>
 <details open><summary>All {len(A)} above-zero trades (WT1 0 to 10), 5-min bars, times in CT</summary>
-<p style="margin:8px 0;font-size:.85rem;color:var(--mute)">Both option versions use the same entries and exits; only the option bought differs. Every trade was sold at the next bear cross. Option prices are model estimates, per share (× 100 for one contract). P&amp;L is for $2,000 per trade after $0.50 (7-day) or $0.30 (0DTE) per side.</p>
+<p style="margin:8px 0;font-size:.85rem;color:var(--mute)">Both option versions use the same entries and exits; only the option bought differs. Every trade was sold at the next bear cross. Option prices are model estimates, per share (× 100 for one contract). P&amp;L is for $2,000 per trade after $0.50 (7-day) or $0.20 (0DTE) per side.</p>
 <div class=scroll style="max-height:560px"><table><tr><th>Entry</th><th>Exit</th><th class=n>Min</th><th>Option</th><th class=n>WT1</th><th class=n>WT2</th><th class=n>SPX in</th><th class=n>SPX out</th><th class=n>7-day in</th><th class=n>7-day out</th><th class=n>7-day P&amp;L</th><th class=n>0DTE in</th><th class=n>0DTE out</th><th class=n>0DTE P&amp;L</th></tr>{at}</table></div></details></section>
 <section class=verdict style="border-left-color:var(--a2)"><div class=eyebrow>Follow-up · wait for the WT1−WT2 gap</div>
-<h2 style="margin:0">Waiting for a wider gap cut losses but still did not make money</h2>
+<h2 style="margin:0">Waiting for a wide gap made money in 3 versions, but only thanks to a few big put trades</h2>
 <p>Here a call is bought only once WT1 is at least <i>G</i> points above WT2 after an up-cross, and the call is sold (and a put bought) only once WT1 is <i>G</i> points below WT2. In between, the current option is held. The typical gap is about 5 points (90% of bars are under 13), so <i>G</i> runs 2 to 12, plus versions scaled to the average gap of the previous 50 bars.</p>
-<p>Every combination still lost. A wider gap means fewer trades, so losses shrink, but the same-day options lose $40k–$335k whatever the gap. The best was 15-min bars, ~7-day options, gap ≥ 4: {money(bg['total'])} over {bg['n']} trades, and SPX moved +{bg['spx_pts']:,.0f} points in its favor. That near-break-even came from one month (November, +$12.6k, mostly puts during the sell-off), and its neighbors (gap 2 and gap 6) lost about $12–14k. So I would not trust it as a setting.</p>
+<p>A wider gap means fewer trades and smaller losses. Three versions finished positive, all on 15-min bars with same-day options: gap ≥ 10 ({money(G['15m_0dte_fixed10']['summary']['total'])}, {G['15m_0dte_fixed10']['summary']['n']} trades), gap ≥ 12 ({money(G['15m_0dte_fixed12']['summary']['total'])}) and gap ≥ 1.5× the recent average ({money(G['15m_0dte_rel1.5']['summary']['total'])}). I would not trust them yet. The 5 best trades of gap ≥ 10 made about $76k, so without them it loses; the profit came from puts in June and November while calls lost; July, August and October lost $9k–$20k each; and the low point was {money(G['15m_0dte_fixed10']['summary']['max_dd'])}. Gap 8 next to it lost {money(G['15m_0dte_fixed8']['summary']['total'])}.</p>
 <div class=scroll><table><tr><th>Threshold</th><th class=n>5-min 0DTE</th><th class=n>5-min 7-day</th><th class=n>15-min 0DTE</th><th class=n>15-min 7-day</th><th class=n>1-hour 0DTE</th><th class=n>1-hour 7-day</th></tr>{gr}</table></div></section>
 <section><h2>Plain crosses: all 12 versions</h2><div class=scroll><table><tr><th>Bars</th><th>Option</th><th>Signals</th><th class=n>Trades</th><th class=n>Win %</th><th class=n>P&amp;L</th><th class=n>P&amp;L before costs</th><th class=n>SPX pts</th><th class=n>Max drawdown</th></tr>{rows}</table></div>
-<p style="margin-top:10px;color:var(--mute);font-size:.88rem">The least-bad version was 15-min bars with ~7-day options, taking only crosses beyond ±53 (LazyBear's overbought/oversold dots): {money(b7['total'])} over {b7['n']} trades. Removing trading costs entirely does not turn any version positive.</p></section>
+<p style="margin-top:10px;color:var(--mute);font-size:.88rem">The least-bad version was 15-min bars with ~7-day options, taking only crosses beyond ±53 (LazyBear's overbought/oversold dots): {money(b7['total'])} over {b7['n']} trades. Before trading costs only one version is positive (5-min, 0DTE, crosses past ±53: {money(gross('5m_0dte_obos'))}), and costs turn it into a loss.</p></section>
 <section><h2>Running P&amp;L, every cross</h2><div class=scroll style="padding:10px">{curve(['5m_0dte_all','5m_7dte_all','15m_7dte_all'],['--neg','--a2','--acc'])}
 <div class=legend><span><i style="background:var(--neg)"></i>5-min, 0DTE</span><span><i style="background:var(--a2)"></i>5-min, ~7-day</span><span><i style="background:var(--acc)"></i>15-min, ~7-day</span></div></div></section>
 <div class=two>
 <section><h2>Main test by entry time</h2><div class=scroll><table><tr><th>Entry</th><th class=n>Trades</th><th class=n>Win</th><th class=n>Avg</th><th class=n>P&amp;L</th></tr>{hr}</table></div></section>
 <section><h2>Main test by month</h2><div class=scroll><table><tr><th>Month</th><th class=n>Trades</th><th class=n>Win</th><th class=n>SPX pts</th><th class=n>P&amp;L</th></tr>{mo}</table></div></section></div>
+<section><h2>Model check against real 0DTE prices</h2>
+<p style="margin-bottom:10px">Robinhood has real 5-minute prices for same-day SPXW options only for the last few days (earlier days come back as placeholder values). These are the at-the-money contracts I could check. The ratio is the typical model price divided by the real price, up to 2:30 PM CT. The first model was 1.3× to 3× too expensive; the corrected one is within about ±15% except Dec 1 afternoon, where it is still about 1.5× high.</p>
+<div class=two><div class=scroll><table><tr><th>Contract</th><th class=n>Bars</th><th class=n>First model</th><th class=n>Corrected</th></tr>{ct}</table></div>
+<div class=scroll style="padding:10px"><div class=eyebrow style="margin-bottom:6px">Nov 30 call 7335, price per share (CT)</div>{lines('SPXW 261130C07335000')}
+<div class=legend><span><i style="background:var(--fg)"></i>Real (last trade)</span><span><i style="background:var(--acc)"></i>Corrected model</span><span><i style="background:var(--neg)"></i>First model</span></div></div></div></section>
 <section><h2>How it was tested</h2><ul>
 <li><b>Data:</b> SPX 5-minute index bars from Robinhood, regular hours only, holidays and filler bars removed. 15-min and 1-hour bars are built from them.</li>
 <li><b>WaveTrend:</b> LazyBear settings: channel length 10, average length 21, WT2 = 4-bar average of WT1, price = (high+low+close)/3. A cross is acted on at the close of the bar where it happens; no look-ahead.</li>
-<li><b>Options:</b> nearest 5-point strike to SPX at entry. Robinhood only keeps daily prices for old option contracts, so intraday option prices are <b>estimated</b> with Black-Scholes using the VIX level at that hour as the volatility (VIX averaged {M['vix_avg']} and ranged {M['vix_min']:.0f}–{M['vix_max']:.0f}). Real 0DTE options often carry higher volatility than VIX, which would make the 0DTE results somewhat different in either direction.</li>
+<li><b>Options:</b> nearest 5-point strike to SPX at entry. Robinhood has real 5-min prices only for the last few days of expired contracts, so option prices are <b>estimated</b> with Black-Scholes. 0DTE: volatility 1.2 × the VIX at that hour, time left counted in calendar time (fitted to real prices, see Model check). ~7-day: volatility = VIX. VIX averaged {M['vix_avg']} and ranged {M['vix_min']:.0f}–{M['vix_max']:.0f}.</li>
 <li><b>0DTE:</b> expires that day; no new trades after 2:30 PM CT; anything open is sold at 2:55 PM CT.</li>
 <li><b>~7-day:</b> expiry 7 calendar days after entry; held overnight until the opposite cross, rolled 1 day before expiry.</li>
-<li><b>Costs:</b> ${COST['0dte']:.2f} per side (0DTE) and ${COST['7dte']:.2f} per side (7-day) per SPX option point, covering spread and fees. One SPX contract is about $2,000–$11,000, so a real $2,000 trade would use XSP (one-tenth size) or fewer contracts.</li>
+<li><b>Costs:</b> ${COST['0dte']:.2f} per side (0DTE) and ${COST['7dte']:.2f} per side (7-day) per SPX option point, covering half the bid/ask spread and fees. One SPX contract is about $2,000–$11,000, so a real $2,000 trade would use XSP (one-tenth size) or fewer contracts.</li>
 <li><b>Signals:</b> "every cross" is always in a call or a put. "Only crosses past ±53" buys calls only when the up-cross happens below −53 and puts only when the down-cross is above +53, and exits on the next opposite cross.</li></ul></section>
 <section><details><summary>All {len(main)} trades in the main test (times in CT)</summary><div class=scroll style="margin-top:10px;max-height:520px"><table><tr><th>Entry</th><th>Exit</th><th>Option</th><th class=n>SPX in</th><th class=n>SPX out</th><th class=n>Opt in</th><th class=n>Opt out</th><th class=n>P&amp;L</th><th>Why exited</th></tr>{tl}</table></div></details></section>
 </main>"""
