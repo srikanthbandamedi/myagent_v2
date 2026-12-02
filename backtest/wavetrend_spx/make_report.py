@@ -59,6 +59,16 @@ for p,lbl in [('above+below','Both rules'),('above','Above zero only (WT1 0 to 1
     zr+=f"<tr{' class=main' if p=='above+below' else ''}><td>{lbl}</td>{cells}</tr>"
 zm=Z['5m_0dte_above+below']['summary']
 A=pd.read_csv(os.path.join(HERE,'results','trades_zone_above_5m.csv'))
+SP=json.load(open(os.path.join(HERE,'results','spread_results.json')))
+spr=''
+for tf in ('5m','15m'):
+    for otm in (0,10,20):
+        for w in (10,25):
+            c=[SP[f'{tf}_0dte_otm{otm}_w{w}_{ex}']['summary'] for ex in ('hold','cross')]+[SP[f'{tf}_7dte_otm{otm}_w{w}_{ex}']['summary'] for ex in ('hold','cross')]
+            best=(tf,otm,w)==('5m',0,25)
+            spr+=f"<tr{' class=main' if best else ''}><td>{TF[tf]}</td><td>{'At the money' if otm==0 else f'{otm} pts out'}</td><td class=n>{w}</td>"+''.join(f"<td class='n {cls(v['total'])}'>{money(v['total'])}<br><span style='color:var(--mute);font-size:.75rem'>{v['n']} tr · {v['win_rate']:.0f}% win</span></td>" for v in c)+"</tr>"
+SB=pd.DataFrame(SP['5m_0dte_otm0_w25_hold']['trades']); sb=SP['5m_0dte_otm0_w25_hold']['summary']
+sbt=''.join(f"<tr><td>{tz(r.entry)}</td><td>{tz(r.exit)}</td><td>{r.type.title()}</td><td class=n>{r.Ks:.0f} / {r.Kl:.0f}</td><td class=n>{r.S_in:,.2f}</td><td class=n>{r.S_out:,.2f}</td><td class=n>{r.credit:.2f}</td><td class=n>{r.buyback:.2f}</td><td class=n>{r.qty:.2f}</td><td class='n {cls(r.pnl)}'>{money(r.pnl)}</td></tr>" for r in SB.itertuples())
 Z2=json.load(open(os.path.join(HERE,'results','zone2_results.json')))
 z2r=''
 for p,lbl in [('calls+puts','Calls above zero + puts below zero'),('puts','Puts below zero only (WT1 0 to −10)')]:
@@ -125,6 +135,15 @@ ul{{margin:0;padding-left:20px;display:grid;gap:4px}} details summary{{cursor:po
 <div class=kpi><div class="v neg">{s['spx_pts']:+,.0f} pts</div><div class=l>SPX points captured by the signal itself</div></div>
 <div class=kpi><div class=v>{s['avg_hold_min']} min</div><div class=l>average hold</div></div></div>
 <p>The cross has no edge on SPX direction: summed over all trades, the index moved {abs(s['spx_pts']):,.0f} points against the position. On top of that, same-day options lose value by the minute, so a trade that goes nowhere still loses 10–20%. Entries after 11 AM CT averaged −8% to −15% per trade, because time decay is fastest late in the day.</p></section>
+<section class=verdict style="border-left-color:var(--pos)"><div class=eyebrow>Follow-up 4 · sell credit spreads instead of buying</div>
+<h2 style="margin:0">Selling same-day credit spreads on these signals and holding to the close made money</h2>
+<p>Above zero (bull cross, WT1 0 to 10): <b>sell a bull put spread</b>. Below zero (bear cross, WT1 0 to −10): <b>sell a bear call spread</b>. The short strike is at the money or 10/20 points out of the money, with the protective option 10 or 25 points further out. Each trade is sized so the most it can lose is $2,000. Costs are $0.20 per leg each way for same-day options and $0.50 for 7-day.</p>
+<p>Best: 5-min bars, same-day, short strike at the money, 25 points wide, held to the 2:55 PM CT close: <b>{money(sb['total'])}</b> over {sb['n']} trades, {sb['win_rate']:.0f}% winners, worst drawdown {money(sb['max_dd'])}. Every same-day version held to the close made money. Buying the spread back at the next opposite cross instead was about break-even or a loss. Two checks: with the direction flipped (bear call where the rule says bull put) the same setup lost $5.2k, so the signal direction matters; and it stayed positive with volatility set to 1.0× or 1.4× VIX ($8.3k / $14.7k). 7-day spreads lost in every version, mostly because four legs of trading costs on a short hold eat the credit.</p>
+<p style="color:var(--mute);font-size:.88rem">Still only 45 trades in six months, priced by the model, and October alone made $6.9k of the $11.9k. Credit spreads can lose the full $2,000 in one trade (it happened 3 times here).</p>
+<div class=scroll><table><tr><th>Bars</th><th>Short strike</th><th class=n>Width</th><th class=n>0DTE, hold to close</th><th class=n>0DTE, exit at cross</th><th class=n>7-day, hold</th><th class=n>7-day, exit at cross</th></tr>{spr}</table></div>
+<details><summary>All {len(SB)} trades of the best version (times in CT)</summary>
+<p style="margin:8px 0;font-size:.85rem;color:var(--mute)">Credit = what the spread sold for per share after costs. Buyback = what it cost to close at 2:55 PM CT, including costs. Qty = spreads so the maximum loss is $2,000.</p>
+<div class=scroll style="max-height:560px"><table><tr><th>Entry</th><th>Exit</th><th>Spread</th><th class=n>Short / long</th><th class=n>SPX in</th><th class=n>SPX out</th><th class=n>Credit</th><th class=n>Buyback</th><th class=n>Qty</th><th class=n>P&amp;L</th></tr>{sbt}</table></div></details></section>
 <section class=verdict style="border-left-color:var(--a3)"><div class=eyebrow>Follow-up 3 · puts below zero</div>
 <h2 style="margin:0">Mirroring the rule with puts below zero is close to break-even, on very few trades</h2>
 <p>Change to the below-zero part: when WT1 and WT2 are both below zero, buy a <b>put</b> on a <b>bear</b> cross if WT1 is between 0 and −10, and sell it at the next bull cross. The above-zero call rule stays the same (bull cross with WT1 between 0 and 10, sell at the next bear cross).</p>
