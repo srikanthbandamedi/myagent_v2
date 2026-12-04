@@ -25,15 +25,32 @@ _h, _m = map(int, label.split(':')); _h += 12 if _h < 8 else 0
 slot = '%s %d:%02d' % (datetime.now(ZoneInfo('America/Chicago')).strftime('%m-%d'), _h, _m)
 today = slot[:5]
 ev = []
+# 2026-12-04 fix: live passes stamp trades with the signal bar time (e.g. 11:20) while the pass label is the
+# run time (11:24), so matching on the label dropped most Bought/Sold lines. Now every trade event that has
+# not been written yet today is written, tracked in <profile>/site_events.json.
+_evf = os.path.join(D, 'site_events.json')
+try:
+    _done = json.load(open(_evf))
+    if _done.get('day') != today: _done = {'day': today, 'keys': []}
+except Exception:
+    _done = {'day': today, 'keys': []}
+_seen = set(_done['keys'])
+def _new(k):
+    if k in _seen: return False
+    _seen.add(k); _done['keys'].append(k); return True
 for tr in st.get('trades') or []:
-    if tr.get('buy_time') == slot:
-        ev.append('Bought %s: %g at $%.2f.' % (tr['symbol'], tr['qty'], tr['buy_price']))
-    if tr.get('sell_time') == slot:
-        ev.append('Sold %s: %g at $%.2f (%s), %s$%.2f.' % (tr['symbol'], tr['qty'], tr['sell_price'], tr.get('sold_by') or 'sell',
-                  '-' if tr['pnl'] < 0 else '+', abs(tr['pnl'])))
+    if str(tr.get('buy_time', '')).startswith(today) and _new('B|%s|%s' % (tr['symbol'], tr['buy_time'])):
+        ev.append('Bought %s: %g at $%.2f (%s CT).' % (tr['symbol'], tr['qty'], tr['buy_price'], tr['buy_time'][6:]))
+    if str(tr.get('sell_time', '')).startswith(today) and _new('S|%s|%s' % (tr['symbol'], tr['sell_time'])):
+        ev.append('Sold %s: %g at $%.2f (%s, %s CT), %s$%.2f.' % (tr['symbol'], tr['qty'], tr['sell_price'], tr.get('sold_by') or 'sell',
+                  tr['sell_time'][6:], '-' if tr['pnl'] < 0 else '+', abs(tr['pnl'])))
 for sym, pos in sorted((st.get('positions') or {}).items()):
-    if pos.get('bought') == slot:
-        ev.append('Bought %s: %g at $%.2f, stop $%.2f.' % (sym, pos['qty'], pos['price'], math.floor(float(pos.get('stop') or 0) * 100 + 1e-6) / 100))
+    if str(pos.get('bought', '')).startswith(today) and pos.get('filled', True) and _new('B|%s|%s' % (sym, pos['bought'])):
+        ev.append('Bought %s: %g at $%.2f (%s CT), stop $%.2f.' % (sym, pos['qty'], pos['price'], pos['bought'][6:], math.floor(float(pos.get('stop') or 0) * 100 + 1e-6) / 100))
+try:
+    json.dump(_done, open(_evf, 'w'))
+except Exception:
+    pass
 held = sorted((st.get('positions') or {}).keys())
 traded = any(str(tr.get('buy_time', '')).startswith(today) for tr in st.get('trades') or []) or held
 status = ('holding ' + ', '.join(held)) if held else ('flat' if traded else 'no trades')

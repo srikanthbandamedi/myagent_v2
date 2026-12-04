@@ -1418,3 +1418,24 @@ flat
 Day P&L: $60.79 realized.
 
 Time (CT)	Call	Seconds since previous
+
+Live, Day summary (dry run, Nasdaq 100)
+
+All trades today, checked against the dry-run trade log (several sells were missing from the 5-minute entries above). Dry run, no fees.
+Sold TSLA: 5 at $405.15 (below VWAP, 8:50 CT), bought at $397.70 (Nov 27), +$37.25.
+Sold APP: 4 at $416.47 (profit protect, 10:45 CT), bought at $407.93 (9:35 CT), +$34.16.
+Sold AVGO: 6 at $326.25 (below VWAP, 2:50 CT), bought at $328.02 (2:35 CT), -$10.62.
+3 round trips, 2 wins, 1 loss.
+
+Day P&L: $60.79 realized.
+
+Live, Day summary (dry run, S&P 201-300)
+
+All trades today, checked against the dry-run trade log (several sells were missing from the 5-minute entries above). Dry run, no fees.
+Sold MCHP: 33 at $61.46 (below VWAP, 8:50 CT), bought at $59.38 (Nov 27), +$68.47.
+Sold TER: 8 at $233.52 (below VWAP, 9:25 CT), bought at $222.94 (Nov 27), +$84.64.
+Sold TTWO: 8 at $234.08 (trend fade, 10:30 CT), bought at $236.82 (9:15 CT), -$21.91.
+Bought TTWO: 8 at $236.64 (2:20 CT), held overnight (dropped when the bot went live Dec 1).
+3 round trips, 2 wins, 1 loss.
+
+Day P&L: $131.20 realized.
