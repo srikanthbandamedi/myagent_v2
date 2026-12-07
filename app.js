@@ -9,7 +9,7 @@
 
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   // Every ticker links to Yahoo Finance (user request 2026-11-11). Yahoo writes BRK.B as BRK-B.
-  const tick = (s) => `<a class="ticker" href="https://finance.yahoo.com/quote/${encodeURIComponent(String(s).replace('.', '-'))}" target="_blank" rel="noopener">${esc(s)}</a>`;
+  const tick = (s) => `<a class="ticker" href="https://finviz.com/stock?t=${encodeURIComponent(String(s).replace('.', '-'))}&b=1&ty=c&p=d" target="_blank" rel="noopener">${esc(s)}</a>`;
   const NOT_TICKERS = new Set(['CT', 'ET', 'AM', 'PM', 'UTC', 'VWAP', 'ADX', 'MACD', 'RSI', 'EMA', 'SMA', 'ATR', 'DI', 'API', 'BUY', 'SELL', 'ORDER', 'NDX', 'OK', 'GFD', 'GTC', 'US', 'USD', 'CSV', 'ID', 'NA', 'PNL']);
   // Free text: escape it, then link capitalized 2-5 letter words that are tickers.
   const linkText = (t) => esc(t).replace(/(^|[^A-Za-z0-9&;.\/-])([A-Z]{2,5}(?:\.[A-Z])?)(?![A-Za-z0-9&])/g, (m, pre, sym) => NOT_TICKERS.has(sym) ? m : pre + tick(sym));
