@@ -1159,3 +1159,15 @@ Day P&L: -$105.89 realized.
 
 Time (CT)	Call	Seconds since previous
 14:05:34	get_equity_historicals (dry SP)	—
+
+Live, 14:05 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+holding AMD, GOOGL
+Price now: AMD $477.74 at 2:05 CT (bought 4 at $476.16, stop $473.77, open +$6.32).
+Price now: GOOGL $290.75 at 2:05 CT (bought 6 at $289.87, stop $288.41, open +$5.34).
+
+Day P&L: $18.04 realized.
+
+Time (CT)	Call	Seconds since previous
+14:05:36	get_equity_historicals (dry NDX)	—
