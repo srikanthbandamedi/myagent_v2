@@ -277,3 +277,14 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 9:59:12	get_equity_historicals (dry NDX)	—
+
+Live, 10:05 CT (dry run, S&P 201-300)
+
+Dry run: no real orders.
+Sold COIN: 20 at $97.51 (daily loss limit, 10:05 CT), -$24.00.
+flat
+
+Day P&L: -$105.89 realized.
+
+Time (CT)	Call	Seconds since previous
+10:05:17	get_equity_historicals (dry SP)	—
