@@ -189,3 +189,14 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 9:36:27	get_equity_historicals (dry NDX)	—
+
+Live, 9:42 CT (dry run, S&P 201-300)
+
+Dry run: no real orders.
+holding COIN
+Price now: COIN $98.45 at 9:40 CT (bought 20 at $98.71, stop $97.31, open -$5.25).
+
+Day P&L: -$81.89 realized.
+
+Time (CT)	Call	Seconds since previous
+9:42:22	get_equity_historicals (dry SP)	—
