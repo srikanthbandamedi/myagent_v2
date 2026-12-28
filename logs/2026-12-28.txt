@@ -545,3 +545,15 @@ Day P&L: -$105.89 realized.
 
 Time (CT)	Call	Seconds since previous
 11:17:18	get_equity_historicals (dry SP)	—
+
+Live, 11:17 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+Sold ARM: 10 at $184.13 (trend fade, 11:15 CT), -$2.60.
+holding CMCSA
+Price now: CMCSA $27.66 at 11:15 CT (bought 73 at $27.34, stop $27.53, open +$23.00).
+
+Day P&L: -$2.60 realized.
+
+Time (CT)	Call	Seconds since previous
+11:17:20	get_equity_historicals (dry NDX)	—
