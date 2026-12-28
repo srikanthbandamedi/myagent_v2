@@ -939,3 +939,15 @@ Day P&L: -$105.89 realized.
 
 Time (CT)	Call	Seconds since previous
 13:05:19	get_equity_historicals (dry SP)	—
+
+Live, 13:05 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+Sold MU: 2 at $742.96 (trend fade, 13:05 CT), +$4.77.
+holding GOOGL
+Price now: GOOGL $290.44 at 1:05 CT (bought 6 at $289.87, stop $288.41, open +$3.45).
+
+Day P&L: $18.04 realized.
+
+Time (CT)	Call	Seconds since previous
+13:05:21	get_equity_historicals (dry NDX)	—
