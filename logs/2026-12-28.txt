@@ -393,3 +393,14 @@ Day P&L: -$105.89 realized.
 
 Time (CT)	Call	Seconds since previous
 10:35:22	get_equity_historicals (dry SP)	—
+
+Live, 10:35 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+holding CMCSA
+Price now: CMCSA $27.63 at 10:35 CT (bought 73 at $27.34, stop $27.49, open +$20.83).
+
+Day P&L: $0 realized.
+
+Time (CT)	Call	Seconds since previous
+10:35:24	get_equity_historicals (dry NDX)	—
