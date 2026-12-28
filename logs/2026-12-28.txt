@@ -1380,3 +1380,15 @@ Day P&L: -$105.89 realized.
 
 Time (CT)	Call	Seconds since previous
 15:04:37	get_equity_historicals (dry SP)	—
+
+Live, 15:04 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+holding AMD, MU
+Price now: AMD $484.40 at 3:00 CT (bought 4 at $476.16, stop $482.01, open +$32.96).
+Price now: MU $746.16 at 3:00 CT (bought 2 at $744.60, stop $740.87, open +$3.12).
+
+Day P&L: $22.99 realized.
+
+Time (CT)	Call	Seconds since previous
+15:04:38	get_equity_historicals (dry NDX)	—
