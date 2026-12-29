@@ -686,3 +686,15 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 11:53:23	get_equity_historicals (dry SP)	—
+
+Live, 11:53 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+holding CSCO, PANW
+Price now: CSCO $134.95 at 11:50 CT (bought 14 at $134.47, stop $133.78, open +$6.79).
+Price now: PANW $509.65 at 11:50 CT (bought 3 at $509.00, stop $505.18, open +$1.96).
+
+Day P&L: -$6.48 realized.
+
+Time (CT)	Call	Seconds since previous
+11:53:25	get_equity_historicals (dry NDX)	—
