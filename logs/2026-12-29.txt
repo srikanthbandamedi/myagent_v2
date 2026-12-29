@@ -7,3 +7,15 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 8:46:51	get_equity_historicals (dry SP)	—
+
+Live, 8:46 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+Sold MU: 2 at $739.01 (stop order filled at 740.87, 8:35 CT), -$11.18.
+Sold AMD: 4 at $477.72 (stop order filled at 482.01, 8:35 CT), +$6.24.
+no trades
+
+Day P&L: -$4.94 realized.
+
+Time (CT)	Call	Seconds since previous
+8:46:53	get_equity_historicals (dry NDX)	—
