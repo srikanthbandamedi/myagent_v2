@@ -91,3 +91,14 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 9:11:22	get_equity_historicals (dry SP)	—
+
+Live, 9:11 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+holding CSCO
+Price now: CSCO $134.17 at 9:10 CT (bought 14 at $134.47, stop $133.78, open -$4.13).
+
+Day P&L: -$4.94 realized.
+
+Time (CT)	Call	Seconds since previous
+9:11:24	get_equity_historicals (dry NDX)	—
