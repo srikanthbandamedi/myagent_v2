@@ -274,3 +274,15 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 10:02:44	get_equity_historicals (dry SP)	—
+
+Live, 10:02 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+holding CSCO, FTNT
+Price now: CSCO $138.91 at 10:00 CT (bought 14 at $138.39, stop $137.47, open +$7.28).
+Price now: FTNT $218.01 at 10:00 CT (bought 9 at $217.48, stop $215.33, open +$4.77).
+
+Day P&L: -$5.58 realized.
+
+Time (CT)	Call	Seconds since previous
+10:02:46	get_equity_historicals (dry NDX)	—
