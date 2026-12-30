@@ -801,3 +801,14 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 12:32:37	get_equity_historicals (dry SP)	—
+
+Live, 12:32 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+Sold FTNT: 9 at $216.28 (below VWAP, 12:30 CT), -$10.84.
+flat
+
+Day P&L: -$16.84 realized.
+
+Time (CT)	Call	Seconds since previous
+12:32:39	get_equity_historicals (dry NDX)	—
