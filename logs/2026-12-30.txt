@@ -74,3 +74,17 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 9:08:33	get_equity_historicals (dry SP)	—
+
+Live, 9:08 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+Sold DDOG: 9 at $205.52 (stop order filled at 205.52, 9:05 CT), +$11.88.
+Bought CSCO: 14 at $138.39 (9:05 CT), stop $137.47.
+holding CSCO, FTNT
+Price now: CSCO $138.39 at 9:05 CT (bought 14 at $138.39, stop $137.47, open +$0.00).
+Price now: FTNT $214.53 at 9:05 CT (bought 9 at $216.10, stop $214.16, open -$14.17).
+
+Day P&L: $11.88 realized.
+
+Time (CT)	Call	Seconds since previous
+9:08:35	get_equity_historicals (dry NDX)	—
