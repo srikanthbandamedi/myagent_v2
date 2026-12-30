@@ -52,3 +52,15 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 9:02:34	get_equity_historicals (dry SP)	—
+
+Live, 9:02 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+holding DDOG, FTNT
+Price now: DDOG $206.42 at 9:00 CT (bought 9 at $204.20, stop $205.52, open +$19.98).
+Price now: FTNT $215.18 at 9:00 CT (bought 9 at $216.10, stop $214.16, open -$8.28).
+
+Day P&L: $0 realized.
+
+Time (CT)	Call	Seconds since previous
+9:02:36	get_equity_historicals (dry NDX)	—
