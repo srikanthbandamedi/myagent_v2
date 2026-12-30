@@ -759,3 +759,14 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 12:20:51	get_equity_historicals (dry SP)	—
+
+Live, 12:20 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+holding FTNT
+Price now: FTNT $216.48 at 12:20 CT (bought 9 at $217.48, stop $215.33, open -$9.00).
+
+Day P&L: -$6.00 realized.
+
+Time (CT)	Call	Seconds since previous
+12:20:53	get_equity_historicals (dry NDX)	—
