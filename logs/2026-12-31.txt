@@ -71,3 +71,15 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 9:10:01	get_equity_historicals (dry SP)	—
+
+Live, 9:10 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+Sold DDOG: 9 at $208.15 (stop order filled at 208.15, 9:05 CT), -$23.13.
+holding PANW
+Price now: PANW $527.27 at 9:05 CT (bought 3 at $530.52, stop $525.88, open -$9.75).
+
+Day P&L: -$23.13 realized.
+
+Time (CT)	Call	Seconds since previous
+9:10:03	get_equity_historicals (dry NDX)	—
