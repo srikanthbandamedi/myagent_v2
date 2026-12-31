@@ -93,3 +93,14 @@ Day P&L: $0 realized.
 
 Time (CT)	Call	Seconds since previous
 9:16:09	get_equity_historicals (dry SP)	—
+
+Live, 9:16 CT (dry run, Nasdaq 100)
+
+Dry run: no real orders.
+Sold PANW: 3 at $525.88 (stop order filled at 525.88, 9:10 CT), -$13.92.
+flat
+
+Day P&L: -$37.05 realized.
+
+Time (CT)	Call	Seconds since previous
+9:16:10	get_equity_historicals (dry NDX)	—
